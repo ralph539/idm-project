@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<netlist:Netlist xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:netlist="http://netlist">
+  <elements nom="C1" valeur="100 Uf">
+    <definition href="file:/home/abdelhak/Desktop/2A/Idm/runtime-EclipseApplication/Catalogue.test/Test_Catalogue.xmi#C1"/>
+    <ports nom="A">
+      <definition href="file:/home/abdelhak/Desktop/2A/Idm/runtime-EclipseApplication/Catalogue.test/Test_Catalogue.xmi#//@composants.0/@empreinte/@port.0"/>
+    </ports>
+    <ports nom="B">
+      <definition href="file:/home/abdelhak/Desktop/2A/Idm/runtime-EclipseApplication/Catalogue.test/Test_Catalogue.xmi#//@composants.0/@empreinte/@port.1"/>
+    </ports>
+  </elements>
+  <elements nom="R1" valeur="50 Ohm">
+    <definition href="file:/home/abdelhak/Desktop/2A/Idm/runtime-EclipseApplication/Catalogue.test/Test_Catalogue.xmi#R1"/>
+    <ports nom="A">
+      <definition href="file:/home/abdelhak/Desktop/2A/Idm/runtime-EclipseApplication/Catalogue.test/Test_Catalogue.xmi#//@composants.1/@empreinte/@port.0"/>
+    </ports>
+    <ports nom="B">
+      <definition href="file:/home/abdelhak/Desktop/2A/Idm/runtime-EclipseApplication/Catalogue.test/Test_Catalogue.xmi#//@composants.1/@empreinte/@port.1"/>
+    </ports>
+  </elements>
+  <connexions nom="Hammmoda" source="//@elements.0/@ports.1" target="//@elements.1/@ports.0"/>
+  <connexions nom="Test" source="//@connexions.0" target="//@elements.1/@ports.1"/>
+</netlist:Netlist>

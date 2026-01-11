@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<genmodel:GenModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore"
+    xmlns:genmodel="http://www.eclipse.org/emf/2002/GenModel" modelDirectory="/Layout/src" modelPluginID="Layout" modelName="Layout"
+    rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container" importerID="org.eclipse.emf.importer.ecore"
+    complianceLevel="17.0" copyrightFields="false" usedGenPackages="../../Catalogue/Catalogue.genmodel#//catalogue ../../Netlist/Netlist.genmodel#//netlist"
+    operationReflection="true" importOrganizing="true">
+  <foreignModel>layout.ecore</foreignModel>
+  <genPackages prefix="Layout" disposableProviderFactory="true" ecorePackage="layout.ecore#/">
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="layout.ecore#//LayerType">
+      <genEnumLiterals ecoreEnumLiteral="layout.ecore#//LayerType/FACE_DESSUS"/>
+      <genEnumLiterals ecoreEnumLiteral="layout.ecore#//LayerType/FACE_DESSOUS"/>
+      <genEnumLiterals ecoreEnumLiteral="layout.ecore#//LayerType/INTERNE"/>
+    </genEnums>
+    <genClasses ecoreClass="layout.ecore#//Layout">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference layout.ecore#//Layout/boards"/>
+    </genClasses>
+    <genClasses ecoreClass="layout.ecore#//Board">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference layout.ecore#//Board/layers"/>
+    </genClasses>
+    <genClasses ecoreClass="layout.ecore#//Layer">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute layout.ecore#//Layer/nom"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute layout.ecore#//Layer/type"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference layout.ecore#//Layer/composants"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference layout.ecore#//Layer/pistes"/>
+    </genClasses>
+    <genClasses ecoreClass="layout.ecore#//ComposantPosition">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute layout.ecore#//ComposantPosition/x"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute layout.ecore#//ComposantPosition/y"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute layout.ecore#//ComposantPosition/rotation"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference layout.ecore#//ComposantPosition/composant"/>
+    </genClasses>
+    <genClasses ecoreClass="layout.ecore#//Piste">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference layout.ecore#//Piste/connexion"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference layout.ecore#//Piste/points"/>
+    </genClasses>
+    <genClasses ecoreClass="layout.ecore#//Point">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute layout.ecore#//Point/x"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute layout.ecore#//Point/y"/>
+    </genClasses>
+  </genPackages>
+</genmodel:GenModel>

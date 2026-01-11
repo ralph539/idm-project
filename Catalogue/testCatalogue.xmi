@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogue:Catalogue xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:catalogue="http://catalogue">
+  <composants catalogue="/" identifiant="R1" type="Resistance" valeur="10k" materiau="Carbone">
+    <empreinte longueur="5.0" largeur="2.0">
+      <port nom="A" numero="1" posY="1.0"/>
+      <port nom="B" numero="2" posX="5.0" posY="1.0"/>
+    </empreinte>
+    <contrainte nom="ChauffeMax" expression="always"/>
+    <contrainte nom="Redondance" expression="redondance>=2" type="REDONDANCE"/>
+  </composants>
+  <composants identifiant="C1" type="Condensateur" valeur="100uF" materiau="Chimique">
+    <empreinte longueur="3.0" largeur="3.0" forme="TRIANGLE">
+      <port nom="+" numero="1" posX="1.5" posY="1.5"/>
+      <port nom="-" numero="2" posX="3.0" posY="1.5"/>
+    </empreinte>
+  </composants>
+</catalogue:Catalogue>

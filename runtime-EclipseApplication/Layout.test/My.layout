@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layout:Layout xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:layout="http://layout">
+  <boards>
+    <layers nom="L1">
+      <composants rotation="50.0">
+        <composant href="../Netlist.test/Test_Netlist.xmi#//@elements.0"/>
+      </composants>
+      <composants x="2.0" y="-1.0">
+        <composant href="../Netlist.test/Test_Netlist.xmi#//@elements.2"/>
+      </composants>
+      <composants x="3.0">
+        <composant href="../Netlist.test/Test_Netlist.xmi#//@elements.3"/>
+      </composants>
+      <composants x="4.0" y="-1.5">
+        <composant href="testNetlist.xmi#//@elements.1"/>
+      </composants>
+      <pistes>
+        <connexion href="../Netlist.test/Test_Netlist.xmi#//@connexions.1"/>
+        <points/>
+        <points x="2.0" y="-1.0"/>
+      </pistes>
+      <pistes>
+        <points x="2.0" y="-1.0"/>
+        <points x="3.0"/>
+      </pistes>
+      <pistes>
+        <points x="10.0"/>
+        <points/>
+      </pistes>
+      <pistes>
+        <points x="200.0"/>
+        <points/>
+      </pistes>
+      <pistes>
+        <points/>
+        <points x="200.0"/>
+      </pistes>
+      <pistes>
+        <points/>
+        <points/>
+      </pistes>
+      <pistes>
+        <points x="200.0"/>
+        <points/>
+      </pistes>
+    </layers>
+    <layers nom="L2" type="FACE_DESSOUS"/>
+  </boards>
+  <boards>
+    <layers nom="L3" type="FACE_DESSOUS">
+      <composants>
+        <composant href="../Netlist.test/Test_Netlist.xmi#//@elements.6"/>
+      </composants>
+      <composants x="2.0">
+        <composant href="../Netlist.test/Test_Netlist.xmi#//@elements.2"/>
+      </composants>
+      <composants x="4.5">
+        <composant href="../Netlist.test/Test_Netlist.xmi#//@elements.3"/>
+      </composants>
+      <pistes>
+        <points/>
+        <points/>
+      </pistes>
+    </layers>
+    <layers nom="L">
+      <composants>
+        <composant href="../Netlist.test/Test_Netlist.xmi#//@elements.1"/>
+      </composants>
+    </layers>
+    <layers nom="L" type="INTERNE">
+      <composants/>
+      <composants/>
+      <composants/>
+    </layers>
+  </boards>
+  <boards>
+    <layers nom="L">
+      <composants>
+        <composant href="testNetlist.xmi#//@elements.0"/>
+      </composants>
+      <pistes>
+        <points/>
+        <points/>
+      </pistes>
+    </layers>
+  </boards>
+</layout:Layout>

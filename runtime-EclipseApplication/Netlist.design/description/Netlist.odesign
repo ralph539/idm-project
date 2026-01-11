@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description:Group xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:description_2="http://www.eclipse.org/sirius/table/description/1.1.0" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:tool="http://www.eclipse.org/sirius/diagram/description/tool/1.1.0" xmlns:tool_1="http://www.eclipse.org/sirius/description/tool/1.1.0" name="Netlist" version="12.0.0.2017041100">
+  <ownedViewpoints name="netlistViewpoint">
+    <ownedRepresentations xsi:type="description_1:DiagramDescription" name="NetlistDiagram" domainClass="netlist::Netlist" enablePopupBars="true" documentationExpression="aql:if self.commentaire &lt;> null and self.commentaire &lt;> '' then self.commentaire else '(aucun)' endif">
+      <metamodel href="platform:/plugin/Catalogue/Catalogue.ecore#/"/>
+      <metamodel href="platform:/plugin/Netlist/Netlist.ecore#/"/>
+      <defaultLayer name="Default">
+        <nodeMappings name="ComposantInstanceNode" semanticCandidatesExpression="aql:self.elements" synchronizationLock="true" domainClass="netlist.ComposantInstance">
+          <borderedNodeMappings name="PortInstanceNode" semanticCandidatesExpression="aql:self.ports" synchronizationLock="true" domainClass="netlist.PortInstance">
+            <style xsi:type="style:SquareDescription" labelExpression="feature:nom" sizeComputationExpression="2" labelPosition="node" resizeKind="NSEW">
+              <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <color xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='gray']"/>
+            </style>
+          </borderedNodeMappings>
+          <style xsi:type="style:SquareDescription" labelSize="10" labelExpression="aql:let v = (if self.valeur &lt;> null then self.valeur else '' endif) in                       let isRes = (self.definition &lt;> null and ((self.definition.identifiant &lt;> null and self.definition.identifiant.toLower().startsWith('r')) or (self.definition.type &lt;> null and self.definition.type.toLower().startsWith('r')))) in                       let v2 = (if v &lt;> '' and isRes and not v.contains('Ω') then v + 'Ω' else v endif) in                       self.nom + ' : ' + (if v2 &lt;> '' then '\n' + v2 else '' endif)" tooltipExpression="aql:if self.commentaire &lt;> null and self.commentaire &lt;> '' then self.commentaire else '(aucun)' endif" sizeComputationExpression="12" labelPosition="node" resizeKind="NSEW" width="12" height="8">
+            <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <color xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='white']"/>
+          </style>
+        </nodeMappings>
+        <edgeMappings name="ConnectionEdge PP" semanticCandidatesExpression="aql:self.connexions->select(c | c.source.eClass().name = 'PortInstance' and c.target.eClass().name = 'PortInstance')" synchronizationLock="true" sourceMapping="//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']" targetMapping="//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']" targetFinderExpression="feature:target" sourceFinderExpression="feature:source" domainClass="netlist::Connexion" useDomainElement="true">
+          <style sizeComputationExpression="2">
+            <strokeColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='gray']"/>
+            <centerLabelStyleDescription labelSize="12" labelExpression="feature:nom">
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            </centerLabelStyleDescription>
+          </style>
+        </edgeMappings>
+        <edgeMappings name="ConnectionEdge PF" semanticCandidatesExpression="aql:self.connexions->select(c | c.source.eClass().name = 'PortInstance' and c.target.eClass().name = 'Connexion')" synchronizationLock="true" sourceMapping="//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']" targetMapping="//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20PP']" targetFinderExpression="feature:target" sourceFinderExpression="feature:source" domainClass="netlist::Connexion" useDomainElement="true">
+          <style sizeComputationExpression="2">
+            <strokeColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='gray']"/>
+            <centerLabelStyleDescription labelSize="12" labelExpression="feature:nom">
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            </centerLabelStyleDescription>
+          </style>
+        </edgeMappings>
+        <edgeMappings name="ConnectionEdge FP" semanticCandidatesExpression="aql:self.connexions->select(c | c.source.eClass().name = 'Connexion' and c.target.eClass().name = 'PortInstance')" synchronizationLock="true" sourceMapping="//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20PP']" targetMapping="//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']" targetFinderExpression="feature:target" sourceFinderExpression="feature:source" domainClass="netlist::Connexion" useDomainElement="true">
+          <style sizeComputationExpression="2">
+            <strokeColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='gray']"/>
+            <centerLabelStyleDescription labelSize="12" labelExpression="feature:nom">
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            </centerLabelStyleDescription>
+          </style>
+        </edgeMappings>
+        <edgeMappings name="ConnectionEdge FF" semanticCandidatesExpression="aql:self.connexions->select(c | c.source.eClass().name = 'Connexion' and c.target.eClass().name = 'Connexion')" synchronizationLock="true" sourceMapping="//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20PP'] //@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20FP'] //@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20PF']" targetMapping="//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20PP'] //@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20FP'] //@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20PF']" targetFinderExpression="feature:target" sourceFinderExpression="feature:source" domainClass="netlist::Connexion" useDomainElement="true">
+          <style sizeComputationExpression="2">
+            <strokeColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='gray']"/>
+            <centerLabelStyleDescription labelSize="12" labelExpression="feature:nom">
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            </centerLabelStyleDescription>
+          </style>
+        </edgeMappings>
+        <toolSections name="OutilsNetlist">
+          <ownedTools xsi:type="tool:NodeCreationDescription" name="Créer composant" nodeMappings="//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="[container/]">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="netlist::ComposantInstance" referenceName="elements" variableName="newInst">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="nom" valueExpression="U_new"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="commentaire" valueExpression=""/>
+                  <subModelOperations xsi:type="tool_1:If" conditionExpression="aql:self.definition &lt;> null">
+                    <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="[self/]">
+                      <subModelOperations xsi:type="tool_1:For" expression="aql:self.definition.empreinte.port" variableName="portCatalogue">
+                        <subModelOperations xsi:type="tool_1:CreateInstance" typeName="netlist::PortInstance" referenceName="ports" variableName="newPortInst"/>
+                      </subModelOperations>
+                    </subModelOperations>
+                  </subModelOperations>
+                  <subModelOperations xsi:type="tool_1:SelectionWizard" featureName="definition" message="Choisir le Type Catalogue" candidatesExpression="aql:let all = self.eResource().resourceSet.resources->collect(r | r.contents)->flatten() in all->filter(catalogue::Catalogue)->collect(c | c.composants)->flatten()->union(all->filter(catalogue::Composant))"/>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:EdgeCreationDescription" name="Créer connexion P2P" precondition="aql: preTarget.eContainer().eContainer().connexions->select(c | c.source = preTarget or c.target = preTarget)->isEmpty()" forceRefresh="true" edgeMappings="//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20PP']" connectionStartPrecondition="aql: self.eContainer().eContainer().connexions->select(c | c.source = self or c.target = self)->isEmpty()">
+            <sourceVariable name="source"/>
+            <targetVariable name="target"/>
+            <sourceViewVariable name="sourceView"/>
+            <targetViewVariable name="targetView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql: source.eContainer().eContainer()">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="netlist::Connexion" referenceName="connexions" variableName="newConn">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="source" valueExpression="[source/]"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="target" valueExpression="[target/]"/>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:EdgeCreationDescription" name="Créer connexion P2F" forceRefresh="true" edgeMappings="//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20PF']" connectionStartPrecondition="aql: self.eContainer().eContainer().connexions->select(c | c.source = self or c.target = self)->isEmpty()">
+            <sourceVariable name="source"/>
+            <targetVariable name="target"/>
+            <sourceViewVariable name="sourceView"/>
+            <targetViewVariable name="targetView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:source.eContainer().eContainer()">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="netlist::Connexion" referenceName="connexions" variableName="newConn">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="source" valueExpression="[source/]"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="target" valueExpression="[target/]"/>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:EdgeCreationDescription" name="Créer connexion F2P" precondition="aql: preTarget.eContainer().eContainer().connexions->select(c | c.source = preTarget or c.target = preTarget)->isEmpty() " forceRefresh="true" edgeMappings="//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20FP']">
+            <sourceVariable name="source"/>
+            <targetVariable name="target"/>
+            <sourceViewVariable name="sourceView"/>
+            <targetViewVariable name="targetView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:source.eContainer()">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="netlist::Connexion" referenceName="connexions" variableName="newConn">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="source" valueExpression="[source/]"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="target" valueExpression="[target/]"/>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:EdgeCreationDescription" name="Créer connexion F2F" forceRefresh="true" edgeMappings="//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20FF']">
+            <sourceVariable name="source"/>
+            <targetVariable name="target"/>
+            <sourceViewVariable name="sourceView"/>
+            <targetViewVariable name="targetView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:source.eContainer() ">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="netlist::Connexion" referenceName="connexions" variableName="newConn">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="source" valueExpression="[source/]"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="target" valueExpression="[target/]"/>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:OperationAction" name="Exporter BOM (CSV)">
+            <variable name="element"/>
+            <viewVariable name="elementView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:if element.eClass().name = 'Netlist' then element else if element.eClass().name = 'ComposantInstance' then element.eContainer() else element.eContainer().eContainer() endif endif">
+                <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:service:exportBOM(self)"/>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:OperationAction" name="Renommer connexions">
+            <variable name="element"/>
+            <viewVariable name="elementView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:if element.eClass().name = 'Netlist' then element else if element.eClass().name = 'ComposantInstance' then element.eContainer() else element.eContainer().eContainer() endif endif">
+                <subModelOperations xsi:type="tool_1:For" expression="aql:self.connexions" variableName="c">
+                  <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="var:c">
+                    <subModelOperations xsi:type="tool_1:SetValue" featureName="nom" valueExpression="aql:'Net_' + (if self.source = null or self.source.composant = null then '?' else self.source.composant.nom endif) + '.' + (if self.source = null then '?' else self.source.nom endif) + '_to_' + (if self.target = null or self.target.composant = null then '?' else self.target.composant.nom endif) + '.' + (if self.target = null then '?' else self.target.nom endif)"/>
+                  </subModelOperations>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+        </toolSections>
+      </defaultLayer>
+    </ownedRepresentations>
+    <ownedRepresentations xsi:type="description_2:EditionTableDescription" name="BillOfMaterials" label="Bill Of Materials (BOM)" domainClass="netlist::Netlist">
+      <metamodel href="platform:/plugin/Catalogue/Catalogue.ecore#/"/>
+      <metamodel href="platform:/plugin/Netlist/Netlist.ecore#/"/>
+      <ownedLineMappings name="LigneComposant" domainClass="netlist.ComposantInstance" semanticCandidatesExpression="aql:self.elements" labelExpression="aql:self.nom"/>
+      <ownedColumnMappings name="ID" headerLabelExpression="ID" featureName="nom"/>
+      <ownedColumnMappings name="Composant" headerLabelExpression="Composant" featureName="definition" labelExpression="aql:if self.definition.type.toLower().startsWith('c') then 'Condensateur' else if self.nom.toLower().startsWith('r') then 'Résistance' else if self.nom.toLower().startsWith('d')  then 'Diode'else 'Inconnu' endif endif endif"/>
+      <ownedColumnMappings name="Valeur" headerLabelExpression="Valeur" featureName="valeur"/>
+      <ownedColumnMappings name="Matériau" headerLabelExpression="Matériau" featureName="definition" labelExpression="aql:self.definition.materiau"/>
+      <ownedColumnMappings name="Remarque" headerLabelExpression="Remarque" featureName="commentaire"/>
+      <ownedColumnMappings xsi:type="description_2:LabelColumnMapping" name="Composant" labelExpression="aql:if self.definition &lt;> null then self.definition.identifiant else '' endif"/>
+      <ownedColumnMappings xsi:type="description_2:LabelColumnMapping" name="Valeur" labelExpression="aql:let v = (if self.valeur &lt;> null then self.valeur else '' endif) in let isRes = (self.definition &lt;> null and ((self.definition.identifiant &lt;> null and self.definition.identifiant.toLower().startsWith('r')) or (self.definition.type &lt;> null and self.definition.type.toLower().startsWith('r')))) in if v &lt;> '' and isRes and not v.contains('Ω') then v + 'Ω' else v endif"/>
+      <ownedColumnMappings xsi:type="description_2:LabelColumnMapping" name="Matériau" labelExpression="aql:if self.definition &lt;> null then self.definition.materiau else '' endif"/>
+      <ownedColumnMappings xsi:type="description_2:LabelColumnMapping" name="Qté" labelExpression="aql:self.eContainer().elements->select(ci | ci.definition = self.definition)->size().toString()"/>
+    </ownedRepresentations>
+    <ownedRepresentations xsi:type="description_2:EditionTableDescription" name="TableCommentaires" domainClass="netlist::Netlist">
+      <ownedLineMappings name="LigneNetlist" domainClass="netlist.Netlist" semanticCandidatesExpression="aql:Sequence{self}" labelExpression="aql:if self.nom &lt;> null and self.nom &lt;> '' then self.nom else '(Netlist)' endif"/>
+      <ownedLineMappings name="LigneCircuit" domainClass="netlist.ComposantInstance" semanticCandidatesExpression="aql:self.elements"/>
+      <ownedColumnMappings name="ID" headerLabelExpression="ID" featureName="nom"/>
+      <ownedColumnMappings name="Commentaire" headerLabelExpression="Remarque" featureName="commentaire">
+        <directEdit>
+          <variables name="element" documentation="The current DCell."/>
+          <variables name="table" documentation="The current DTable."/>
+          <variables name="line" documentation="The DLine of the current DCell."/>
+          <variables name="lineSemantic" documentation="The semantic element corresponding to the line."/>
+          <variables name="root" documentation="The semantic root element of the table."/>
+          <firstModelOperation xsi:type="tool_1:SetValue" featureName="commentaire" valueExpression="var:arg0"/>
+          <mask mask="{0}"/>
+        </directEdit>
+      </ownedColumnMappings>
+    </ownedRepresentations>
+    <ownedJavaExtensions qualifiedClassName="Netlist.design.Services"/>
+  </ownedViewpoints>
+</description:Group>

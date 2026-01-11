@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description:Group xmi:version="2.0" 
+    xmlns:xmi="http://www.omg.org/XMI" 
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" 
+    xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" 
+    xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" 
+    xmlns:tool="http://www.eclipse.org/sirius/diagram/description/tool/1.1.0" 
+    xmlns:tool_1="http://www.eclipse.org/sirius/description/tool/1.1.0" 
+    name="Layout" version="12.0.0.2017041100">
+
+  <ownedViewpoints name="layoutViewpoint">
+    <ownedRepresentations xsi:type="description_1:DiagramDescription" name="LayoutDiagram" domainClass="layout::Layout" enablePopupBars="true">
+      <metamodel href="platform:/plugin/Layout/model/layout.ecore#/"/>
+      <metamodel href="platform:/plugin/Netlist/Netlist.ecore#/"/>
+      <metamodel href="platform:/plugin/Catalogue/Catalogue.ecore#/"/>
+
+      <defaultLayer name="Default">
+
+        <containerMappings name="BoardContainer" domainClass="layout.Board" semanticCandidatesExpression="aql:self.boards" synchronizationLock="true">
+          <style xsi:type="style:FlatContainerStyleDescription" labelExpression="aql:'Board'" labelSize="12" labelPosition="border">
+            <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <backgroundColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='white']"/>
+          </style>
+
+          <subContainerMappings name="LayerContainer" domainClass="layout.Layer" semanticCandidatesExpression="aql:self.layers" synchronizationLock="true">
+            <style xsi:type="style:FlatContainerStyleDescription" labelExpression="aql:self.nom + ' : ' + self.type.toString()" labelSize="11" labelPosition="border">
+              <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <backgroundColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='light_gray']"/>
+            </style>
+
+            <subNodeMappings name="ComposantPositionNode" domainClass="layout.ComposantPosition" semanticCandidatesExpression="aql:if self.type = layout::LayerType::INTERNE then Sequence{} else self.composants endif" synchronizationLock="true">
+              <style xsi:type="style:SquareDescription" labelExpression="aql:self.composantPositionLabel()" labelSize="10" labelPosition="node" resizeKind="NSEW" sizeComputationExpression="aql:self.footprintNodeSize()" tooltipExpression="aql:self.composantPositionTooltip()">
+                <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+                <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+                <color xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='gray']"/>
+              </style>
+            </subNodeMappings>
+
+          </subContainerMappings>
+        </containerMappings>
+
+        <edgeMappings name="PisteEdge" domainClass="layout.Piste" semanticCandidatesExpression="aql:self.boards.layers.pistes" 
+            sourceMapping="//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']" 
+            targetMapping="//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']" 
+            sourceFinderExpression="aql:self.eContainer().composants->select(cp | cp.composant = self.connexion.source.composant)->any(true)" 
+            targetFinderExpression="aql:self.eContainer().composants->select(cp | cp.composant = self.connexion.target.composant)->any(true)">
+          <style xsi:type="style:EdgeStyleDescription" sizeComputationExpression="2" routingStyle="manhattan">
+            <centerLabelStyleDescription xsi:type="style:CenterLabelStyleDescription" labelExpression="aql:if self.connexion &lt;&gt; null then self.connexion.nom else '' endif" labelSize="10"/>
+            <strokeColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+          </style>
+        </edgeMappings>
+
+        <toolSections name="OutilsLayout">
+
+          <ownedTools xsi:type="tool:OperationAction" name="Appliquer x/y au visuel" forceRefresh="true">
+            <variable name="element"/>
+            <viewVariable name="elementView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="var:element">
+                <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:self.applyXYToView(var:elementView)"/>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+
+          <ownedTools xsi:type="tool:OperationAction" name="Enregistrer x/y depuis le visuel" forceRefresh="true">
+            <variable name="element"/>
+            <viewVariable name="elementView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="var:element">
+                <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:self.applyViewToXY(var:elementView)"/>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          
+          <ownedTools xsi:type="tool:ContainerCreationDescription" name="Créer board" containerMappings="//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="[container/]">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="layout::Board" referenceName="boards" variableName="newBoard"/>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+
+          <ownedTools xsi:type="tool:ContainerCreationDescription" name="Créer layer" containerMappings="//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="[container/]">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="layout::Layer" referenceName="layers" variableName="newLayer">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="nom" valueExpression="L"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="type" valueExpression="FACE_DESSUS"/>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+
+          <ownedTools xsi:type="tool:NodeCreationDescription" name="Poser composant" nodeMappings="//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="var:container">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="layout::ComposantPosition" referenceName="composants" variableName="newCompPos">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="x" valueExpression="0.0"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="y" valueExpression="0.0"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="rotation" valueExpression="0.0"/>
+                  <subModelOperations xsi:type="tool_1:SelectionWizard" featureName="composant" candidatesExpression="aql:self.eResource().resourceSet.resources.contents->filter(netlist::Netlist).elements" message="Sélectionnez le composant à placer"/>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+
+          <ownedTools xsi:type="tool:EdgeCreationDescription" name="Créer piste" edgeMappings="//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@edgeMappings[name='PisteEdge']">
+            <sourceVariable name="source"/>
+            <targetVariable name="target"/>
+            <sourceViewVariable name="sourceView"/>
+            <targetViewVariable name="targetView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:source.eContainer()">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="layout::Piste" referenceName="pistes" variableName="newPiste">
+                  <subModelOperations xsi:type="tool_1:SelectionWizard" featureName="connexion" message="Sélectionnez la connexion Netlist à matérialiser" candidatesExpression="aql:let rootNetlist = source.composant.eContainer() in rootNetlist.connexions->select(c | (c.source.composant = source.composant and c.target.composant = target.composant) or (c.source.composant = target.composant and c.target.composant = source.composant))"/>
+                  <subModelOperations xsi:type="tool_1:CreateInstance" typeName="layout::Point" referenceName="points" variableName="p1">
+                    <subModelOperations xsi:type="tool_1:SetValue" featureName="x" valueExpression="aql:source.x"/>
+                    <subModelOperations xsi:type="tool_1:SetValue" featureName="y" valueExpression="aql:source.y"/>
+                  </subModelOperations>
+                  <subModelOperations xsi:type="tool_1:CreateInstance" typeName="layout::Point" referenceName="points" variableName="p2">
+                    <subModelOperations xsi:type="tool_1:SetValue" featureName="x" valueExpression="aql:target.x"/>
+                    <subModelOperations xsi:type="tool_1:SetValue" featureName="y" valueExpression="aql:target.y"/>
+                  </subModelOperations>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+
+        </toolSections>
+      </defaultLayer>
+    </ownedRepresentations>
+
+    <ownedRepresentations xsi:type="description_1:DiagramDescription" name="LayerDiagram" domainClass="layout::Layer" enablePopupBars="true">
+      <metamodel href="platform:/plugin/Layout/model/layout.ecore#/"/>
+      <metamodel href="platform:/plugin/Netlist/Netlist.ecore#/"/>
+      <metamodel href="platform:/plugin/Catalogue/Catalogue.ecore#/"/>
+
+      <defaultLayer name="Default">
+
+        <nodeMappings name="ComposantPositionNode" domainClass="layout.ComposantPosition" semanticCandidatesExpression="aql:if self.type = layout::LayerType::INTERNE then Sequence{} else self.composants endif" synchronizationLock="true">
+          <style xsi:type="style:SquareDescription" labelExpression="aql:self.composantPositionLabel()" labelSize="10" labelPosition="node" resizeKind="NSEW" sizeComputationExpression="aql:self.footprintNodeSize()" tooltipExpression="aql:self.composantPositionTooltip()">
+            <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <color xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='gray']"/>
+          </style>
+        </nodeMappings>
+
+        <edgeMappings name="PisteEdge" domainClass="layout.Piste" semanticCandidatesExpression="aql:self.pistes" 
+            sourceMapping="//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']" 
+            targetMapping="//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']" 
+            sourceFinderExpression="aql:self.eContainer().composants->select(cp | cp.composant = self.connexion.source.composant)->any(true)" 
+            targetFinderExpression="aql:self.eContainer().composants->select(cp | cp.composant = self.connexion.target.composant)->any(true)">
+          <style xsi:type="style:EdgeStyleDescription" sizeComputationExpression="2" routingStyle="manhattan">
+            <centerLabelStyleDescription xsi:type="style:CenterLabelStyleDescription" labelExpression="aql:if self.connexion &lt;&gt; null then self.connexion.nom else '' endif" labelSize="10"/>
+            <strokeColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+          </style>
+        </edgeMappings>
+
+        <toolSections name="OutilsLayer">
+
+          <ownedTools xsi:type="tool:OperationAction" name="Appliquer x/y au visuel" forceRefresh="true">
+            <variable name="element"/>
+            <viewVariable name="elementView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="var:element">
+                <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:self.applyXYToView(var:elementView)"/>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+
+          <ownedTools xsi:type="tool:OperationAction" name="Enregistrer x/y depuis le visuel" forceRefresh="true">
+            <variable name="element"/>
+            <viewVariable name="elementView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="var:element">
+                <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:self.applyViewToXY(var:elementView)"/>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+
+          <ownedTools xsi:type="tool:NodeCreationDescription" name="Poser composant" nodeMappings="//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="var:container">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="layout::ComposantPosition" referenceName="composants" variableName="newCompPos">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="x" valueExpression="0.0"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="y" valueExpression="0.0"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="rotation" valueExpression="0.0"/>
+                  <subModelOperations xsi:type="tool_1:SelectionWizard" featureName="composant" candidatesExpression="aql:self.eResource().resourceSet.resources.contents->filter(netlist::Netlist).elements" message="Sélectionnez le composant à placer"/>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+
+          <ownedTools xsi:type="tool:EdgeCreationDescription" name="Créer piste" edgeMappings="//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@edgeMappings[name='PisteEdge']">
+            <sourceVariable name="source"/>
+            <targetVariable name="target"/>
+            <sourceViewVariable name="sourceView"/>
+            <targetViewVariable name="targetView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:source.eContainer()">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="layout::Piste" referenceName="pistes" variableName="newPiste">
+                  <subModelOperations xsi:type="tool_1:SelectionWizard" featureName="connexion" message="Sélectionnez la connexion Netlist à matérialiser" candidatesExpression="aql:let rootNetlist = source.composant.eContainer() in rootNetlist.connexions->select(c | (c.source.composant = source.composant and c.target.composant = target.composant) or (c.source.composant = target.composant and c.target.composant = source.composant))"/>
+                  <subModelOperations xsi:type="tool_1:CreateInstance" typeName="layout::Point" referenceName="points" variableName="p1">
+                    <subModelOperations xsi:type="tool_1:SetValue" featureName="x" valueExpression="aql:source.x"/>
+                    <subModelOperations xsi:type="tool_1:SetValue" featureName="y" valueExpression="aql:source.y"/>
+                  </subModelOperations>
+                  <subModelOperations xsi:type="tool_1:CreateInstance" typeName="layout::Point" referenceName="points" variableName="p2">
+                    <subModelOperations xsi:type="tool_1:SetValue" featureName="x" valueExpression="aql:target.x"/>
+                    <subModelOperations xsi:type="tool_1:SetValue" featureName="y" valueExpression="aql:target.y"/>
+                  </subModelOperations>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+
+        </toolSections>
+      </defaultLayer>
+    </ownedRepresentations>
+    <ownedJavaExtensions qualifiedClassName="Layout.design.Services"/>
+  </ownedViewpoints>
+</description:Group>

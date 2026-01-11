@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description:Group xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:tool="http://www.eclipse.org/sirius/diagram/description/tool/1.1.0" xmlns:tool_1="http://www.eclipse.org/sirius/description/tool/1.1.0" name="Catalogue" version="12.0.0.2017041100">
+  <ownedViewpoints name="catalogueViewpoint">
+    <ownedRepresentations xsi:type="description_1:DiagramDescription" name="ComposantDiag" domainClass="catalogue::Catalogue" enablePopupBars="true">
+      <metamodel href="platform:/plugin/Catalogue/Catalogue.ecore#/"/>
+      <defaultLayer name="Default">
+        <nodeMappings name="ComposantNode" synchronizationLock="true" domainClass="catalogue.Composant">
+          <borderedNodeMappings name="PortNode" semanticCandidatesExpression="aql:self.empreinte.port" synchronizationLock="true" domainClass="catalogue.Port">
+            <style xsi:type="style:SquareDescription" labelSize="10" labelExpression="feature:nom" sizeComputationExpression="1" labelPosition="node" resizeKind="NSEW">
+              <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <color xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='gray']"/>
+            </style>
+          </borderedNodeMappings>
+          <style xsi:type="style:LozengeNodeDescription" labelSize="12" labelExpression="feature:identifiant" tooltipExpression="aql:let fab = self.metadonnee->select(m | m.cle &lt;> null and (m.cle.toLower() = 'fabriquant' or m.cle.toLower() = 'fabricant')) in                    let meta = self.metadonnee->select(m | m.cle &lt;> null and m.valeur &lt;> null)->collect(m | m.cle + ' : ' + m.valeur) in                    'Nom: ' + self.identifiant +                    '\nType: ' + self.type +                    '\nValeur: ' + (if self.valeur &lt;> null and self.valeur &lt;> '' then (if (self.type &lt;> null and self.type.toLower().startsWith('r')) or (self.identifiant &lt;> null and self.identifiant.toLower().startsWith('r')) then (if self.valeur.contains('Ω') then self.valeur else self.valeur + 'Ω' endif) else self.valeur endif) else '' endif) +                    '\nMatériau: ' + (if self.materiau &lt;> null then self.materiau else '' endif) +                    '\nEmpreinte: ' + (if self.empreinte &lt;> null then self.empreinte.forme.toString() + ' ' + self.empreinte.longueur.toString() + 'x' + self.empreinte.largeur.toString() else '' endif) +                    '\nPorts: ' + (if self.empreinte &lt;> null then self.empreinte.port->collect(p | p.nom)->sep(', ') else '' endif) +                    '\nFabriquant: ' + (if fab->isEmpty() then '' else fab->first().valeur endif) +                    '\nContraintes: ' + self.contrainte->size().toString() +                    (if self.description &lt;> null and self.description &lt;> '' then '\nDescription: ' + self.description else '' endif) +                    (if meta->isEmpty() then '' else '\n\nMétadonnées:\n' + meta->sep('\\n') endif)" resizeKind="NSEW">
+            <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <color xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='light_gray']"/>
+          </style>
+          <conditionnalStyles predicateExpression="aql:(self.type &lt;> null and self.type.toLower() = 'résistance') or (self.identifiant &lt;> null and self.identifiant.toLower().startsWith('r'))">
+            <style xsi:type="style:SquareDescription" borderSizeComputationExpression="2" labelSize="10" labelExpression="feature:identifiant" tooltipExpression="aql:let fab = self.metadonnee->select(m | m.cle &lt;> null and (m.cle.toLower() = 'fabriquant' or m.cle.toLower() = 'fabricant')) in                         let meta = self.metadonnee->select(m | m.cle &lt;> null and m.valeur &lt;> null)->collect(m | m.cle + ' : ' + m.valeur) in                         'Nom: ' + self.identifiant +                         '\nType: ' + self.type +                         '\nValeur: ' + (if self.valeur &lt;> null and self.valeur &lt;> '' then (if (self.type &lt;> null and self.type.toLower().startsWith('r')) or (self.identifiant &lt;> null and self.identifiant.toLower().startsWith('r')) then (if self.valeur.contains('Ω') then self.valeur else self.valeur + 'Ω' endif) else self.valeur endif) else '' endif) +                         '\nMatériau: ' + (if self.materiau &lt;> null then self.materiau else '' endif) +                         '\nEmpreinte: ' + (if self.empreinte &lt;> null then self.empreinte.forme.toString() + ' ' + self.empreinte.longueur.toString() + 'x' + self.empreinte.largeur.toString() else '' endif) +                         '\nPorts: ' + (if self.empreinte &lt;> null then self.empreinte.port->collect(p | p.nom)->sep(', ') else '' endif) +                         '\nFabriquant: ' + (if fab->isEmpty() then '' else fab->first().valeur endif) +                         '\nContraintes: ' + self.contrainte->size().toString() +                         (if self.description &lt;> null and self.description &lt;> '' then '\nDescription: ' + self.description else '' endif) +                         (if meta->isEmpty() then '' else '\n\nMétadonnées:\n' + meta->sep('\\n') endif)" sizeComputationExpression="5" labelPosition="node" resizeKind="NSEW">
+              <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <color xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='orange']"/>
+            </style>
+          </conditionnalStyles>
+          <conditionnalStyles predicateExpression="aql:(self.type &lt;> null and self.type.toLower() = 'condensateur') or (self.identifiant &lt;> null and self.identifiant.toLower().startsWith('c'))">
+            <style xsi:type="style:WorkspaceImageDescription" labelSize="12" showIcon="false" labelExpression="feature:identifiant" iconPath="/Catalogue.design/img/icons8-capacitor-symbol-100.png" tooltipExpression="aql:let fab = self.metadonnee->select(m | m.cle &lt;> null and (m.cle.toLower() = 'fabriquant' or m.cle.toLower() = 'fabricant')) in                      let meta = self.metadonnee->select(m | m.cle &lt;> null and m.valeur &lt;> null)->collect(m | m.cle + ' : ' + m.valeur) in                      'Nom: ' + self.identifiant +                      '\nType: ' + self.type +                      '\nValeur: ' + (if self.valeur &lt;> null and self.valeur &lt;> '' then (if (self.type &lt;> null and self.type.toLower().startsWith('r')) or (self.identifiant &lt;> null and self.identifiant.toLower().startsWith('r')) then (if self.valeur.contains('Ω') then self.valeur else self.valeur + 'Ω' endif) else self.valeur endif) else '' endif) +                      '\nMatériau: ' + (if self.materiau &lt;> null then self.materiau else '' endif) +                      '\nEmpreinte: ' + (if self.empreinte &lt;> null then self.empreinte.forme.toString() + ' ' + self.empreinte.longueur.toString() + 'x' + self.empreinte.largeur.toString() else '' endif) +                      '\nPorts: ' + (if self.empreinte &lt;> null then self.empreinte.port->collect(p | p.nom)->sep(', ') else '' endif) +                      '\nFabriquant: ' + (if fab->isEmpty() then '' else fab->first().valeur endif) +                      '\nContraintes: ' + self.contrainte->size().toString() +                      (if self.description &lt;> null and self.description &lt;> '' then '\nDescription: ' + self.description else '' endif) +                      (if meta->isEmpty() then '' else '\n\nMétadonnées:\n' + meta->sep('\\n') endif)" sizeComputationExpression="5" resizeKind="NSEW" workspacePath="/Catalogue.design/img/icons8-capacitor-symbol-100.png">
+              <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            </style>
+          </conditionnalStyles>
+          <conditionnalStyles predicateExpression="aql:(self.type &lt;> null and self.type.toLower() = 'diode') or (self.identifiant &lt;> null and self.identifiant.toLower().startsWith('d'))">
+            <style xsi:type="style:WorkspaceImageDescription" labelSize="12" showIcon="false" labelExpression="feature:identifiant" iconPath="/Catalogue.design/img/1548942429.png" tooltipExpression="aql:let fab = self.metadonnee->select(m | m.cle &lt;> null and (m.cle.toLower() = 'fabriquant' or m.cle.toLower() = 'fabricant')) in                      let meta = self.metadonnee->select(m | m.cle &lt;> null and m.valeur &lt;> null)->collect(m | m.cle + ' : ' + m.valeur) in                      'Nom: ' + self.identifiant +                      '\nType: ' + self.type +                      '\nValeur: ' + (if self.valeur &lt;> null and self.valeur &lt;> '' then (if (self.type &lt;> null and self.type.toLower().startsWith('r')) or (self.identifiant &lt;> null and self.identifiant.toLower().startsWith('r')) then (if self.valeur.contains('Ω') then self.valeur else self.valeur + 'Ω' endif) else self.valeur endif) else '' endif) +                      '\nMatériau: ' + (if self.materiau &lt;> null then self.materiau else '' endif) +                      '\nEmpreinte: ' + (if self.empreinte &lt;> null then self.empreinte.forme.toString() + ' ' + self.empreinte.longueur.toString() + 'x' + self.empreinte.largeur.toString() else '' endif) +                      '\nPorts: ' + (if self.empreinte &lt;> null then self.empreinte.port->collect(p | p.nom)->sep(', ') else '' endif) +                      '\nFabriquant: ' + (if fab->isEmpty() then '' else fab->first().valeur endif) +                      '\nContraintes: ' + self.contrainte->size().toString() +                      (if self.description &lt;> null and self.description &lt;> '' then '\nDescription: ' + self.description else '' endif) +                      (if meta->isEmpty() then '' else '\n\nMétadonnées:\n' + meta->sep('\\n') endif)" sizeComputationExpression="5" resizeKind="NSEW" workspacePath="/Catalogue.design/img/1548942429.png">
+              <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            </style>
+          </conditionnalStyles>
+        </nodeMappings>
+        <toolSections name="CreerComposant">
+          <ownedTools xsi:type="tool:NodeCreationDescription" name="CreerResistance" nodeMappings="//@ownedViewpoints[name='catalogueViewpoint']/@ownedRepresentations[name='ComposantDiag']/@defaultLayer/@nodeMappings[name='ComposantNode']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="[container/]">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Composant" referenceName="composants" variableName="newvariable">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="identifiant" valueExpression="aql:'R' + (container.composants->size() + 1).toString()"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="type" valueExpression="Résistance"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="materiau" valueExpression="Inconnu"/>
+                  <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="[self/]">
+                    <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Empreinte" referenceName="empreinte" variableName="newempreinte">
+                      <subModelOperations xsi:type="tool_1:SetValue" featureName="longueur" valueExpression="10.0"/>
+                      <subModelOperations xsi:type="tool_1:SetValue" featureName="largeur" valueExpression="5.0"/>
+                      <subModelOperations xsi:type="tool_1:SetValue" featureName="forme" valueExpression="RECTANGLE"/>
+                      <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="[self/]">
+                        <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Port" referenceName="port">
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="posX" valueExpression="0.0"/>
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="posY" valueExpression="0.0"/>
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="nom" valueExpression="A"/>
+                        </subModelOperations>
+                        <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Port" referenceName="port">
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="posX" valueExpression="10.0"/>
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="posY" valueExpression="0.0"/>
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="nom" valueExpression="B"/>
+                        </subModelOperations>
+                      </subModelOperations>
+                    </subModelOperations>
+                  </subModelOperations>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:NodeCreationDescription" name="CreerCondensateur" nodeMappings="//@ownedViewpoints[name='catalogueViewpoint']/@ownedRepresentations[name='ComposantDiag']/@defaultLayer/@nodeMappings[name='ComposantNode']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="[container/]">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Composant" referenceName="composants" variableName="newvariable">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="identifiant" valueExpression="aql:'C' + (container.composants->size() + 1).toString()"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="type" valueExpression="Condensateur"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="materiau" valueExpression="Inconnu"/>
+                  <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="[self/]">
+                    <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Empreinte" referenceName="empreinte" variableName="newempreinte">
+                      <subModelOperations xsi:type="tool_1:SetValue" featureName="longueur" valueExpression="8.0"/>
+                      <subModelOperations xsi:type="tool_1:SetValue" featureName="largeur" valueExpression="4.0"/>
+                      <subModelOperations xsi:type="tool_1:SetValue" featureName="forme" valueExpression="RECTANGLE"/>
+                      <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="[self/]">
+                        <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Port" referenceName="port">
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="nom" valueExpression="A"/>
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="posX" valueExpression="0.0"/>
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="posY" valueExpression="0.0"/>
+                        </subModelOperations>
+                        <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Port" referenceName="port">
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="nom" valueExpression="B"/>
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="posX" valueExpression="8.0"/>
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="posY" valueExpression="0.0"/>
+                        </subModelOperations>
+                      </subModelOperations>
+                    </subModelOperations>
+                  </subModelOperations>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:NodeCreationDescription" name="CreerDiode" nodeMappings="//@ownedViewpoints[name='catalogueViewpoint']/@ownedRepresentations[name='ComposantDiag']/@defaultLayer/@nodeMappings[name='ComposantNode']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="[container/]">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Composant" referenceName="composants" variableName="newvariable">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="identifiant" valueExpression="aql:'D' + (container.composants->size() + 1).toString()"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="type" valueExpression="Diode"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="materiau" valueExpression="Inconnu"/>
+                  <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="[self/]">
+                    <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Empreinte" referenceName="empreinte" variableName="newempreinte">
+                      <subModelOperations xsi:type="tool_1:SetValue" featureName="longueur" valueExpression="8.0"/>
+                      <subModelOperations xsi:type="tool_1:SetValue" featureName="largeur" valueExpression="4.0"/>
+                      <subModelOperations xsi:type="tool_1:SetValue" featureName="forme" valueExpression="RECTANGLE"/>
+                      <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="[self/]">
+                        <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Port" referenceName="port">
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="nom" valueExpression="A"/>
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="posX" valueExpression="0.0"/>
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="posY" valueExpression="0.0"/>
+                        </subModelOperations>
+                        <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Port" referenceName="port">
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="nom" valueExpression="B"/>
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="posX" valueExpression="8.0"/>
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="posY" valueExpression="0.0"/>
+                        </subModelOperations>
+                      </subModelOperations>
+                    </subModelOperations>
+                  </subModelOperations>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:NodeCreationDescription" name="CreerPort" nodeMappings="//@ownedViewpoints[name='catalogueViewpoint']/@ownedRepresentations[name='ComposantDiag']/@defaultLayer/@nodeMappings[name='ComposantNode']/@borderedNodeMappings[name='PortNode']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:container.empreinte">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Port" referenceName="port">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="posX" valueExpression="0.0"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="posY" valueExpression="0.0"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="nom" valueExpression="P"/>
+                </subModelOperations>
+                <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="var:container">
+                  <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:self.validateOrThrow()"/>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:NodeCreationDescription" name="CreerComposante" nodeMappings="//@ownedViewpoints[name='catalogueViewpoint']/@ownedRepresentations[name='ComposantDiag']/@defaultLayer/@nodeMappings[name='ComposantNode']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="[container/]">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Composant" referenceName="composants" variableName="newvariable">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="identifiant" valueExpression="aql:'X' + (container.composants->size() + 1).toString()"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="type" valueExpression="Composant"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="materiau" valueExpression="Inconnu"/>
+                  <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="[self/]">
+                    <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Empreinte" referenceName="empreinte" variableName="newempreinte">
+                      <subModelOperations xsi:type="tool_1:SetValue" featureName="longueur" valueExpression="10.0"/>
+                      <subModelOperations xsi:type="tool_1:SetValue" featureName="largeur" valueExpression="5.0"/>
+                      <subModelOperations xsi:type="tool_1:SetValue" featureName="forme" valueExpression="RECTANGLE"/>
+                      <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="[self/]">
+                        <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Port" referenceName="port">
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="posX" valueExpression="0.0"/>
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="posY" valueExpression="0.0"/>
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="nom" valueExpression="A"/>
+                        </subModelOperations>
+                        <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Port" referenceName="port">
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="posX" valueExpression="10.0"/>
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="posY" valueExpression="0.0"/>
+                          <subModelOperations xsi:type="tool_1:SetValue" featureName="nom" valueExpression="B"/>
+                        </subModelOperations>
+                      </subModelOperations>
+                    </subModelOperations>
+                  </subModelOperations>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:OperationAction" name="Valider Catalogue" forceRefresh="true">
+            <variable name="element"/>
+            <viewVariable name="elementView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="var:element">
+                <subModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:self.validateOrThrow()"/>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+        </toolSections>
+      </defaultLayer>
+    </ownedRepresentations>
+    <ownedRepresentations xsi:type="description_1:DiagramDescription" name="ComposantDetailsDiag" domainClass="catalogue::Composant" enablePopupBars="true">
+      <metamodel href="platform:/plugin/Catalogue/Catalogue.ecore#/"/>
+      <defaultLayer name="Default">
+        <nodeMappings name="MetadonneeNode" semanticCandidatesExpression="aql:self.metadonnee" synchronizationLock="true" domainClass="catalogue.Metadonnee">
+          <style xsi:type="style:SquareDescription" labelSize="10" labelExpression="aql:self.cle + ' : ' + self.valeur" sizeComputationExpression="10" labelPosition="node" resizeKind="NSEW">
+            <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <color xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='light_gray']"/>
+          </style>
+        </nodeMappings>
+        <nodeMappings name="ContrainteNode" semanticCandidatesExpression="aql:self.contrainte" synchronizationLock="true" domainClass="catalogue.Contrainte">
+          <style xsi:type="style:SquareDescription" labelSize="10" labelExpression="aql:(if self.nom &lt;> null then self.nom else 'Contrainte' endif) + ' [' + self.type.toString() + ']'" sizeComputationExpression="10" labelPosition="node" resizeKind="NSEW">
+            <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <color xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='white']"/>
+          </style>
+        </nodeMappings>
+        <containerMappings name="EmpreinteContainer" semanticCandidatesExpression="aql:Sequence{self.empreinte}" synchronizationLock="true" domainClass="catalogue.Empreinte">
+          <borderedNodeMappings name="PortNode" semanticCandidatesExpression="aql:self.port" synchronizationLock="true" domainClass="catalogue.Port">
+            <style xsi:type="style:SquareDescription" labelSize="10" labelExpression="feature:nom" sizeComputationExpression="1" labelPosition="node" resizeKind="NSEW">
+              <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <color xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='gray']"/>
+            </style>
+          </borderedNodeMappings>
+          <style xsi:type="style:FlatContainerStyleDescription" labelSize="11" labelExpression="aql:'Empreinte: ' + self.forme.toString() + ' ' + self.longueur.toString() + 'x' + self.largeur.toString()" labelPosition="border">
+            <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <backgroundColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='white']"/>
+            <foregroundColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='light_gray']"/>
+          </style>
+        </containerMappings>
+        <toolSections name="ÉditionComposant">
+          <ownedTools xsi:type="tool:ContainerCreationDescription" name="Créer empreinte (si absente)" containerMappings="//@ownedViewpoints[name='catalogueViewpoint']/@ownedRepresentations[name='ComposantDetailsDiag']/@defaultLayer/@containerMappings[name='EmpreinteContainer']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="var:container">
+                <subModelOperations xsi:type="tool_1:If" conditionExpression="aql:self.empreinte = null">
+                  <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Empreinte" referenceName="empreinte" variableName="newEmp">
+                    <subModelOperations xsi:type="tool_1:SetValue" featureName="forme" valueExpression="RECTANGLE"/>
+                    <subModelOperations xsi:type="tool_1:SetValue" featureName="longueur" valueExpression="10.0"/>
+                    <subModelOperations xsi:type="tool_1:SetValue" featureName="largeur" valueExpression="5.0"/>
+                  </subModelOperations>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:NodeCreationDescription" name="Ajouter métadonnée" nodeMappings="//@ownedViewpoints[name='catalogueViewpoint']/@ownedRepresentations[name='ComposantDetailsDiag']/@defaultLayer/@nodeMappings[name='MetadonneeNode']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="var:container">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Metadonnee" referenceName="metadonnee" variableName="newMeta">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="cle" valueExpression="newKey"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="valeur" valueExpression="newValue"/>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:NodeCreationDescription" name="Ajouter contrainte" nodeMappings="//@ownedViewpoints[name='catalogueViewpoint']/@ownedRepresentations[name='ComposantDetailsDiag']/@defaultLayer/@nodeMappings[name='ContrainteNode']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="var:container">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Contrainte" referenceName="contrainte" variableName="newConstraint">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="nom" valueExpression="C_new"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="type" valueExpression="GEOMETRIQUE"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="expression" valueExpression=""/>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:NodeCreationDescription" name="Ajouter port" nodeMappings="//@ownedViewpoints[name='catalogueViewpoint']/@ownedRepresentations[name='ComposantDetailsDiag']/@defaultLayer/@containerMappings[name='EmpreinteContainer']/@borderedNodeMappings[name='PortNode']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:container">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="catalogue::Port" referenceName="port" variableName="newPort">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="nom" valueExpression="P"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="posX" valueExpression="0.0"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="posY" valueExpression="0.0"/>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+        </toolSections>
+      </defaultLayer>
+    </ownedRepresentations>
+    <ownedJavaExtensions qualifiedClassName="Catalogue.design.Services"/>
+  </ownedViewpoints>
+</description:Group>

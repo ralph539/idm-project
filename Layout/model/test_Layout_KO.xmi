@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI
+    xmi:version="2.0"
+    xmlns:xmi="http://www.omg.org/XMI"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:layout="http://layout"
+    xmlns:netlist="http://netlist"
+    xmlns:catalogue="http://catalogue"
+    xsi:schemaLocation="http://layout layout.ecore http://netlist ../../Netlist/Netlist.ecore http://catalogue ../../Catalogue/Catalogue.ecore">
+
+  <!-- Layout KO : déclenche toutes les validations LayoutValidator -->
+  <layout:Layout xmi:id="LAYOUT_KO">
+    <boards xmi:id="CARTE_KO">
+
+      <!-- 2 couches FACE_DESSUS + nom dupliqué -->
+      <layers xmi:id="COUCHE_DESSUS_1" nom="CoucheExterne" type="FACE_DESSUS">
+
+        <!-- Placements : même composant placé 2 fois + chevauchement + contraintes catalogue -->
+        <composants x="10.0" y="10.0" rotation="0.0">
+          <composant href="#CI_A"/>
+        </composants>
+        <composants x="11.0" y="11.0" rotation="0.0">
+          <composant href="#CI_A"/>
+        </composants>
+
+        <!-- ComposantPosition proxy -->
+        <composants x="50.0" y="50.0" rotation="0.0">
+          <composant href="#CI_INEXISTANT"/>
+        </composants>
+
+      </layers>
+
+      <layers xmi:id="COUCHE_DESSUS_2" nom="CoucheExterne" type="FACE_DESSUS"/>
+
+      <!-- 2 couches FACE_DESSOUS -->
+      <layers xmi:id="COUCHE_DESSOUS_1" nom="CoucheDessous" type="FACE_DESSOUS">
+
+        <!-- Pistes : doublon de connexion + segment nul -->
+        <pistes>
+          <connexion href="#CONN1"/>
+          <points x="0.0" y="0.0"/>
+          <points x="10.0" y="0.0"/>
+        </pistes>
+        <pistes>
+          <connexion href="#CONN1"/>
+          <points x="0.0" y="0.0"/>
+          <points x="0.0" y="0.0"/>
+        </pistes>
+
+        <!-- Piste valide : connexion différente (sert aussi à déclencher source/target non placé) -->
+        <pistes>
+          <connexion href="#CONN2"/>
+          <points x="10.0" y="0.0"/>
+          <points x="20.0" y="0.0"/>
+        </pistes>
+
+        <!-- Piste sans connexion + < 2 points -->
+        <pistes>
+          <points x="1.0" y="1.0"/>
+        </pistes>
+
+        <!-- Piste avec connexion proxy -->
+        <pistes>
+          <connexion href="#CONN_PROXY"/>
+          <points x="2.0" y="2.0"/>
+          <points x="3.0" y="3.0"/>
+        </pistes>
+
+      </layers>
+
+      <layers xmi:id="COUCHE_DESSOUS_2" nom="AutreDessous" type="FACE_DESSOUS"/>
+
+      <!-- Couche interne avec composants (interdit) + ComposantPosition sans ComposantInstance -->
+      <layers xmi:id="COUCHE_INTERNE" nom="Interne" type="INTERNE">
+        <composants x="0.0" y="0.0" rotation="0.0"/>
+      </layers>
+
+    </boards>
+  </layout:Layout>
+
+  <!-- Netlist embarquée : permet de déclencher les erreurs de placement/routage -->
+  <netlist:Netlist xmi:id="NL_LAYOUT_KO" nom="Netlist_layout_KO">
+    <elements xmi:id="CI_A" nom="Composant_A" valeur="" commentaire="">
+      <definition href="#DEF_A"/>
+      <ports xmi:id="PI_A" nom="A">
+        <definition href="#PORT_DEF_A"/>
+      </ports>
+    </elements>
+    <elements xmi:id="CI_B" nom="Composant_B_non_place" valeur="" commentaire="">
+      <definition href="#DEF_B"/>
+      <ports xmi:id="PI_B" nom="B">
+        <definition href="#PORT_DEF_B"/>
+      </ports>
+    </elements>
+
+    <!-- Conn1 : source=CI_B (non placé) => message "source non placé" -->
+    <connexions xmi:id="CONN1" nom="Connexion_source_non_placee" source="#PI_B" target="#PI_A"/>
+    <!-- Conn2 : cible=CI_B (non placé) => message "cible non placé" -->
+    <connexions xmi:id="CONN2" nom="Connexion_cible_non_placee" source="#PI_A" target="#PI_B"/>
+    <!-- Conn3 : jamais routée => message "aucune piste" -->
+    <connexions xmi:id="CONN3" nom="Connexion_non_routee" source="#PI_A" target="#PI_A"/>
+  </netlist:Netlist>
+
+  <!-- Catalogue embarqué : déclenche les contraintes catalogue évaluées par LayoutValidator -->
+  <catalogue:Catalogue xmi:id="CATALOGUE_KO">
+    <composants xmi:id="DEF_A" identifiant="DEF_A" type="Test" materiau="Test">
+      <empreinte longueur="10.0" largeur="10.0" forme="RECTANGLE">
+        <port xmi:id="PORT_DEF_A" nom="A" posX="0.0" posY="0.0"/>
+      </empreinte>
+
+      <contrainte nom="SansExpression" expression="" type="GEOMETRIQUE"/>
+      <contrainte nom="ExpressionInvalide" expression="truc>=1" type="GEOMETRIQUE"/>
+      <contrainte nom="MauvaiseCouche" expression="layer=FACE_DESSOUS" type="GEOMETRIQUE"/>
+      <contrainte nom="RedondanceInsuffisante" expression="redondance>=2" type="REDONDANCE"/>
+      <contrainte nom="DistanceMini" expression="minDistance>=5" type="GEOMETRIQUE"/>
+      <contrainte nom="DistanceMeta" expression="minDistanceToMeta(categorie=chaleur)>=5" type="METADONNE_CARTE"/>
+      <contrainte nom="ToujoursFaux" expression="never" type="GEOMETRIQUE"/>
+    </composants>
+
+    <composants xmi:id="DEF_B" identifiant="DEF_B" type="Test" materiau="Test">
+      <empreinte longueur="10.0" largeur="10.0" forme="RECTANGLE">
+        <port xmi:id="PORT_DEF_B" nom="B" posX="0.0" posY="0.0"/>
+      </empreinte>
+    </composants>
+  </catalogue:Catalogue>
+
+</xmi:XMI>

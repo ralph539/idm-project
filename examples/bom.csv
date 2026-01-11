@@ -1,0 +1,10 @@
+;ID;Composant;Valeur;Matériau;Remarque;
+Composant Instance C1;C1;Condensateur;100 uF;Chimique;Condensateur d'entrée;
+Composant Instance C2;C2;Condensateur;100 uF;Chimique;Condensateur de filtrage;
+Composant Instance R1;R1;Résistance;50 Ω;;Résistance de charge;
+Composant Instance D1;D1;Diode;;Silicium;Diode de protection;
+Composant Instance C3;C3;Condensateur;100 uF;Chimique;Découplage;
+Composant Instance C4;C4;Condensateur;100 uF;Chimique;Découplage;
+Composant Instance R2;R2;Résistance;50 Ω;Carbone;Deuxième résistance;
+Composant Instance D1;D1;Diode;1N4148;Silicium;hello;
+Composant Instance C1;C1;Condensateur;100uF;Chimique;;

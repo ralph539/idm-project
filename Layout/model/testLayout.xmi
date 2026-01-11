@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layout:Layout
+    xmi:version="2.0"
+    xmlns:xmi="http://www.omg.org/XMI"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:layout="http://layout"
+  xsi:schemaLocation="http://layout layout.ecore http://netlist ../../Netlist/Netlist.ecore">
+
+  <boards>
+    <layers
+        nom="Couche dessus"
+        type="FACE_DESSUS">
+
+      <composants
+          x="10.0"
+          y="20.0"
+          rotation="0.0">
+        <composant
+            href="platform:/resource/Netlist/testNetlist.xmi#//@elements.0"/>
+      </composants>
+
+      <composants
+          x="30.0"
+          y="20.0"
+          rotation="0.0">
+        <composant
+            href="platform:/resource/Netlist/testNetlist.xmi#//@elements.1"/>
+      </composants>
+
+      <pistes>
+        <connexion
+            href="platform:/resource/Netlist/testNetlist.xmi#//@connexions.0"/>
+        <points x="10.0" y="20.0"/>
+        <points x="30.0" y="20.0"/>
+      </pistes>
+
+    </layers>
+  </boards>
+
+</layout:Layout>

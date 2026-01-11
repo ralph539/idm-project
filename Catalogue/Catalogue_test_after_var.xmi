@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogue:Catalogue xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:catalogue="http://catalogue">
+  <composants catalogue="/" identifiant="R1" type="Résistance" valeur="100 ohm" materiau="Cuivre" description="&quot;je suis une petite resistance&quot;">
+    <empreinte longueur="10.0" largeur="5.0">
+      <port nom="portR1" numero="1" posX="15.2" posY="14.6"/>
+      <port nom="portR1" numero="2" posX="15.2" posY="24.6"/>
+    </empreinte>
+    <metadonnee catalogue="/" cle="jsais pas" valeur="Nvidia"/>
+    <contrainte catalogue="/" nom="???" expression="???" type="METADONNE_CARTE"/>
+  </composants>
+</catalogue:Catalogue>

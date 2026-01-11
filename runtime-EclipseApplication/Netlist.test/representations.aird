@@ -1,0 +1,1201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/table/description/1.1.0" xmlns:description_2="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:netlist="http://netlist" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:table="http://www.eclipse.org/sirius/table/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/table/description/1.1.0 http://www.eclipse.org/sirius/table/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
+  <viewpoint:DAnalysis uid="_c8TBoOhEEfC6JKzL6sPbkw" selectedViews="_wvjwwOhEEfC6JKzL6sPbkw _Bh80YOu9EfCTFrbBG5gw4w" version="15.2.0.202303281325">
+    <semanticResources>Test_Netlist.xmi</semanticResources>
+    <semanticResources>platform:/resource/Catalogue.test/Test_Catalogue.xmi</semanticResources>
+    <ownedViews xmi:type="viewpoint:DView" uid="_sAW2sOhEEfC6JKzL6sPbkw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/resource/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_wvjwwOhEEfC6JKzL6sPbkw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']"/>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="__z946uptEfC09PC18I8wGg" name="new Bill Of Materials (BOM)" repPath="#__z5nYOptEfC09PC18I8wGg" changeId="1767798999704">
+        <description xmi:type="description_1:EditionTableDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='BillOfMaterials']"/>
+        <target xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+      </ownedRepresentationDescriptors>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_FrhiQupuEfC09PC18I8wGg" name="new Netlist - Commentaires" repPath="#_FrgT8OpuEfC09PC18I8wGg" changeId="1767647120149">
+        <description xmi:type="description_1:EditionTableDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistInfos']"/>
+        <target xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+      </ownedRepresentationDescriptors>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_YpnGTup6EfCdFMlOSSNSRw" name="new TableCommentaires" repPath="#_Ypg_oOp6EfCdFMlOSSNSRw" changeId="1767799024701">
+        <description xmi:type="description_1:EditionTableDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='TableCommentaires']"/>
+        <target xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+      </ownedRepresentationDescriptors>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_Jfp-4OvKEfCrdMbYdUZaQQ" name="new NetlistDiagram" repPath="#_JfVOwOvKEfCrdMbYdUZaQQ" changeId="1767798999704">
+        <description xmi:type="description_2:DiagramDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']"/>
+        <target xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+      </ownedRepresentationDescriptors>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_Bh80YOu9EfCTFrbBG5gw4w">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/resource/runtime-EclipseApplication/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']"/>
+    </ownedViews>
+  </viewpoint:DAnalysis>
+  <table:DTable uid="__z5nYOptEfC09PC18I8wGg" headerColumnWidth="294">
+    <target xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+    <lines xmi:type="table:DLine" uid="__z8DoOptEfC09PC18I8wGg" label="Composant Instance C1">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='BillOfMaterials']/@ownedLineMappings[name='LigneComposant']"/>
+      <cells xmi:type="table:DCell" uid="__z9RxOptEfC09PC18I8wGg" label="C1" column="__z9RwOptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="__z940OptEfC09PC18I8wGg" label="Condensateur d'entrée" column="__z9RwuptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_npbqo-pxEfCZIsC6w1bc6A" label="Condensateur" column="_npbqoOpxEfCZIsC6w1bc6A">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_a5Sjg-pyEfCfjp3Z_ZQCJA" label="100 uF" column="_a5RVYupyEfCfjp3Z_ZQCJA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_68U60Op1EfCAJ5nJp9OPFA" label="Chimique" column="_68UTwep1EfCAJ5nJp9OPFA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="__z8qseptEfC09PC18I8wGg" label="Composant Instance C2">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='BillOfMaterials']/@ownedLineMappings[name='LigneComposant']"/>
+      <cells xmi:type="table:DCell" uid="__z940uptEfC09PC18I8wGg" label="C2" column="__z9RwOptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="__z941OptEfC09PC18I8wGg" label="Condensateur de filtrage" column="__z9RwuptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_npcRs-pxEfCZIsC6w1bc6A" label="Condensateur" column="_npbqoOpxEfCZIsC6w1bc6A">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_a5Vm0upyEfCfjp3Z_ZQCJA" label="100 uF" column="_a5RVYupyEfCfjp3Z_ZQCJA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_68X-Jep1EfCAJ5nJp9OPFA" label="Chimique" column="_68UTwep1EfCAJ5nJp9OPFA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="__z8qs-ptEfC09PC18I8wGg" label="Composant Instance R1">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='BillOfMaterials']/@ownedLineMappings[name='LigneComposant']"/>
+      <cells xmi:type="table:DCell" uid="__z941uptEfC09PC18I8wGg" label="R1" column="__z9RwOptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="__z942OptEfC09PC18I8wGg" label="Résistance de charge" column="__z9RwuptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_npcRt-pxEfCZIsC6w1bc6A" label="Résistance" column="_npbqoOpxEfCZIsC6w1bc6A">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_a5Vm2epyEfCfjp3Z_ZQCJA" label="50 Ω" column="_a5RVYupyEfCfjp3Z_ZQCJA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_68YlNOp1EfCAJ5nJp9OPFA" column="_68UTwep1EfCAJ5nJp9OPFA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="__z8qteptEfC09PC18I8wGg" label="Composant Instance D1">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='BillOfMaterials']/@ownedLineMappings[name='LigneComposant']"/>
+      <cells xmi:type="table:DCell" uid="__z942uptEfC09PC18I8wGg" label="D1" column="__z9RwOptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="__z943OptEfC09PC18I8wGg" label="Diode de protection" column="__z9RwuptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_npc4w-pxEfCZIsC6w1bc6A" label="Diode" column="_npbqoOpxEfCZIsC6w1bc6A">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_a5WN4-pyEfCfjp3Z_ZQCJA" label="" column="_a5RVYupyEfCfjp3Z_ZQCJA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_68YlOup1EfCAJ5nJp9OPFA" label="Silicium" column="_68UTwep1EfCAJ5nJp9OPFA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="__z8qt-ptEfC09PC18I8wGg" label="Composant Instance C3">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='BillOfMaterials']/@ownedLineMappings[name='LigneComposant']"/>
+      <cells xmi:type="table:DCell" uid="__z943uptEfC09PC18I8wGg" label="C3" column="__z9RwOptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="__z944OptEfC09PC18I8wGg" label="Découplage" column="__z9RwuptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_npc4x-pxEfCZIsC6w1bc6A" label="Condensateur" column="_npbqoOpxEfCZIsC6w1bc6A">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_a5WN6upyEfCfjp3Z_ZQCJA" label="100 uF" column="_a5RVYupyEfCfjp3Z_ZQCJA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_68YlQOp1EfCAJ5nJp9OPFA" label="Chimique" column="_68UTwep1EfCAJ5nJp9OPFA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="__z8queptEfC09PC18I8wGg" label="Composant Instance C4">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='BillOfMaterials']/@ownedLineMappings[name='LigneComposant']"/>
+      <cells xmi:type="table:DCell" uid="__z944uptEfC09PC18I8wGg" label="C4" column="__z9RwOptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="__z945OptEfC09PC18I8wGg" label="Découplage" column="__z9RwuptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_npc4y-pxEfCZIsC6w1bc6A" label="Condensateur" column="_npbqoOpxEfCZIsC6w1bc6A">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_a5WN8epyEfCfjp3Z_ZQCJA" label="100 uF" column="_a5RVYupyEfCfjp3Z_ZQCJA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_68ZMROp1EfCAJ5nJp9OPFA" label="Chimique" column="_68UTwep1EfCAJ5nJp9OPFA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="__z8qu-ptEfC09PC18I8wGg" label="Composant Instance R2">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='BillOfMaterials']/@ownedLineMappings[name='LigneComposant']"/>
+      <cells xmi:type="table:DCell" uid="__z945uptEfC09PC18I8wGg" label="R2" column="__z9RwOptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="__z946OptEfC09PC18I8wGg" label="Deuxième résistance" column="__z9RwuptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_npc4z-pxEfCZIsC6w1bc6A" label="Résistance" column="_npbqoOpxEfCZIsC6w1bc6A">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_a5W09epyEfCfjp3Z_ZQCJA" label="50 Ω" column="_a5RVYupyEfCfjp3Z_ZQCJA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_68ZMSup1EfCAJ5nJp9OPFA" label="Carbone" column="_68UTwep1EfCAJ5nJp9OPFA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_2UGdF-vWEfCj3aJJNBC9VA" label="Composant Instance D1">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='BillOfMaterials']/@ownedLineMappings[name='LigneComposant']"/>
+      <cells xmi:type="table:DCell" uid="_2UHrRuvWEfCj3aJJNBC9VA" label="D1" column="__z9RwOptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_2UISQevWEfCj3aJJNBC9VA" label="Diode" column="_npbqoOpxEfCZIsC6w1bc6A">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_2UISQ-vWEfCj3aJJNBC9VA" label="1N4148" column="_a5RVYupyEfCfjp3Z_ZQCJA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_2UISRevWEfCj3aJJNBC9VA" label="Silicium" column="_68UTwep1EfCAJ5nJp9OPFA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_2UISR-vWEfCj3aJJNBC9VA" label="hello" column="__z9RwuptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_ZmoZ6-vbEfCwkuNCm1_ZeA" label="Composant Instance C1">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='BillOfMaterials']/@ownedLineMappings[name='LigneComposant']"/>
+      <cells xmi:type="table:DCell" uid="_ZmpA--vbEfCwkuNCm1_ZeA" label="C1" column="__z9RwOptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_ZmpA_evbEfCwkuNCm1_ZeA" label="Condensateur" column="_npbqoOpxEfCZIsC6w1bc6A">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_ZmpA_-vbEfCwkuNCm1_ZeA" label="100uF" column="_a5RVYupyEfCfjp3Z_ZQCJA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_ZmpBAevbEfCwkuNCm1_ZeA" label="Chimique" column="_68UTwep1EfCAJ5nJp9OPFA">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_ZmpBA-vbEfCwkuNCm1_ZeA" label="" column="__z9RwuptEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+      </cells>
+    </lines>
+    <columns xmi:type="table:DFeatureColumn" uid="__z9RwOptEfC09PC18I8wGg" label="ID" cells="__z941uptEfC09PC18I8wGg __z9RxOptEfC09PC18I8wGg __z940uptEfC09PC18I8wGg __z943uptEfC09PC18I8wGg __z945uptEfC09PC18I8wGg __z944uptEfC09PC18I8wGg __z942uptEfC09PC18I8wGg _2UHrRuvWEfCj3aJJNBC9VA _ZmpA--vbEfCwkuNCm1_ZeA" width="50" featureName="nom">
+      <originMapping xmi:type="description_1:FeatureColumnMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='BillOfMaterials']/@ownedColumnMappings[name='ID']"/>
+    </columns>
+    <columns xmi:type="table:DFeatureColumn" uid="_npbqoOpxEfCZIsC6w1bc6A" label="Composant" cells="_npcRt-pxEfCZIsC6w1bc6A _npbqo-pxEfCZIsC6w1bc6A _npcRs-pxEfCZIsC6w1bc6A _npc4x-pxEfCZIsC6w1bc6A _npc4z-pxEfCZIsC6w1bc6A _npc4y-pxEfCZIsC6w1bc6A _npc4w-pxEfCZIsC6w1bc6A _2UISQevWEfCj3aJJNBC9VA _ZmpA_evbEfCwkuNCm1_ZeA" width="134" featureName="definition">
+      <originMapping xmi:type="description_1:FeatureColumnMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='BillOfMaterials']/@ownedColumnMappings[name='Composant']"/>
+    </columns>
+    <columns xmi:type="table:DFeatureColumn" uid="_a5RVYupyEfCfjp3Z_ZQCJA" label="Valeur" cells="_a5Vm2epyEfCfjp3Z_ZQCJA _a5Sjg-pyEfCfjp3Z_ZQCJA _a5Vm0upyEfCfjp3Z_ZQCJA _a5WN6upyEfCfjp3Z_ZQCJA _a5W09epyEfCfjp3Z_ZQCJA _a5WN8epyEfCfjp3Z_ZQCJA _a5WN4-pyEfCfjp3Z_ZQCJA _2UISQ-vWEfCj3aJJNBC9VA _ZmpA_-vbEfCwkuNCm1_ZeA" width="84" featureName="valeur">
+      <originMapping xmi:type="description_1:FeatureColumnMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='BillOfMaterials']/@ownedColumnMappings[name='Valeur']"/>
+    </columns>
+    <columns xmi:type="table:DFeatureColumn" uid="_68UTwep1EfCAJ5nJp9OPFA" label="Matériau" cells="_68YlNOp1EfCAJ5nJp9OPFA _68U60Op1EfCAJ5nJp9OPFA _68X-Jep1EfCAJ5nJp9OPFA _68YlQOp1EfCAJ5nJp9OPFA _68ZMSup1EfCAJ5nJp9OPFA _68ZMROp1EfCAJ5nJp9OPFA _68YlOup1EfCAJ5nJp9OPFA _2UISRevWEfCj3aJJNBC9VA _ZmpBAevbEfCwkuNCm1_ZeA" width="110" featureName="definition">
+      <originMapping xmi:type="description_1:FeatureColumnMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='BillOfMaterials']/@ownedColumnMappings[name='Matériau']"/>
+    </columns>
+    <columns xmi:type="table:DFeatureColumn" uid="__z9RwuptEfC09PC18I8wGg" label="Remarque" cells="__z942OptEfC09PC18I8wGg __z940OptEfC09PC18I8wGg __z941OptEfC09PC18I8wGg __z944OptEfC09PC18I8wGg __z946OptEfC09PC18I8wGg __z945OptEfC09PC18I8wGg __z943OptEfC09PC18I8wGg _2UISR-vWEfCj3aJJNBC9VA _ZmpBA-vbEfCwkuNCm1_ZeA" featureName="commentaire">
+      <originMapping xmi:type="description_1:FeatureColumnMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='BillOfMaterials']/@ownedColumnMappings[name='Remarque']"/>
+    </columns>
+    <description xmi:type="description_1:EditionTableDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='BillOfMaterials']"/>
+  </table:DTable>
+  <table:DTable uid="_FrgT8OpuEfC09PC18I8wGg" headerColumnWidth="200">
+    <target xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+    <lines xmi:type="table:DLine" uid="_Frg7AOpuEfC09PC18I8wGg" label="Netlist Test_Netlist">
+      <target xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+      <semanticElements xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistInfos']/@ownedLineMappings[name='LigneCircuit']"/>
+      <cells xmi:type="table:DCell" uid="_FrhiIupuEfC09PC18I8wGg" label="Test_Netlist" column="_FrhiHupuEfC09PC18I8wGg">
+        <target xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+        <semanticElements xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_FrhiJOpuEfC09PC18I8wGg" label="Netlist de démonstration" column="_FrhiIOpuEfC09PC18I8wGg">
+        <target xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+        <semanticElements xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_FrhiFOpuEfC09PC18I8wGg" label="Composant Instance R1">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistInfos']/@ownedLineMappings[name='LigneComposantCommentaire']"/>
+      <cells xmi:type="table:DCell" uid="_FrhiLupuEfC09PC18I8wGg" label="R1" column="_FrhiHupuEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_FrhiMOpuEfC09PC18I8wGg" label="" column="_FrhiIOpuEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_FrhiHOpuEfC09PC18I8wGg" label="Composant Instance R2">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistInfos']/@ownedLineMappings[name='LigneComposantCommentaire']"/>
+      <cells xmi:type="table:DCell" uid="_FrhiPupuEfC09PC18I8wGg" label="R2" column="_FrhiHupuEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_FrhiQOpuEfC09PC18I8wGg" label="Deuxième résistance" column="_FrhiIOpuEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_FrhiFupuEfC09PC18I8wGg" label="Composant Instance D1">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistInfos']/@ownedLineMappings[name='LigneComposantCommentaire']"/>
+      <cells xmi:type="table:DCell" uid="_FrhiMupuEfC09PC18I8wGg" label="D1" column="_FrhiHupuEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_FrhiNOpuEfC09PC18I8wGg" label="" column="_FrhiIOpuEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_FrhiEOpuEfC09PC18I8wGg" label="Composant Instance C1">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistInfos']/@ownedLineMappings[name='LigneComposantCommentaire']"/>
+      <cells xmi:type="table:DCell" uid="_FrhiJupuEfC09PC18I8wGg" label="C1" column="_FrhiHupuEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_FrhiKOpuEfC09PC18I8wGg" label="" column="_FrhiIOpuEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_FrhiEupuEfC09PC18I8wGg" label="Composant Instance C1">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistInfos']/@ownedLineMappings[name='LigneComposantCommentaire']"/>
+      <cells xmi:type="table:DCell" uid="_FrhiKupuEfC09PC18I8wGg" label="C1" column="_FrhiHupuEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_FrhiLOpuEfC09PC18I8wGg" label="" column="_FrhiIOpuEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_FrhiGOpuEfC09PC18I8wGg" label="Composant Instance C1">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistInfos']/@ownedLineMappings[name='LigneComposantCommentaire']"/>
+      <cells xmi:type="table:DCell" uid="_FrhiNupuEfC09PC18I8wGg" label="C1" column="_FrhiHupuEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_FrhiOOpuEfC09PC18I8wGg" label="" column="_FrhiIOpuEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_FrhiGupuEfC09PC18I8wGg" label="Composant Instance C1">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistInfos']/@ownedLineMappings[name='LigneComposantCommentaire']"/>
+      <cells xmi:type="table:DCell" uid="_FrhiOupuEfC09PC18I8wGg" label="C1" column="_FrhiHupuEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_FrhiPOpuEfC09PC18I8wGg" label="" column="_FrhiIOpuEfC09PC18I8wGg">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      </cells>
+    </lines>
+    <columns xmi:type="table:DFeatureColumn" uid="_FrhiHupuEfC09PC18I8wGg" cells="_FrhiIupuEfC09PC18I8wGg _FrhiLupuEfC09PC18I8wGg _FrhiMupuEfC09PC18I8wGg _FrhiJupuEfC09PC18I8wGg _FrhiKupuEfC09PC18I8wGg _FrhiPupuEfC09PC18I8wGg _FrhiNupuEfC09PC18I8wGg _FrhiOupuEfC09PC18I8wGg" width="835" featureName="nom">
+      <originMapping xmi:type="description_1:FeatureColumnMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistInfos']/@ownedColumnMappings[name='Nom']"/>
+    </columns>
+    <columns xmi:type="table:DFeatureColumn" uid="_FrhiIOpuEfC09PC18I8wGg" cells="_FrhiJOpuEfC09PC18I8wGg _FrhiMOpuEfC09PC18I8wGg _FrhiNOpuEfC09PC18I8wGg _FrhiKOpuEfC09PC18I8wGg _FrhiLOpuEfC09PC18I8wGg _FrhiQOpuEfC09PC18I8wGg _FrhiOOpuEfC09PC18I8wGg _FrhiPOpuEfC09PC18I8wGg" featureName="commentaire">
+      <originMapping xmi:type="description_1:FeatureColumnMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistInfos']/@ownedColumnMappings[name='Commentaire']"/>
+    </columns>
+    <description xmi:type="description_1:EditionTableDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistInfos']"/>
+  </table:DTable>
+  <table:DTable uid="_Ypg_oOp6EfCdFMlOSSNSRw" headerColumnWidth="301">
+    <target xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+    <lines xmi:type="table:DLine" uid="_qN8IgOtSEfCOcvK_EkHvcQ" label="Netlist Test_Netlist">
+      <target xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+      <semanticElements xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='TableCommentaires']/@ownedLineMappings[name='LigneNetlist']"/>
+      <cells xmi:type="table:DCell" uid="_qN8vkutSEfCOcvK_EkHvcQ" label="Test_Netlist" column="_YpkqAOp6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+        <semanticElements xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_qN8vlOtSEfCOcvK_EkHvcQ" label="Netlist de démonstraghjgjtion" column="_YpkqAup6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+        <semanticElements xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_Ypjb4Op6EfCdFMlOSSNSRw" label="Composant Instance C1">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='TableCommentaires']/@ownedLineMappings[name='LigneCircuit']"/>
+      <cells xmi:type="table:DCell" uid="_YplREOp6EfCdFMlOSSNSRw" label="C1" column="_YpkqAOp6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_YpmfMep6EfCdFMlOSSNSRw" label="Condensateur d'entrée" column="_YpkqAup6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_YpkC8Op6EfCdFMlOSSNSRw" label="Composant Instance C2">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='TableCommentaires']/@ownedLineMappings[name='LigneCircuit']"/>
+      <cells xmi:type="table:DCell" uid="_YpmfM-p6EfCdFMlOSSNSRw" label="C2" column="_YpkqAOp6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_YpmfNep6EfCdFMlOSSNSRw" label="Condensateur de filtrage" column="_YpkqAup6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_YpkC8up6EfCdFMlOSSNSRw" label="Composant Instance R1">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='TableCommentaires']/@ownedLineMappings[name='LigneCircuit']"/>
+      <cells xmi:type="table:DCell" uid="_YpmfN-p6EfCdFMlOSSNSRw" label="R1" column="_YpkqAOp6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_YpmfOep6EfCdFMlOSSNSRw" label="Résistance de charge" column="_YpkqAup6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_YpkC9Op6EfCdFMlOSSNSRw" label="Composant Instance D1">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='TableCommentaires']/@ownedLineMappings[name='LigneCircuit']"/>
+      <cells xmi:type="table:DCell" uid="_YpmfO-p6EfCdFMlOSSNSRw" label="D1" column="_YpkqAOp6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_YpnGQOp6EfCdFMlOSSNSRw" label="Diode de protection" column="_YpkqAup6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_YpkC9up6EfCdFMlOSSNSRw" label="Composant Instance C3">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='TableCommentaires']/@ownedLineMappings[name='LigneCircuit']"/>
+      <cells xmi:type="table:DCell" uid="_YpnGQup6EfCdFMlOSSNSRw" label="C3" column="_YpkqAOp6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_YpnGROp6EfCdFMlOSSNSRw" label="Découplage" column="_YpkqAup6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_YpkC-Op6EfCdFMlOSSNSRw" label="Composant Instance C4">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='TableCommentaires']/@ownedLineMappings[name='LigneCircuit']"/>
+      <cells xmi:type="table:DCell" uid="_YpnGRup6EfCdFMlOSSNSRw" label="C4" column="_YpkqAOp6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_YpnGSOp6EfCdFMlOSSNSRw" label="Découplage" column="_YpkqAup6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_YpkC-up6EfCdFMlOSSNSRw" label="Composant Instance R2">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='TableCommentaires']/@ownedLineMappings[name='LigneCircuit']"/>
+      <cells xmi:type="table:DCell" uid="_YpnGSup6EfCdFMlOSSNSRw" label="R2" column="_YpkqAOp6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_YpnGTOp6EfCdFMlOSSNSRw" label="Deuxième résistance" column="_YpkqAup6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_2UPnCOvWEfCj3aJJNBC9VA" label="Composant Instance D1">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='TableCommentaires']/@ownedLineMappings[name='LigneCircuit']"/>
+      <cells xmi:type="table:DCell" uid="_2UQOEOvWEfCj3aJJNBC9VA" label="D1" column="_YpkqAOp6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_2UQOEuvWEfCj3aJJNBC9VA" label="hello" column="_YpkqAup6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+      </cells>
+    </lines>
+    <lines xmi:type="table:DLine" uid="_ZmoZyevbEfCwkuNCm1_ZeA" label="Composant Instance C1">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+      <originMapping xmi:type="description_1:LineMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='TableCommentaires']/@ownedLineMappings[name='LigneCircuit']"/>
+      <cells xmi:type="table:DCell" uid="_ZmoZ3-vbEfCwkuNCm1_ZeA" label="C1" column="_YpkqAOp6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+      </cells>
+      <cells xmi:type="table:DCell" uid="_ZmoZ4evbEfCwkuNCm1_ZeA" label="" column="_YpkqAup6EfCdFMlOSSNSRw">
+        <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+        <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+      </cells>
+    </lines>
+    <columns xmi:type="table:DFeatureColumn" uid="_YpkqAOp6EfCdFMlOSSNSRw" label="ID" cells="_YplREOp6EfCdFMlOSSNSRw _YpmfM-p6EfCdFMlOSSNSRw _YpmfN-p6EfCdFMlOSSNSRw _YpmfO-p6EfCdFMlOSSNSRw _YpnGQup6EfCdFMlOSSNSRw _qN8vkutSEfCOcvK_EkHvcQ _YpnGRup6EfCdFMlOSSNSRw _YpnGSup6EfCdFMlOSSNSRw _2UQOEOvWEfCj3aJJNBC9VA _ZmoZ3-vbEfCwkuNCm1_ZeA" width="106" featureName="nom">
+      <originMapping xmi:type="description_1:FeatureColumnMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='TableCommentaires']/@ownedColumnMappings[name='ID']"/>
+    </columns>
+    <columns xmi:type="table:DFeatureColumn" uid="_YpkqAup6EfCdFMlOSSNSRw" label="Remarque" cells="_YpmfMep6EfCdFMlOSSNSRw _YpmfNep6EfCdFMlOSSNSRw _YpmfOep6EfCdFMlOSSNSRw _YpnGQOp6EfCdFMlOSSNSRw _YpnGROp6EfCdFMlOSSNSRw _qN8vlOtSEfCOcvK_EkHvcQ _YpnGSOp6EfCdFMlOSSNSRw _YpnGTOp6EfCdFMlOSSNSRw _2UQOEuvWEfCj3aJJNBC9VA _ZmoZ4evbEfCwkuNCm1_ZeA" featureName="commentaire">
+      <originMapping xmi:type="description_1:FeatureColumnMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='TableCommentaires']/@ownedColumnMappings[name='Commentaire']"/>
+    </columns>
+    <description xmi:type="description_1:EditionTableDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='TableCommentaires']"/>
+  </table:DTable>
+  <diagram:DSemanticDiagram uid="_JfVOwOvKEfCrdMbYdUZaQQ">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_JfuQUOvKEfCrdMbYdUZaQQ" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_JfuQUevKEfCrdMbYdUZaQQ" type="Sirius" element="_JfVOwOvKEfCrdMbYdUZaQQ" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_JjJXwOvKEfCrdMbYdUZaQQ" type="2001" element="_Jh-6IOvKEfCrdMbYdUZaQQ">
+          <children xmi:type="notation:Node" xmi:id="_JjKl4OvKEfCrdMbYdUZaQQ" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_JjKl4evKEfCrdMbYdUZaQQ" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjOQQOvKEfCrdMbYdUZaQQ" type="3001" element="_Jif3gOvKEfCrdMbYdUZaQQ">
+            <children xmi:type="notation:Node" xmi:id="_JjOQQ-vKEfCrdMbYdUZaQQ" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_JjOQROvKEfCrdMbYdUZaQQ" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_JjVlAOvKEfCrdMbYdUZaQQ" type="3003" element="_JikI8OvKEfCrdMbYdUZaQQ">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_JjVlAevKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjVlAuvKEfCrdMbYdUZaQQ"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JjOQQevKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjOQQuvKEfCrdMbYdUZaQQ" x="112" y="5" width="20" height="20"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjUW4OvKEfCrdMbYdUZaQQ" type="3001" element="_JikwAevKEfCrdMbYdUZaQQ">
+            <children xmi:type="notation:Node" xmi:id="_JjUW4-vKEfCrdMbYdUZaQQ" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_JjUW5OvKEfCrdMbYdUZaQQ" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_JjVlA-vKEfCrdMbYdUZaQQ" type="3003" element="_JinMQOvKEfCrdMbYdUZaQQ">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_JjVlBOvKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjVlBevKEfCrdMbYdUZaQQ"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JjUW4evKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjUW4uvKEfCrdMbYdUZaQQ" x="45" y="72" width="20" height="20"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjU98OvKEfCrdMbYdUZaQQ" type="3003" element="_JiR1EOvKEfCrdMbYdUZaQQ">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JjU98evKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjU98uvKEfCrdMbYdUZaQQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_JjJXwevKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjJXwuvKEfCrdMbYdUZaQQ" x="35" y="45" width="120" height="80"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_JjL0AOvKEfCrdMbYdUZaQQ" type="2001" element="_JiX7sOvKEfCrdMbYdUZaQQ">
+          <children xmi:type="notation:Node" xmi:id="_JjL0A-vKEfCrdMbYdUZaQQ" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_JjL0BOvKEfCrdMbYdUZaQQ" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjVlBuvKEfCrdMbYdUZaQQ" type="3001" element="_JioaYOvKEfCrdMbYdUZaQQ">
+            <children xmi:type="notation:Node" xmi:id="_JjWMEOvKEfCrdMbYdUZaQQ" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_JjWMEevKEfCrdMbYdUZaQQ" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_JjXaMOvKEfCrdMbYdUZaQQ" type="3003" element="_JioaYevKEfCrdMbYdUZaQQ">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_JjXaMevKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjXaMuvKEfCrdMbYdUZaQQ"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JjVlB-vKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjVlCOvKEfCrdMbYdUZaQQ" x="-12" width="20" height="20"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjWMEuvKEfCrdMbYdUZaQQ" type="3001" element="_JioaY-vKEfCrdMbYdUZaQQ">
+            <children xmi:type="notation:Node" xmi:id="_JjWzIOvKEfCrdMbYdUZaQQ" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_JjWzIevKEfCrdMbYdUZaQQ" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_JjXaM-vKEfCrdMbYdUZaQQ" type="3003" element="_JioaZOvKEfCrdMbYdUZaQQ">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_JjXaNOvKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjXaNevKEfCrdMbYdUZaQQ"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JjWME-vKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjWMFOvKEfCrdMbYdUZaQQ" x="112" y="20" width="20" height="20"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjWzIuvKEfCrdMbYdUZaQQ" type="3003" element="_JiYiwOvKEfCrdMbYdUZaQQ">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JjWzI-vKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjWzJOvKEfCrdMbYdUZaQQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_JjL0AevKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjL0AuvKEfCrdMbYdUZaQQ" x="245" y="290" width="120" height="80"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_JjMbEOvKEfCrdMbYdUZaQQ" type="2001" element="_JiZJ0OvKEfCrdMbYdUZaQQ">
+          <children xmi:type="notation:Node" xmi:id="_JjMbE-vKEfCrdMbYdUZaQQ" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_JjMbFOvKEfCrdMbYdUZaQQ" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjYoUOvKEfCrdMbYdUZaQQ" type="3003" element="_JiaX8OvKEfCrdMbYdUZaQQ">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JjYoUevKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjYoUuvKEfCrdMbYdUZaQQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_JjMbEevKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjMbEuvKEfCrdMbYdUZaQQ" x="480" y="305" width="120" height="80"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_JjMbFevKEfCrdMbYdUZaQQ" type="2001" element="_JibmEOvKEfCrdMbYdUZaQQ">
+          <children xmi:type="notation:Node" xmi:id="_JjNCIOvKEfCrdMbYdUZaQQ" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_JjNCIevKEfCrdMbYdUZaQQ" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjZPY-vKEfCrdMbYdUZaQQ" type="3001" element="_JirdsOvKEfCrdMbYdUZaQQ">
+            <children xmi:type="notation:Node" xmi:id="_JjZPZuvKEfCrdMbYdUZaQQ" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_JjZPZ-vKEfCrdMbYdUZaQQ" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_JjZ2devKEfCrdMbYdUZaQQ" type="3003" element="_JisEwOvKEfCrdMbYdUZaQQ">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_JjZ2duvKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjZ2d-vKEfCrdMbYdUZaQQ"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JjZPZOvKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjZPZevKEfCrdMbYdUZaQQ" x="-12" y="30" width="20" height="20"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjZPaOvKEfCrdMbYdUZaQQ" type="3001" element="_JisEwuvKEfCrdMbYdUZaQQ">
+            <children xmi:type="notation:Node" xmi:id="_JjZ2cOvKEfCrdMbYdUZaQQ" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_JjZ2cevKEfCrdMbYdUZaQQ" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_JjadgOvKEfCrdMbYdUZaQQ" type="3003" element="_JisEw-vKEfCrdMbYdUZaQQ">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_JjadgevKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjadguvKEfCrdMbYdUZaQQ"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JjZPaevKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjZPauvKEfCrdMbYdUZaQQ" x="112" y="35" width="20" height="20"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjZ2cuvKEfCrdMbYdUZaQQ" type="3003" element="_JicNIOvKEfCrdMbYdUZaQQ">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JjZ2c-vKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjZ2dOvKEfCrdMbYdUZaQQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_JjMbFuvKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjMbF-vKEfCrdMbYdUZaQQ" x="425" y="20" width="120" height="80"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_JjNCIuvKEfCrdMbYdUZaQQ" type="2001" element="_JidbQOvKEfCrdMbYdUZaQQ">
+          <children xmi:type="notation:Node" xmi:id="_JjNCJevKEfCrdMbYdUZaQQ" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_JjNCJuvKEfCrdMbYdUZaQQ" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Jjadg-vKEfCrdMbYdUZaQQ" type="3001" element="_Jisr0OvKEfCrdMbYdUZaQQ">
+            <children xmi:type="notation:Node" xmi:id="_JjbEkOvKEfCrdMbYdUZaQQ" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_JjbEkevKEfCrdMbYdUZaQQ" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_JjbrpevKEfCrdMbYdUZaQQ" type="3003" element="_Jisr0evKEfCrdMbYdUZaQQ">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_JjbrpuvKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Jjbrp-vKEfCrdMbYdUZaQQ"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JjadhOvKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjadhevKEfCrdMbYdUZaQQ" x="-12" y="25" width="20" height="20"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjbEkuvKEfCrdMbYdUZaQQ" type="3001" element="_JitS4OvKEfCrdMbYdUZaQQ">
+            <children xmi:type="notation:Node" xmi:id="_JjbroOvKEfCrdMbYdUZaQQ" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_JjbroevKEfCrdMbYdUZaQQ" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_JjcSsOvKEfCrdMbYdUZaQQ" type="3003" element="_JitS4evKEfCrdMbYdUZaQQ">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_JjcSsevKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjcSsuvKEfCrdMbYdUZaQQ"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JjbEk-vKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjbElOvKEfCrdMbYdUZaQQ" x="112" y="30" width="20" height="20"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjbrouvKEfCrdMbYdUZaQQ" type="3003" element="_JieCUOvKEfCrdMbYdUZaQQ">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_Jjbro-vKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjbrpOvKEfCrdMbYdUZaQQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_JjNCI-vKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjNCJOvKEfCrdMbYdUZaQQ" x="705" y="191" width="120" height="80"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_JjNCJ-vKEfCrdMbYdUZaQQ" type="2001" element="_JieCUuvKEfCrdMbYdUZaQQ">
+          <children xmi:type="notation:Node" xmi:id="_JjNpMOvKEfCrdMbYdUZaQQ" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_JjNpMevKEfCrdMbYdUZaQQ" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjcSs-vKEfCrdMbYdUZaQQ" type="3001" element="_JitS4-vKEfCrdMbYdUZaQQ">
+            <children xmi:type="notation:Node" xmi:id="_JjcStuvKEfCrdMbYdUZaQQ" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_JjcSt-vKEfCrdMbYdUZaQQ" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Jjdg0-vKEfCrdMbYdUZaQQ" type="3003" element="_Jit58OvKEfCrdMbYdUZaQQ">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_Jjdg1OvKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Jjdg1evKEfCrdMbYdUZaQQ"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JjcStOvKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjcStevKEfCrdMbYdUZaQQ" x="112" y="30" width="20" height="20"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjcSuOvKEfCrdMbYdUZaQQ" type="3001" element="_Jit58uvKEfCrdMbYdUZaQQ">
+            <children xmi:type="notation:Node" xmi:id="_Jjc5wOvKEfCrdMbYdUZaQQ" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Jjc5wevKEfCrdMbYdUZaQQ" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Jjdg1uvKEfCrdMbYdUZaQQ" type="3003" element="_Jit58-vKEfCrdMbYdUZaQQ">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_Jjdg1-vKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Jjdg2OvKEfCrdMbYdUZaQQ"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JjcSuevKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjcSuuvKEfCrdMbYdUZaQQ" x="-12" y="21" width="20" height="20"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Jjdg0OvKEfCrdMbYdUZaQQ" type="3003" element="_JiepYOvKEfCrdMbYdUZaQQ">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_Jjdg0evKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Jjdg0uvKEfCrdMbYdUZaQQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_JjNCKOvKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjNCKevKEfCrdMbYdUZaQQ" x="35" y="270" width="120" height="80"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_JjNpMuvKEfCrdMbYdUZaQQ" type="2001" element="_JiepYuvKEfCrdMbYdUZaQQ">
+          <children xmi:type="notation:Node" xmi:id="_JjNpNevKEfCrdMbYdUZaQQ" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_JjNpNuvKEfCrdMbYdUZaQQ" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjeH4OvKEfCrdMbYdUZaQQ" type="3001" element="_JiuhAOvKEfCrdMbYdUZaQQ">
+            <children xmi:type="notation:Node" xmi:id="_JjeH4-vKEfCrdMbYdUZaQQ" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_JjeH5OvKEfCrdMbYdUZaQQ" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Jjeu8-vKEfCrdMbYdUZaQQ" type="3003" element="_JiuhAevKEfCrdMbYdUZaQQ">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_Jjeu9OvKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Jjeu9evKEfCrdMbYdUZaQQ"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JjeH4evKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjeH4uvKEfCrdMbYdUZaQQ" x="-12" y="25" width="20" height="20"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjeH5evKEfCrdMbYdUZaQQ" type="3001" element="_JiuhA-vKEfCrdMbYdUZaQQ">
+            <children xmi:type="notation:Node" xmi:id="_JjeH6OvKEfCrdMbYdUZaQQ" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_JjeH6evKEfCrdMbYdUZaQQ" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Jjeu9uvKEfCrdMbYdUZaQQ" type="3003" element="_JiuhBOvKEfCrdMbYdUZaQQ">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_Jjeu9-vKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Jjeu-OvKEfCrdMbYdUZaQQ"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_JjeH5uvKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjeH5-vKEfCrdMbYdUZaQQ" x="45" y="72" width="20" height="20"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Jjeu8OvKEfCrdMbYdUZaQQ" type="3003" element="_JifQcOvKEfCrdMbYdUZaQQ">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_Jjeu8evKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Jjeu8uvKEfCrdMbYdUZaQQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_JjNpM-vKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjNpNOvKEfCrdMbYdUZaQQ" x="695" y="35" width="120" height="80"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_2UQOFOvWEfCj3aJJNBC9VA" type="2001" element="_2UFO8OvWEfCj3aJJNBC9VA">
+          <children xmi:type="notation:Node" xmi:id="_2UQOF-vWEfCj3aJJNBC9VA" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_2UQOGOvWEfCj3aJJNBC9VA" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_2UQ1IOvWEfCj3aJJNBC9VA" type="3003" element="_2UFO8evWEfCj3aJJNBC9VA">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_2UQ1IevWEfCj3aJJNBC9VA" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_2UQ1IuvWEfCj3aJJNBC9VA"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_3wSuQOvWEfCj3aJJNBC9VA" type="3001" element="_3wNOuevWEfCj3aJJNBC9VA">
+            <children xmi:type="notation:Node" xmi:id="_3wSuQ-vWEfCj3aJJNBC9VA" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_3wSuROvWEfCj3aJJNBC9VA" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_3wT8YOvWEfCj3aJJNBC9VA" type="3003" element="_3wNOuuvWEfCj3aJJNBC9VA">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_3wT8YevWEfCj3aJJNBC9VA" fontName="Ubuntu Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3wT8YuvWEfCj3aJJNBC9VA"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_3wSuQevWEfCj3aJJNBC9VA" fontName="Ubuntu Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3wSuQuvWEfCj3aJJNBC9VA" x="112" y="25" width="20" height="20"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_3wTVUOvWEfCj3aJJNBC9VA" type="3001" element="_3wN1wOvWEfCj3aJJNBC9VA">
+            <children xmi:type="notation:Node" xmi:id="_3wTVU-vWEfCj3aJJNBC9VA" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_3wTVVOvWEfCj3aJJNBC9VA" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_3wT8Y-vWEfCj3aJJNBC9VA" type="3003" element="_3wN1wevWEfCj3aJJNBC9VA">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_3wT8ZOvWEfCj3aJJNBC9VA" fontName="Ubuntu Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3wT8ZevWEfCj3aJJNBC9VA"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_3wTVUevWEfCj3aJJNBC9VA" fontName="Ubuntu Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3wTVUuvWEfCj3aJJNBC9VA" x="-12" y="25" width="20" height="20"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_2UQOFevWEfCj3aJJNBC9VA" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_2UQOFuvWEfCj3aJJNBC9VA" x="135" y="175" width="120" height="80"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_ZmrdEOvbEfCwkuNCm1_ZeA" type="2001" element="_ZmnLoOvbEfCwkuNCm1_ZeA">
+          <children xmi:type="notation:Node" xmi:id="_ZmrdE-vbEfCwkuNCm1_ZeA" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_ZmrdFOvbEfCwkuNCm1_ZeA" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ZmrdFevbEfCwkuNCm1_ZeA" type="3003" element="_ZmnLoevbEfCwkuNCm1_ZeA">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_ZmrdFuvbEfCwkuNCm1_ZeA" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZmrdF-vbEfCwkuNCm1_ZeA"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_by1LkOvbEfCwkuNCm1_ZeA" type="3001" element="_byzWdOvbEfCwkuNCm1_ZeA">
+            <children xmi:type="notation:Node" xmi:id="_by1Lk-vbEfCwkuNCm1_ZeA" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_by1LlOvbEfCwkuNCm1_ZeA" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_by1LmuvbEfCwkuNCm1_ZeA" type="3003" element="_byzWdevbEfCwkuNCm1_ZeA">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_by1Lm-vbEfCwkuNCm1_ZeA" fontName="Ubuntu Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_by1LnOvbEfCwkuNCm1_ZeA"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_by1LkevbEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_by1LkuvbEfCwkuNCm1_ZeA" x="-12" width="20" height="20"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_by1LlevbEfCwkuNCm1_ZeA" type="3001" element="_byzWd-vbEfCwkuNCm1_ZeA">
+            <children xmi:type="notation:Node" xmi:id="_by1LmOvbEfCwkuNCm1_ZeA" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_by1LmevbEfCwkuNCm1_ZeA" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_by1yoOvbEfCwkuNCm1_ZeA" type="3003" element="_byzWeOvbEfCwkuNCm1_ZeA">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_by1yoevbEfCwkuNCm1_ZeA" fontName="Ubuntu Sans"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_by1youvbEfCwkuNCm1_ZeA"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_by1LluvbEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_by1Ll-vbEfCwkuNCm1_ZeA" x="-12" y="25" width="20" height="20"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_ZmrdEevbEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZmrdEuvbEfCwkuNCm1_ZeA" x="175" y="410" width="120" height="80"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_JfuQUuvKEfCrdMbYdUZaQQ"/>
+        <edges xmi:type="notation:Edge" xmi:id="_JjpHDOvKEfCrdMbYdUZaQQ" type="4001" element="_Ji45EOvKEfCrdMbYdUZaQQ" source="_JjOQQOvKEfCrdMbYdUZaQQ" target="_JjZPY-vKEfCrdMbYdUZaQQ">
+          <children xmi:type="notation:Node" xmi:id="_JjpuEOvKEfCrdMbYdUZaQQ" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjpuEevKEfCrdMbYdUZaQQ" x="8" y="-11"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjpuEuvKEfCrdMbYdUZaQQ" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjpuE-vKEfCrdMbYdUZaQQ" x="4" y="4"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjpuFOvKEfCrdMbYdUZaQQ" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjpuFevKEfCrdMbYdUZaQQ" x="29" y="4"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_JjpHDevKEfCrdMbYdUZaQQ"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_JjpHDuvKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_JjpHD-vKEfCrdMbYdUZaQQ" points="[10, 0, -256, 0]$[256, 0, -10, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_JjpuFuvKEfCrdMbYdUZaQQ" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_JjpuF-vKEfCrdMbYdUZaQQ" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_JjpuGOvKEfCrdMbYdUZaQQ" type="4001" element="_Ji5gIuvKEfCrdMbYdUZaQQ" source="_JjVlBuvKEfCrdMbYdUZaQQ" target="_JjcSs-vKEfCrdMbYdUZaQQ">
+          <children xmi:type="notation:Node" xmi:id="_JjpuHOvKEfCrdMbYdUZaQQ" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjpuHevKEfCrdMbYdUZaQQ" y="4"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjpuHuvKEfCrdMbYdUZaQQ" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjpuH-vKEfCrdMbYdUZaQQ" x="10" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_JjpuIOvKEfCrdMbYdUZaQQ" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JjqVIOvKEfCrdMbYdUZaQQ" x="7" y="7"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_JjpuGevKEfCrdMbYdUZaQQ"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_JjpuGuvKEfCrdMbYdUZaQQ" fontName="Ubuntu Sans" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_JjpuG-vKEfCrdMbYdUZaQQ" points="[-10, 1, 76, -9]$[-76, 8, 10, -2]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_JjqVIevKEfCrdMbYdUZaQQ" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_JjqVIuvKEfCrdMbYdUZaQQ" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_8m535OvWEfCj3aJJNBC9VA" type="4001" element="_8mzKMOvWEfCj3aJJNBC9VA" source="_3wTVUOvWEfCj3aJJNBC9VA" target="_JjpHDOvKEfCrdMbYdUZaQQ">
+          <children xmi:type="notation:Node" xmi:id="_8m536OvWEfCj3aJJNBC9VA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8m536evWEfCj3aJJNBC9VA" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_8m536uvWEfCj3aJJNBC9VA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8m536-vWEfCj3aJJNBC9VA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_8m537OvWEfCj3aJJNBC9VA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8m537evWEfCj3aJJNBC9VA" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_8m535evWEfCj3aJJNBC9VA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_8m535uvWEfCj3aJJNBC9VA" fontName="Ubuntu Sans" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_8m535-vWEfCj3aJJNBC9VA" points="[0, 0, -110, 119]$[110, -119, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_8m6e8OvWEfCj3aJJNBC9VA" id="(0.6,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_8m6e8evWEfCj3aJJNBC9VA" id="(0.33807829181494664,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_jUe_IOvbEfCwkuNCm1_ZeA" type="4001" element="_jUb74OvbEfCwkuNCm1_ZeA" source="_by1LkOvbEfCwkuNCm1_ZeA" target="_JjWMEuvKEfCrdMbYdUZaQQ">
+          <children xmi:type="notation:Node" xmi:id="_jUfmMOvbEfCwkuNCm1_ZeA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jUfmMevbEfCwkuNCm1_ZeA" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_jUfmMuvbEfCwkuNCm1_ZeA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jUfmM-vbEfCwkuNCm1_ZeA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_jUgNQOvbEfCwkuNCm1_ZeA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jUgNQevbEfCwkuNCm1_ZeA" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_jUe_IevbEfCwkuNCm1_ZeA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_jUe_IuvbEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_jUe_I-vbEfCwkuNCm1_ZeA" points="[0, 0, -174, 100]$[174, -100, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_jUgNQuvbEfCwkuNCm1_ZeA" id="(1.0,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_jUgNQ-vbEfCwkuNCm1_ZeA" id="(0.0,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_uCey4OvbEfCwkuNCm1_ZeA" type="4001" element="_uCcWouvbEfCwkuNCm1_ZeA" source="_JjpHDOvKEfCrdMbYdUZaQQ" target="_8m535OvWEfCj3aJJNBC9VA">
+          <children xmi:type="notation:Node" xmi:id="_uCey5OvbEfCwkuNCm1_ZeA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uCey5evbEfCwkuNCm1_ZeA" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_uCey5uvbEfCwkuNCm1_ZeA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uCey5-vbEfCwkuNCm1_ZeA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_uCey6OvbEfCwkuNCm1_ZeA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uCey6evbEfCwkuNCm1_ZeA" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_uCey4evbEfCwkuNCm1_ZeA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_uCey4uvbEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uCey4-vbEfCwkuNCm1_ZeA" points="[0, 0, 88, -25]$[-88, 25, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uCey6uvbEfCwkuNCm1_ZeA" id="(0.737410071942446,1.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uCey6-vbEfCwkuNCm1_ZeA" id="(1.0,0.35428571428571426)"/>
+        </edges>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_JjCDBOvKEfCrdMbYdUZaQQ" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_JjCDBevKEfCrdMbYdUZaQQ"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_Jh-6IOvKEfCrdMbYdUZaQQ" name="C1 : &#xA;100 uF" tooltipText="Condensateur d'entrée" width="12" height="8" resizeKind="NSEW">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.0"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_Jif3gOvKEfCrdMbYdUZaQQ" name="A" outgoingEdges="_Ji45EOvKEfCrdMbYdUZaQQ" width="2" height="2" resizeKind="NSEW">
+        <target xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.0/@ports.0"/>
+        <semanticElements xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.0/@ports.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Square" uid="_JikI8OvKEfCrdMbYdUZaQQ" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_JikwAevKEfCrdMbYdUZaQQ" name="B" width="2" height="2" resizeKind="NSEW">
+        <target xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.0/@ports.1"/>
+        <semanticElements xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.0/@ports.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Square" uid="_JinMQOvKEfCrdMbYdUZaQQ" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_JiR1EOvKEfCrdMbYdUZaQQ" labelSize="10" labelPosition="node" width="12" height="8" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_JiX7sOvKEfCrdMbYdUZaQQ" name="C2 : &#xA;100 uF" tooltipText="Condensateur de filtrage" width="12" height="8" resizeKind="NSEW">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.1"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_JioaYOvKEfCrdMbYdUZaQQ" name="A" outgoingEdges="_Ji5gIuvKEfCrdMbYdUZaQQ" width="2" height="2" resizeKind="NSEW">
+        <target xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.1/@ports.0"/>
+        <semanticElements xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.1/@ports.0"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_JioaYevKEfCrdMbYdUZaQQ" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_JioaY-vKEfCrdMbYdUZaQQ" name="B" incomingEdges="_jUb74OvbEfCwkuNCm1_ZeA" width="2" height="2" resizeKind="NSEW">
+        <target xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.1/@ports.1"/>
+        <semanticElements xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.1/@ports.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Square" uid="_JioaZOvKEfCrdMbYdUZaQQ" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_JiYiwOvKEfCrdMbYdUZaQQ" labelSize="10" labelPosition="node" width="12" height="8" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_JiZJ0OvKEfCrdMbYdUZaQQ" name="R1 : &#xA;50 Ω" tooltipText="Résistance de charge" width="12" height="8" resizeKind="NSEW">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.2"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_JiaX8OvKEfCrdMbYdUZaQQ" labelSize="10" labelPosition="node" width="12" height="8" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_JibmEOvKEfCrdMbYdUZaQQ" name="D1 : " tooltipText="Diode de protection" width="12" height="8" resizeKind="NSEW">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.3"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_JirdsOvKEfCrdMbYdUZaQQ" name="A" incomingEdges="_Ji45EOvKEfCrdMbYdUZaQQ" width="2" height="2" resizeKind="NSEW">
+        <target xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.3/@ports.0"/>
+        <semanticElements xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.3/@ports.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Square" uid="_JisEwOvKEfCrdMbYdUZaQQ" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_JisEwuvKEfCrdMbYdUZaQQ" name="B" width="2" height="2" resizeKind="NSEW">
+        <target xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.3/@ports.1"/>
+        <semanticElements xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.3/@ports.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Square" uid="_JisEw-vKEfCrdMbYdUZaQQ" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_JicNIOvKEfCrdMbYdUZaQQ" labelSize="10" labelPosition="node" width="12" height="8" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_JidbQOvKEfCrdMbYdUZaQQ" name="C3 : &#xA;100 uF" tooltipText="Découplage" width="12" height="8" resizeKind="NSEW">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.4"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_Jisr0OvKEfCrdMbYdUZaQQ" name="A" width="2" height="2" resizeKind="NSEW">
+        <target xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.4/@ports.0"/>
+        <semanticElements xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.4/@ports.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Square" uid="_Jisr0evKEfCrdMbYdUZaQQ" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_JitS4OvKEfCrdMbYdUZaQQ" name="B" width="2" height="2" resizeKind="NSEW">
+        <target xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.4/@ports.1"/>
+        <semanticElements xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.4/@ports.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Square" uid="_JitS4evKEfCrdMbYdUZaQQ" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_JieCUOvKEfCrdMbYdUZaQQ" labelSize="10" labelPosition="node" width="12" height="8" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_JieCUuvKEfCrdMbYdUZaQQ" name="C4 : &#xA;100 uF" tooltipText="Découplage" width="12" height="8" resizeKind="NSEW">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.5"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_JitS4-vKEfCrdMbYdUZaQQ" name="A" incomingEdges="_Ji5gIuvKEfCrdMbYdUZaQQ" width="2" height="2" resizeKind="NSEW">
+        <target xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.5/@ports.0"/>
+        <semanticElements xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.5/@ports.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Square" uid="_Jit58OvKEfCrdMbYdUZaQQ" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_Jit58uvKEfCrdMbYdUZaQQ" name="B" width="2" height="2" resizeKind="NSEW">
+        <target xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.5/@ports.1"/>
+        <semanticElements xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.5/@ports.1"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_Jit58-vKEfCrdMbYdUZaQQ" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_JiepYOvKEfCrdMbYdUZaQQ" labelSize="10" labelPosition="node" width="12" height="8" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_JiepYuvKEfCrdMbYdUZaQQ" name="R2 : &#xA;50 Ω" tooltipText="Deuxième résistance" width="12" height="8" resizeKind="NSEW">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.6"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_JiuhAOvKEfCrdMbYdUZaQQ" name="A" width="2" height="2" resizeKind="NSEW">
+        <target xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.6/@ports.0"/>
+        <semanticElements xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.6/@ports.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Square" uid="_JiuhAevKEfCrdMbYdUZaQQ" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_JiuhA-vKEfCrdMbYdUZaQQ" name="B" width="2" height="2" resizeKind="NSEW">
+        <target xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.6/@ports.1"/>
+        <semanticElements xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.6/@ports.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Square" uid="_JiuhBOvKEfCrdMbYdUZaQQ" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_JifQcOvKEfCrdMbYdUZaQQ" labelSize="10" labelPosition="node" width="12" height="8" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_2UFO8OvWEfCj3aJJNBC9VA" name="D1 : &#xA;1N4148" tooltipText="hello" width="12" height="8" resizeKind="NSEW">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.7"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_3wNOuevWEfCj3aJJNBC9VA" name="A" width="2" height="2" resizeKind="NSEW">
+        <target xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.7/@ports.0"/>
+        <semanticElements xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.7/@ports.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Square" uid="_3wNOuuvWEfCj3aJJNBC9VA" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_3wN1wOvWEfCj3aJJNBC9VA" name="K" outgoingEdges="_8mzKMOvWEfCj3aJJNBC9VA" width="2" height="2" resizeKind="NSEW">
+        <target xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.7/@ports.1"/>
+        <semanticElements xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.7/@ports.1"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_3wN1wevWEfCj3aJJNBC9VA" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_2UFO8evWEfCj3aJJNBC9VA" labelSize="10" labelPosition="node" width="12" height="8" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_ZmnLoOvbEfCwkuNCm1_ZeA" name="C1 : &#xA;100uF" tooltipText="(aucun)" width="12" height="8" resizeKind="NSEW">
+      <target xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+      <semanticElements xmi:type="netlist:ComposantInstance" href="Test_Netlist.xmi#//@elements.8"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_byzWdOvbEfCwkuNCm1_ZeA" name="+" outgoingEdges="_jUb74OvbEfCwkuNCm1_ZeA" width="2" height="2" resizeKind="NSEW">
+        <target xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.8/@ports.0"/>
+        <semanticElements xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.8/@ports.0"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_byzWdevbEfCwkuNCm1_ZeA" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_byzWd-vbEfCwkuNCm1_ZeA" name="-" width="2" height="2" resizeKind="NSEW">
+        <target xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.8/@ports.1"/>
+        <semanticElements xmi:type="netlist:PortInstance" href="Test_Netlist.xmi#//@elements.8/@ports.1"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_byzWeOvbEfCwkuNCm1_ZeA" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@borderedNodeMappings[name='PortInstanceNode']"/>
+      </ownedBorderedNodes>
+      <ownedStyle xmi:type="diagram:Square" uid="_ZmnLoevbEfCwkuNCm1_ZeA" labelSize="10" labelPosition="node" width="12" height="8" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@nodeMappings[name='ComposantInstanceNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_Ji45EOvKEfCrdMbYdUZaQQ" name="8" outgoingEdges="_uCcWouvbEfCwkuNCm1_ZeA" incomingEdges="_8mzKMOvWEfCj3aJJNBC9VA" sourceNode="_Jif3gOvKEfCrdMbYdUZaQQ" targetNode="_JirdsOvKEfCrdMbYdUZaQQ">
+      <target xmi:type="netlist:Connexion" href="Test_Netlist.xmi#//@connexions.5"/>
+      <semanticElements xmi:type="netlist:Connexion" href="Test_Netlist.xmi#//@connexions.5"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Ji45EevKEfCrdMbYdUZaQQ" size="2">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20PP']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Ji45EuvKEfCrdMbYdUZaQQ" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:EdgeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20PP']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_Ji5gIuvKEfCrdMbYdUZaQQ" sourceNode="_JioaYOvKEfCrdMbYdUZaQQ" targetNode="_JitS4-vKEfCrdMbYdUZaQQ">
+      <target xmi:type="netlist:Connexion" href="Test_Netlist.xmi#//@connexions.6"/>
+      <semanticElements xmi:type="netlist:Connexion" href="Test_Netlist.xmi#//@connexions.6"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Ji5gI-vKEfCrdMbYdUZaQQ" size="2">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20PP']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Ji5gJOvKEfCrdMbYdUZaQQ" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:EdgeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20PP']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_8mzKMOvWEfCj3aJJNBC9VA" incomingEdges="_uCcWouvbEfCwkuNCm1_ZeA" sourceNode="_3wN1wOvWEfCj3aJJNBC9VA" targetNode="_Ji45EOvKEfCrdMbYdUZaQQ">
+      <target xmi:type="netlist:Connexion" href="Test_Netlist.xmi#//@connexions.7"/>
+      <semanticElements xmi:type="netlist:Connexion" href="Test_Netlist.xmi#//@connexions.7"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_8mzKMevWEfCj3aJJNBC9VA" size="2">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20PF']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_8mzKMuvWEfCj3aJJNBC9VA" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:EdgeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20PF']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_jUb74OvbEfCwkuNCm1_ZeA" name="fhd" sourceNode="_byzWdOvbEfCwkuNCm1_ZeA" targetNode="_JioaY-vKEfCrdMbYdUZaQQ">
+      <target xmi:type="netlist:Connexion" href="Test_Netlist.xmi#//@connexions.8"/>
+      <semanticElements xmi:type="netlist:Connexion" href="Test_Netlist.xmi#//@connexions.8"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_jUb74evbEfCwkuNCm1_ZeA" size="2">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20PP']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_jUb74uvbEfCwkuNCm1_ZeA" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:EdgeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20PP']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_uCcWouvbEfCwkuNCm1_ZeA" sourceNode="_Ji45EOvKEfCrdMbYdUZaQQ" targetNode="_8mzKMOvWEfCj3aJJNBC9VA">
+      <target xmi:type="netlist:Connexion" href="Test_Netlist.xmi#//@connexions.11"/>
+      <semanticElements xmi:type="netlist:Connexion" href="Test_Netlist.xmi#//@connexions.11"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_uCcWo-vbEfCwkuNCm1_ZeA" size="2">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20FF']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_uCcWpOvbEfCwkuNCm1_ZeA" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:EdgeMapping" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge%20FF']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_2:DiagramDescription" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_JfbVYOvKEfCrdMbYdUZaQQ"/>
+    <activatedLayers xmi:type="description_2:Layer" href="platform:/plugin/Netlist.design/description/Netlist.odesign#//@ownedViewpoints[name='netlistViewpoint']/@ownedRepresentations[name='NetlistDiagram']/@defaultLayer"/>
+    <target xmi:type="netlist:Netlist" href="Test_Netlist.xmi#/"/>
+  </diagram:DSemanticDiagram>
+</xmi:XMI>

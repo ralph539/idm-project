@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<netlist:Netlist xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:netlist="http://netlist" nom="Test_Netlist" commentaire="Netlist de démonstraghjgjtion">
+  <elements nom="C1" valeur="100 uF" commentaire="Condensateur d'entrée">
+    <definition href="../Catalogue.test/Test_Catalogue.xmi#C1"/>
+    <ports nom="A">
+      <definition href="../Catalogue.test/Test_Catalogue.xmi#//@composants.0/@empreinte/@port.0"/>
+    </ports>
+    <ports nom="B">
+      <definition href="../Catalogue.test/Test_Catalogue.xmi#//@composants.0/@empreinte/@port.1"/>
+    </ports>
+  </elements>
+  <elements nom="C2" valeur="100 uF" commentaire="Condensateur de filtrage">
+    <definition href="../Catalogue.test/Test_Catalogue.xmi#C1"/>
+    <ports nom="A">
+      <definition href="../Catalogue.test/Test_Catalogue.xmi#//@composants.0/@empreinte/@port.0"/>
+    </ports>
+    <ports nom="B">
+      <definition href="../Catalogue.test/Test_Catalogue.xmi#//@composants.0/@empreinte/@port.1"/>
+    </ports>
+  </elements>
+  <elements nom="R1" valeur="50 Ω" commentaire="Résistance de charge"/>
+  <elements nom="D1" commentaire="Diode de protection">
+    <definition href="../Catalogue.test/Test_Catalogue.xmi#D1"/>
+    <ports nom="A">
+      <definition href="../Catalogue.test/Test_Catalogue.xmi#//@composants.2/@empreinte/@port.0"/>
+    </ports>
+    <ports nom="B">
+      <definition href="../Catalogue.test/Test_Catalogue.xmi#//@composants.2/@empreinte/@port.1"/>
+    </ports>
+  </elements>
+  <elements nom="C3" valeur="100 uF" commentaire="Découplage">
+    <definition href="../Catalogue.test/Test_Catalogue.xmi#C1"/>
+    <ports nom="A">
+      <definition href="../Catalogue.test/Test_Catalogue.xmi#//@composants.0/@empreinte/@port.0"/>
+    </ports>
+    <ports nom="B">
+      <definition href="../Catalogue.test/Test_Catalogue.xmi#//@composants.0/@empreinte/@port.1"/>
+    </ports>
+  </elements>
+  <elements nom="C4" valeur="100 uF" commentaire="Découplage">
+    <definition href="../Catalogue.test/Test_Catalogue.xmi#C1"/>
+    <ports nom="A">
+      <definition href="../Catalogue.test/Test_Catalogue.xmi#//@composants.0/@empreinte/@port.0"/>
+    </ports>
+    <ports nom="B">
+      <definition href="../Catalogue.test/Test_Catalogue.xmi#//@composants.0/@empreinte/@port.1"/>
+    </ports>
+  </elements>
+  <elements nom="R2" valeur="50 Ω" commentaire="Deuxième résistance">
+    <definition href="../Catalogue.test/Test_Catalogue.xmi#R1"/>
+    <ports nom="A">
+      <definition href="../Catalogue.test/Test_Catalogue.xmi#//@composants.1/@empreinte/@port.0"/>
+    </ports>
+    <ports nom="B">
+      <definition href="../Catalogue.test/Test_Catalogue.xmi#//@composants.1/@empreinte/@port.1"/>
+    </ports>
+  </elements>
+  <elements nom="D1" valeur="1N4148" commentaire="hello">
+    <definition href="../Catalogue.test/Test_Catalogue.xmi#D1"/>
+    <ports nom="A">
+      <definition href="../Catalogue.test/Test_Catalogue.xmi#//@composants.2/@empreinte/@port.0"/>
+    </ports>
+    <ports nom="K">
+      <definition href="../Catalogue.test/Test_Catalogue.xmi#//@composants.2/@empreinte/@port.1"/>
+    </ports>
+  </elements>
+  <elements nom="C1" valeur="100uF" commentaire="">
+    <definition href="../Catalogue.test/Test_Catalogue.xmi#C1"/>
+    <ports nom="+">
+      <definition href="../Catalogue.test/Test_Catalogue.xmi#//@composants.0/@empreinte/@port.0"/>
+    </ports>
+    <ports nom="-">
+      <definition href="../Catalogue.test/Test_Catalogue.xmi#//@composants.0/@empreinte/@port.1"/>
+    </ports>
+  </elements>
+  <connexions nom="1" target="//@elements.6/@ports.1"/>
+  <connexions nom="2" source="//@connexions.0" target="//@elements.3/@ports.1"/>
+  <connexions nom="3" source="//@connexions.0" target="//@connexions.1"/>
+  <connexions nom="6" source="//@connexions.1"/>
+  <connexions nom="7" source="//@elements.4/@ports.0"/>
+  <connexions nom="8" source="//@elements.0/@ports.0" target="//@elements.3/@ports.0"/>
+  <connexions source="//@elements.1/@ports.0" target="//@elements.5/@ports.0"/>
+  <connexions source="//@elements.7/@ports.1" target="//@connexions.5"/>
+  <connexions nom="fhd" source="//@elements.8/@ports.0" target="//@elements.1/@ports.1"/>
+  <connexions source="//@elements.4/@ports.1" target="//@connexions.0"/>
+  <connexions source="//@connexions.0" target="//@elements.6/@ports.0"/>
+  <connexions source="//@connexions.5" target="//@connexions.7"/>
+</netlist:Netlist>

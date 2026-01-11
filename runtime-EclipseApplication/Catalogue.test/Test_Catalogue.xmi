@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogue:Catalogue xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:catalogue="http://catalogue">
+  <composants xmi:id="C1" identifiant="C1" type="Condensateur" valeur="100uF" materiau="Chimique">
+    <empreinte longueur="3.0" largeur="3.0">
+      <port nom="+" numero="1" posX="0.5" posY="1.5"/>
+      <port nom="-" numero="2" posX="2.5" posY="1.5"/>
+    </empreinte>
+    <metadonnee cle="fab" valeur="s"/>
+  </composants>
+  <composants xmi:id="R1" identifiant="R1" type="Resistance" valeur="10k" materiau="Carbone">
+    <empreinte longueur="5.0" largeur="2.0">
+      <port nom="A" numero="1" posY="1.0"/>
+      <port nom="B" numero="2" posX="5.0" posY="1.0"/>
+    </empreinte>
+    <metadonnee cle="Fabriquant" valeur="Nasmane"/>
+    <contrainte nom="ChauffeMax" expression="always"/>
+    <contrainte nom="Redondance" expression="redondance>=2" type="REDONDANCE"/>
+  </composants>
+  <composants xmi:id="D1" identifiant="D1" type="Diode" valeur="1N4148" materiau="Silicium">
+    <empreinte longueur="4.0" largeur="2.0">
+      <port nom="A" numero="1" posY="1.0"/>
+      <port nom="K" numero="2" posX="4.0" posY="1.0"/>
+    </empreinte>
+  </composants>
+  <composants xmi:id="U1" identifiant="U1" type="Circuit" valeur="NE555" materiau="Silicium">
+    <empreinte longueur="10.0" largeur="6.0">
+      <port nom="1" numero="1" posY="1.0"/>
+      <port nom="2" numero="2" posY="2.0"/>
+    </empreinte>
+  </composants>
+  <composants xmi:id="R2" identifiant="R2" type="Resistance" valeur="1k" materiau="Carbone">
+    <empreinte longueur="5.0" largeur="2.0">
+      <port nom="A" numero="1" posY="1.0"/>
+      <port nom="B" numero="2" posX="5.0" posY="1.0"/>
+    </empreinte>
+  </composants>
+  <composants identifiant="R7" type="Résistance" materiau="Inconnu">
+    <empreinte longueur="10.0" largeur="5.0">
+      <port nom="A"/>
+      <port nom="B" posX="10.0"/>
+    </empreinte>
+  </composants>
+  <composants identifiant="D8" type="Diode" materiau="Inconnu">
+    <empreinte longueur="8.0" largeur="4.0">
+      <port nom="A"/>
+      <port nom="B" posX="8.0"/>
+    </empreinte>
+  </composants>
+  <composants identifiant="X9" type="Composant" materiau="Inconnu">
+    <empreinte longueur="10.0" largeur="5.0">
+      <port nom="A"/>
+      <port nom="B" posX="10.0"/>
+    </empreinte>
+  </composants>
+</catalogue:Catalogue>

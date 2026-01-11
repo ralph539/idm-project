@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<genmodel:GenModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore"
+    xmlns:genmodel="http://www.eclipse.org/emf/2002/GenModel" modelDirectory="/Netlist/src" modelPluginID="Netlist" modelName="Netlist"
+    rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container" importerID="org.eclipse.emf.importer.ecore"
+    complianceLevel="17.0" copyrightFields="false" usedGenPackages="../Catalogue/Catalogue.genmodel#//catalogue"
+    operationReflection="true" importOrganizing="true">
+  <foreignModel>Netlist.ecore</foreignModel>
+  <genPackages prefix="Netlist" disposableProviderFactory="true" ecorePackage="Netlist.ecore#/">
+    <genClasses ecoreClass="Netlist.ecore#//Netlist">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Netlist.ecore#//Netlist/nom"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Netlist.ecore#//Netlist/commentaire"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference Netlist.ecore#//Netlist/elements"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference Netlist.ecore#//Netlist/connexions"/>
+    </genClasses>
+    <genClasses ecoreClass="Netlist.ecore#//ComposantInstance">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Netlist.ecore#//ComposantInstance/nom"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Netlist.ecore#//ComposantInstance/valeur"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Netlist.ecore#//ComposantInstance/commentaire"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference Netlist.ecore#//ComposantInstance/definition"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference Netlist.ecore#//ComposantInstance/ports"/>
+    </genClasses>
+    <genClasses ecoreClass="Netlist.ecore#//PortInstance">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Netlist.ecore#//PortInstance/nom"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference Netlist.ecore#//PortInstance/definition"/>
+      <genFeatures property="None" notify="false" createChild="false" ecoreFeature="ecore:EReference Netlist.ecore#//PortInstance/composant"/>
+    </genClasses>
+    <genClasses ecoreClass="Netlist.ecore#//Connexion">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Netlist.ecore#//Connexion/nom"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference Netlist.ecore#//Connexion/source"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference Netlist.ecore#//Connexion/target"/>
+    </genClasses>
+    <genClasses image="false" ecoreClass="Netlist.ecore#//Connectable"/>
+  </genPackages>
+</genmodel:GenModel>

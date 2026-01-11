@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<netlist:Netlist
+    xmi:version="2.0"
+    xmlns:xmi="http://www.omg.org/XMI"
+    xmlns:netlist="http://netlist"
+    nom="NetlistTest">
+  <elements
+      nom="R1_inst"
+      valeur="10k"
+      commentaire="Resistance de test">
+    <definition
+        href="../Catalogue/testCatalogue.xmi#R1"/>
+    <ports nom="A">
+      <definition
+          href="../Catalogue/testCatalogue.xmi#//@composants.0/@empreinte/@port.0"/>
+    </ports>
+    <ports nom="B">
+      <definition
+          href="../Catalogue/testCatalogue.xmi#//@composants.0/@empreinte/@port.1"/>
+    </ports>
+  </elements>
+  <elements
+      nom="R2_inst"
+      valeur="10k"
+      commentaire="Redondance de R1">
+    <definition
+        href="../Catalogue/testCatalogue.xmi#R1"/>
+    <ports nom="A">
+      <definition
+          href="../Catalogue/testCatalogue.xmi#//@composants.0/@empreinte/@port.0"/>
+    </ports>
+    <ports nom="B">
+      <definition
+          href="../Catalogue/testCatalogue.xmi#//@composants.0/@empreinte/@port.1"/>
+    </ports>
+  </elements>
+  <connexions
+      nom="Net_R1_inst_to_R2_inst"
+      source="//@elements.0/@ports.1"
+      target="//@elements.1/@ports.0"/>
+</netlist:Netlist>

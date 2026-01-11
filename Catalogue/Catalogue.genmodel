@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<genmodel:GenModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore"
+    xmlns:genmodel="http://www.eclipse.org/emf/2002/GenModel" modelDirectory="/Catalogue/src" modelPluginID="Catalogue" modelName="Catalogue"
+    rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container" importerID="org.eclipse.emf.importer.ecore"
+    complianceLevel="20.0" copyrightFields="false" operationReflection="true" importOrganizing="true">
+  <foreignModel>Catalogue.ecore</foreignModel>
+  <genPackages prefix="Catalogue" disposableProviderFactory="true" ecorePackage="Catalogue.ecore#/">
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="Catalogue.ecore#//FormeEmpreinte">
+      <genEnumLiterals ecoreEnumLiteral="Catalogue.ecore#//FormeEmpreinte/RECTANGLE"/>
+      <genEnumLiterals ecoreEnumLiteral="Catalogue.ecore#//FormeEmpreinte/TRIANGLE"/>
+      <genEnumLiterals ecoreEnumLiteral="Catalogue.ecore#//FormeEmpreinte/PERSONNALISE"/>
+    </genEnums>
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="Catalogue.ecore#//TypeContrainte">
+      <genEnumLiterals ecoreEnumLiteral="Catalogue.ecore#//TypeContrainte/GEOMETRIQUE"/>
+      <genEnumLiterals ecoreEnumLiteral="Catalogue.ecore#//TypeContrainte/REDONDANCE"/>
+      <genEnumLiterals ecoreEnumLiteral="Catalogue.ecore#//TypeContrainte/EXTERNE"/>
+      <genEnumLiterals ecoreEnumLiteral="Catalogue.ecore#//TypeContrainte/METADONNE_CARTE"/>
+    </genEnums>
+    <genClasses ecoreClass="Catalogue.ecore#//Catalogue">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference Catalogue.ecore#//Catalogue/composants"/>
+    </genClasses>
+    <genClasses ecoreClass="Catalogue.ecore#//Composant">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Composant/identifiant"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Composant/type"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Composant/valeur"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Composant/materiau"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Composant/description"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference Catalogue.ecore#//Composant/empreinte"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference Catalogue.ecore#//Composant/metadonnee"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference Catalogue.ecore#//Composant/contrainte"/>
+    </genClasses>
+    <genClasses ecoreClass="Catalogue.ecore#//Empreinte">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Empreinte/longueur"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Empreinte/largeur"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Empreinte/forme"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference Catalogue.ecore#//Empreinte/port"/>
+    </genClasses>
+    <genClasses ecoreClass="Catalogue.ecore#//Port">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Port/nom"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Port/numero"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Port/posX"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Port/posY"/>
+    </genClasses>
+    <genClasses ecoreClass="Catalogue.ecore#//Metadonnee">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Metadonnee/cle"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Metadonnee/valeur"/>
+    </genClasses>
+    <genClasses ecoreClass="Catalogue.ecore#//Contrainte">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Contrainte/nom"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Contrainte/expression"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute Catalogue.ecore#//Contrainte/type"/>
+    </genClasses>
+    <genClasses image="false" ecoreClass="Catalogue.ecore#//CatalogueElement">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference Catalogue.ecore#//CatalogueElement/catalogue"/>
+    </genClasses>
+  </genPackages>
+</genmodel:GenModel>

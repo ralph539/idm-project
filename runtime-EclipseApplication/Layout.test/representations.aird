@@ -1,0 +1,1550 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:layout="http://layout" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
+  <viewpoint:DAnalysis uid="_layout_session_001" selectedViews="_SWWUEOV6EfC2NKbBA6WlgA _QJRv0OWLEfCdyZ_Lmj4xHQ" version="15.2.0.202303281325">
+    <semanticResources>testNetlist.xmi</semanticResources>
+    <semanticResources>platform:/resource/Catalogue.test/Catalogue_test_after_var.xmi</semanticResources>
+    <semanticResources>platform:/resource/Netlist.test/testNetlist.xmi</semanticResources>
+    <semanticResources>platform:/resource/Netlist.test/Test_Netlist.xmi</semanticResources>
+    <semanticResources>My.layout</semanticResources>
+    <semanticResources>platform:/resource/Catalogue.test/Test_Catalogue.xmi</semanticResources>
+    <ownedViews xmi:type="viewpoint:DView" uid="_layout_view_001">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/resource/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_SWWUEOV6EfC2NKbBA6WlgA">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/resource/Catalogue.design/description/Catalogue.odesign#//@ownedViewpoints[name='catalogueViewpoint']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_QJRv0OWLEfCdyZ_Lmj4xHQ">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']"/>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_QvcBkesVEfCVE86hr5TOiA" name="layout" repPath="#_QvbagOsVEfCVE86hr5TOiA" changeId="1767715645933">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']"/>
+        <target xmi:type="layout:Layout" href="testLayout.xmi#/"/>
+      </ownedRepresentationDescriptors>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_OpwN0esdEfCVE86hr5TOiA" name="new LayerDiagram" repPath="#_OpvmwOsdEfCVE86hr5TOiA" changeId="1767717148670">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']"/>
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.0"/>
+      </ownedRepresentationDescriptors>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_1QIoQeseEfCx2IkkemEGSQ" name="new LayerDiagram" repPath="#_1QIBMOseEfCx2IkkemEGSQ" changeId="1767717815922">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']"/>
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.0"/>
+      </ownedRepresentationDescriptors>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="__2UlwOvMEfCi5JThhlXqsw" name="new LayoutDiagram" repPath="#__2CR4OvMEfCi5JThhlXqsw" changeId="1767975567404">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']"/>
+        <target xmi:type="layout:Layout" href="My.layout#/"/>
+      </ownedRepresentationDescriptors>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_c6qesOvNEfCi5JThhlXqsw" name="new LayerDiagram" repPath="#_c6p3oOvNEfCi5JThhlXqsw" changeId="1767792817789">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']"/>
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.1/@layers.0"/>
+      </ownedRepresentationDescriptors>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_kPIx4evNEfCi5JThhlXqsw" name="new LayerDiagram" repPath="#_kPIK0OvNEfCi5JThhlXqsw" changeId="1767792981777">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']"/>
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.0"/>
+      </ownedRepresentationDescriptors>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_nKVMIOvXEfCj3aJJNBC9VA" name="detailsL1" repPath="#_nKUlEOvXEfCj3aJJNBC9VA" changeId="1767797220270">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']"/>
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.0"/>
+      </ownedRepresentationDescriptors>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_H_j_8uvcEfCwkuNCm1_ZeA" name="new LayoutDiagram" repPath="#_H_j_8OvcEfCwkuNCm1_ZeA" changeId="1767975571166">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']"/>
+        <target xmi:type="layout:Layout" href="My.layout#/"/>
+      </ownedRepresentationDescriptors>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_QT8Q8evcEfCwkuNCm1_ZeA" name="new LayerDiagram" repPath="#_QT7p4OvcEfCwkuNCm1_ZeA" changeId="1767799251150">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']"/>
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.0"/>
+      </ownedRepresentationDescriptors>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_oLIcgO1xEfClguutbkJpOw" name="new LayerDiagram" repPath="#_oLGAQO1xEfClguutbkJpOw" changeId="1767975543775">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']"/>
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.0"/>
+      </ownedRepresentationDescriptors>
+    </ownedViews>
+  </viewpoint:DAnalysis>
+  <diagram:DSemanticDiagram uid="_QvbagOsVEfCVE86hr5TOiA">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_QvcooOsVEfCVE86hr5TOiA" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_QvcooesVEfCVE86hr5TOiA" type="Sirius" element="_QvbagOsVEfCVE86hr5TOiA" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_QvhhIOsVEfCVE86hr5TOiA" type="2002" element="_QvdPsOsVEfCVE86hr5TOiA">
+          <children xmi:type="notation:Node" xmi:id="_QvhhI-sVEfCVE86hr5TOiA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_QvhhJOsVEfCVE86hr5TOiA" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_QviIN-sVEfCVE86hr5TOiA" type="3008" element="_Qvd2wesVEfCVE86hr5TOiA">
+              <children xmi:type="notation:Node" xmi:id="_QvivQOsVEfCVE86hr5TOiA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_QvivQesVEfCVE86hr5TOiA" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_SutN0OsZEfCVE86hr5TOiA" type="3007" element="_SuoVUOsZEfCVE86hr5TOiA">
+                  <children xmi:type="notation:Node" xmi:id="_SutN0-sZEfCVE86hr5TOiA" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_SutN1OsZEfCVE86hr5TOiA" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_Sut04OsZEfCVE86hr5TOiA" type="3003" element="_SuoVUesZEfCVE86hr5TOiA">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_Sut04esZEfCVE86hr5TOiA" fontName="Ubuntu"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Sut04usZEfCVE86hr5TOiA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_SutN0esZEfCVE86hr5TOiA" fontName="Ubuntu" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_SutN0usZEfCVE86hr5TOiA" x="38" y="37" width="30" height="30"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_xorLoOsZEfCVE86hr5TOiA" type="3007" element="_xomTIOsZEfCVE86hr5TOiA">
+                  <children xmi:type="notation:Node" xmi:id="_xorysOsZEfCVE86hr5TOiA" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_xorysesZEfCVE86hr5TOiA" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_xorysusZEfCVE86hr5TOiA" type="3003" element="_xomTIesZEfCVE86hr5TOiA">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_xorys-sZEfCVE86hr5TOiA" fontName="Ubuntu"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xorytOsZEfCVE86hr5TOiA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_xorLoesZEfCVE86hr5TOiA" fontName="Ubuntu" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xorLousZEfCVE86hr5TOiA" x="143" y="37" width="30" height="30"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_QvivQusVEfCVE86hr5TOiA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_QvivQ-sVEfCVE86hr5TOiA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_QviIOOsVEfCVE86hr5TOiA" fontName="Ubuntu" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QviIOesVEfCVE86hr5TOiA" x="31" y="30"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_QvivROsVEfCVE86hr5TOiA" type="3008" element="_Qvd2xOsVEfCVE86hr5TOiA">
+              <children xmi:type="notation:Node" xmi:id="_QvivR-sVEfCVE86hr5TOiA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_QvivSOsVEfCVE86hr5TOiA" type="7002">
+                <styles xmi:type="notation:SortingStyle" xmi:id="_QvivSesVEfCVE86hr5TOiA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_QvivSusVEfCVE86hr5TOiA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_QvivResVEfCVE86hr5TOiA" fontName="Ubuntu" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QvivRusVEfCVE86hr5TOiA" x="381" y="30"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_QvhhJesVEfCVE86hr5TOiA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_QvhhJusVEfCVE86hr5TOiA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_QvhhIesVEfCVE86hr5TOiA" fontName="Ubuntu" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QvhhIusVEfCVE86hr5TOiA" x="91" y="28"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_QviIMOsVEfCVE86hr5TOiA" type="2002" element="_QvdPs-sVEfCVE86hr5TOiA">
+          <children xmi:type="notation:Node" xmi:id="_QviIM-sVEfCVE86hr5TOiA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_QviINOsVEfCVE86hr5TOiA" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_Qvj9Y-sVEfCVE86hr5TOiA" type="3008" element="_QvfE4-sVEfCVE86hr5TOiA">
+              <children xmi:type="notation:Node" xmi:id="_Qvj9ZusVEfCVE86hr5TOiA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_Qvj9Z-sVEfCVE86hr5TOiA" type="7002">
+                <styles xmi:type="notation:SortingStyle" xmi:id="_Qvj9aOsVEfCVE86hr5TOiA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_Qvj9aesVEfCVE86hr5TOiA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_Qvj9ZOsVEfCVE86hr5TOiA" fontName="Ubuntu" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Qvj9ZesVEfCVE86hr5TOiA" x="31" y="30"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_QviINesVEfCVE86hr5TOiA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_QviINusVEfCVE86hr5TOiA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_QviIMesVEfCVE86hr5TOiA" fontName="Ubuntu" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QviIMusVEfCVE86hr5TOiA" x="364" y="175"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_uLKfwOsVEfCVE86hr5TOiA" type="2002" element="_uLEZIOsVEfCVE86hr5TOiA">
+          <children xmi:type="notation:Node" xmi:id="_uLLt4OsVEfCVE86hr5TOiA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_uLLt4esVEfCVE86hr5TOiA" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_wJmiYOsVEfCVE86hr5TOiA" type="3008" element="_wJemkOsVEfCVE86hr5TOiA">
+              <children xmi:type="notation:Node" xmi:id="_wJnJcOsVEfCVE86hr5TOiA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_wJnJcesVEfCVE86hr5TOiA" type="7002">
+                <styles xmi:type="notation:SortingStyle" xmi:id="_wJnJcusVEfCVE86hr5TOiA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_wJnJc-sVEfCVE86hr5TOiA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_wJmiYesVEfCVE86hr5TOiA" fontName="Ubuntu" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_wJmiYusVEfCVE86hr5TOiA" x="17" y="30"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_uLLt4usVEfCVE86hr5TOiA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_uLLt4-sVEfCVE86hr5TOiA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_uLKfwesVEfCVE86hr5TOiA" fontName="Ubuntu" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uLKfwusVEfCVE86hr5TOiA" x="56" y="171" width="271"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_QvcoousVEfCVE86hr5TOiA"/>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_QvgTAOsVEfCVE86hr5TOiA" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_QvgTAesVEfCVE86hr5TOiA"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_QvdPsOsVEfCVE86hr5TOiA" name="Board">
+      <target xmi:type="layout:Board" href="testLayout.xmi#//@boards.0"/>
+      <semanticElements xmi:type="layout:Board" href="testLayout.xmi#//@boards.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_QvdPsesVEfCVE86hr5TOiA" labelSize="12">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_Qvd2wesVEfCVE86hr5TOiA" name="Couche dessus : FACE_DESSUS">
+        <target xmi:type="layout:Layer" href="testLayout.xmi#//@boards.0/@layers.0"/>
+        <semanticElements xmi:type="layout:Layer" href="testLayout.xmi#//@boards.0/@layers.0"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_Qvd2wusVEfCVE86hr5TOiA" labelSize="11" backgroundColor="209,209,209">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_SuoVUOsZEfCVE86hr5TOiA" name="C1" width="3" height="3" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="testLayout.xmi#//@boards.0/@layers.0/@composants.0"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="testLayout.xmi#//@boards.0/@layers.0/@composants.0"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_SuoVUesZEfCVE86hr5TOiA" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_xomTIOsZEfCVE86hr5TOiA" name="R1" width="3" height="3" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="testLayout.xmi#//@boards.0/@layers.0/@composants.1"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="testLayout.xmi#//@boards.0/@layers.0/@composants.1"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_xomTIesZEfCVE86hr5TOiA" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_Qvd2xOsVEfCVE86hr5TOiA" name="L : INTERNE">
+        <target xmi:type="layout:Layer" href="testLayout.xmi#//@boards.0/@layers.1"/>
+        <semanticElements xmi:type="layout:Layer" href="testLayout.xmi#//@boards.0/@layers.1"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_Qvd2xesVEfCVE86hr5TOiA" labelSize="11" backgroundColor="209,209,209">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']"/>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_QvdPs-sVEfCVE86hr5TOiA" name="Board">
+      <target xmi:type="layout:Board" href="testLayout.xmi#//@boards.1"/>
+      <semanticElements xmi:type="layout:Board" href="testLayout.xmi#//@boards.1"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_QvdPtOsVEfCVE86hr5TOiA" labelSize="12">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_QvfE4-sVEfCVE86hr5TOiA" name="L : FACE_DESSOUS">
+        <target xmi:type="layout:Layer" href="testLayout.xmi#//@boards.1/@layers.0"/>
+        <semanticElements xmi:type="layout:Layer" href="testLayout.xmi#//@boards.1/@layers.0"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_QvfE5OsVEfCVE86hr5TOiA" labelSize="11" backgroundColor="209,209,209">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']"/>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_uLEZIOsVEfCVE86hr5TOiA" name="Board">
+      <target xmi:type="layout:Board" href="testLayout.xmi#//@boards.2"/>
+      <semanticElements xmi:type="layout:Board" href="testLayout.xmi#//@boards.2"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_uLEZIesVEfCVE86hr5TOiA" labelSize="12">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_wJemkOsVEfCVE86hr5TOiA" name="L : FACE_DESSUS">
+        <target xmi:type="layout:Layer" href="testLayout.xmi#//@boards.2/@layers.0"/>
+        <semanticElements xmi:type="layout:Layer" href="testLayout.xmi#//@boards.2/@layers.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_wJfNoOsVEfCVE86hr5TOiA" labelSize="11" backgroundColor="209,209,209">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']"/>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_QvcBkOsVEfCVE86hr5TOiA"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer"/>
+    <target xmi:type="layout:Layout" href="testLayout.xmi#/"/>
+  </diagram:DSemanticDiagram>
+  <diagram:DSemanticDiagram uid="_OpvmwOsdEfCVE86hr5TOiA">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_Opw04OsdEfCVE86hr5TOiA" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_Opw04esdEfCVE86hr5TOiA" type="Sirius" element="_OpvmwOsdEfCVE86hr5TOiA" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_OpzRIOsdEfCVE86hr5TOiA" type="2001" element="_Opxb8OsdEfCVE86hr5TOiA">
+          <children xmi:type="notation:Node" xmi:id="_Opz4MOsdEfCVE86hr5TOiA" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_Opz4MesdEfCVE86hr5TOiA" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Op0fQusdEfCVE86hr5TOiA" type="3003" element="_Opxb8esdEfCVE86hr5TOiA">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_Op0fQ-sdEfCVE86hr5TOiA" fontName="Ubuntu"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Op0fROsdEfCVE86hr5TOiA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_OpzRIesdEfCVE86hr5TOiA" fontName="Ubuntu" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OpzRIusdEfCVE86hr5TOiA" x="203" y="42" width="141" height="92"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_Opz4MusdEfCVE86hr5TOiA" type="2001" element="_OpyDAesdEfCVE86hr5TOiA">
+          <children xmi:type="notation:Node" xmi:id="_Op0fQOsdEfCVE86hr5TOiA" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_Op0fQesdEfCVE86hr5TOiA" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Op0fResdEfCVE86hr5TOiA" type="3003" element="_OpyDAusdEfCVE86hr5TOiA">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_Op0fRusdEfCVE86hr5TOiA" fontName="Ubuntu"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Op0fR-sdEfCVE86hr5TOiA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_Opz4M-sdEfCVE86hr5TOiA" fontName="Ubuntu" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Opz4NOsdEfCVE86hr5TOiA" x="462" y="28" width="99" height="78"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_Ru7PAOsdEfCVE86hr5TOiA" type="2001" element="_RuysIOsdEfCVE86hr5TOiA">
+          <children xmi:type="notation:Node" xmi:id="_Ru72EOsdEfCVE86hr5TOiA" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_Ru72EesdEfCVE86hr5TOiA" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Ru72EusdEfCVE86hr5TOiA" type="3003" element="_RuysIesdEfCVE86hr5TOiA">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_Ru72E-sdEfCVE86hr5TOiA" fontName="Ubuntu"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Ru72FOsdEfCVE86hr5TOiA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_Ru7PAesdEfCVE86hr5TOiA" fontName="Ubuntu" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Ru7PAusdEfCVE86hr5TOiA" x="399" y="168" width="141" height="50"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_Opw04usdEfCVE86hr5TOiA"/>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_OpyqEOsdEfCVE86hr5TOiA" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_OpyqEesdEfCVE86hr5TOiA"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_Opxb8OsdEfCVE86hr5TOiA" name="C1 (200,0)" tooltipText="Composant: C1&#xA;Position: (200,0)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.0"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_Opxb8esdEfCVE86hr5TOiA" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_OpyDAesdEfCVE86hr5TOiA" name="R1 (0,0)" tooltipText="Composant: R1&#xA;Position: (0,0)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.1"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.1"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_OpyDAusdEfCVE86hr5TOiA" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_RuysIOsdEfCVE86hr5TOiA" name="? (0,0)" tooltipText="Composant: ?&#xA;Position: (0,0)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+      <ownedStyle xmi:type="diagram:Square" uid="_RuysIesdEfCVE86hr5TOiA" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_OpwN0OsdEfCVE86hr5TOiA"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer"/>
+    <target xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.0"/>
+  </diagram:DSemanticDiagram>
+  <diagram:DSemanticDiagram uid="_1QIBMOseEfCx2IkkemEGSQ">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_1QJ2YOseEfCx2IkkemEGSQ" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_1QJ2YeseEfCx2IkkemEGSQ" type="Sirius" element="_1QIBMOseEfCx2IkkemEGSQ" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_1QOu4OseEfCx2IkkemEGSQ" type="2001" element="_1QLEgOseEfCx2IkkemEGSQ">
+          <children xmi:type="notation:Node" xmi:id="_1QPV8OseEfCx2IkkemEGSQ" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_1QPV8eseEfCx2IkkemEGSQ" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_1QQkEOseEfCx2IkkemEGSQ" type="3003" element="_1QLEgeseEfCx2IkkemEGSQ">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_1QQkEeseEfCx2IkkemEGSQ" fontName="Ubuntu"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QQkEuseEfCx2IkkemEGSQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_1QOu4eseEfCx2IkkemEGSQ" fontName="Ubuntu" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QOu4useEfCx2IkkemEGSQ" x="91" y="140" width="50" height="50"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_1QPV8useEfCx2IkkemEGSQ" type="2001" element="_1QLrkeseEfCx2IkkemEGSQ">
+          <children xmi:type="notation:Node" xmi:id="_1QP9AOseEfCx2IkkemEGSQ" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_1QP9AeseEfCx2IkkemEGSQ" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_1QQkE-seEfCx2IkkemEGSQ" type="3003" element="_1QMSoOseEfCx2IkkemEGSQ">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_1QQkFOseEfCx2IkkemEGSQ" fontName="Ubuntu"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QQkFeseEfCx2IkkemEGSQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_1QPV8-seEfCx2IkkemEGSQ" fontName="Ubuntu" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QPV9OseEfCx2IkkemEGSQ" x="203" y="126" width="50" height="50"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_1QP9AuseEfCx2IkkemEGSQ" type="2001" element="_1QMSouseEfCx2IkkemEGSQ">
+          <children xmi:type="notation:Node" xmi:id="_1QP9BeseEfCx2IkkemEGSQ" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_1QP9BuseEfCx2IkkemEGSQ" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_1QRLIOseEfCx2IkkemEGSQ" type="3003" element="_1QMSo-seEfCx2IkkemEGSQ">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_1QRLIeseEfCx2IkkemEGSQ" fontName="Ubuntu"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QRLIuseEfCx2IkkemEGSQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_1QP9A-seEfCx2IkkemEGSQ" fontName="Ubuntu" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QP9BOseEfCx2IkkemEGSQ" x="350" y="140" width="50" height="50"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_1QJ2YuseEfCx2IkkemEGSQ"/>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_1QNgwOseEfCx2IkkemEGSQ" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_1QNgweseEfCx2IkkemEGSQ"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_1QLEgOseEfCx2IkkemEGSQ" name="C1 (200,0)" tooltipText="Composant: C1&#xA;Position: (200,0)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.0"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_1QLEgeseEfCx2IkkemEGSQ" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_1QLrkeseEfCx2IkkemEGSQ" name="R1 (0,0)" tooltipText="Composant: R1&#xA;Position: (0,0)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.1"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.1"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_1QMSoOseEfCx2IkkemEGSQ" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_1QMSouseEfCx2IkkemEGSQ" name="? (0,0)" tooltipText="Composant: ?&#xA;Position: (0,0)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_1QMSo-seEfCx2IkkemEGSQ" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_1QIoQOseEfCx2IkkemEGSQ"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer"/>
+    <target xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.0"/>
+  </diagram:DSemanticDiagram>
+  <diagram:DSemanticDiagram uid="__2CR4OvMEfCi5JThhlXqsw">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="__2lrgOvMEfCi5JThhlXqsw" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="__2lrgevMEfCi5JThhlXqsw" type="Sirius" element="__2CR4OvMEfCi5JThhlXqsw" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="__4vAkOvMEfCi5JThhlXqsw" type="2002" element="__4CdAOvMEfCi5JThhlXqsw">
+          <children xmi:type="notation:Node" xmi:id="__4z5EOvMEfCi5JThhlXqsw" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="__40gIOvMEfCi5JThhlXqsw" type="7001">
+            <children xmi:type="notation:Node" xmi:id="__48b8OvMEfCi5JThhlXqsw" type="3008" element="__4Lm8OvMEfCi5JThhlXqsw">
+              <children xmi:type="notation:Node" xmi:id="__48b8-vMEfCi5JThhlXqsw" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="__49DAOvMEfCi5JThhlXqsw" type="7002">
+                <children xmi:type="notation:Node" xmi:id="__4-RI-vMEfCi5JThhlXqsw" type="3007" element="__4RtkOvMEfCi5JThhlXqsw">
+                  <children xmi:type="notation:Node" xmi:id="__5BUcOvMEfCi5JThhlXqsw" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="__5BUcevMEfCi5JThhlXqsw" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="__5VdgOvMEfCi5JThhlXqsw" type="3003" element="__4S7sOvMEfCi5JThhlXqsw">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="__5VdgevMEfCi5JThhlXqsw" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="__5VdguvMEfCi5JThhlXqsw"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="__4-RJOvMEfCi5JThhlXqsw" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="__4-RJevMEfCi5JThhlXqsw" x="1" y="30" width="61" height="51"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="__5ToUOvMEfCi5JThhlXqsw" type="3007" element="__4UJ0OvMEfCi5JThhlXqsw">
+                  <children xmi:type="notation:Node" xmi:id="__5UPYOvMEfCi5JThhlXqsw" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="__5UPYevMEfCi5JThhlXqsw" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="__5Vdg-vMEfCi5JThhlXqsw" type="3003" element="__4UJ0evMEfCi5JThhlXqsw">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="__5VdhOvMEfCi5JThhlXqsw" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="__5VdhevMEfCi5JThhlXqsw"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="__5ToUevMEfCi5JThhlXqsw" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="__5ToUuvMEfCi5JThhlXqsw" x="121" y="30" width="50" height="50"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_on1r8OvXEfCj3aJJNBC9VA" type="3007" element="_onzPsuvXEfCj3aJJNBC9VA">
+                  <children xmi:type="notation:Node" xmi:id="_on1r8-vXEfCj3aJJNBC9VA" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_on1r9OvXEfCj3aJJNBC9VA" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_on2TAOvXEfCj3aJJNBC9VA" type="3003" element="_onzPs-vXEfCj3aJJNBC9VA">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_on2TAevXEfCj3aJJNBC9VA" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_on2TAuvXEfCj3aJJNBC9VA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_on1r8evXEfCj3aJJNBC9VA" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_on1r8uvXEfCj3aJJNBC9VA" x="69" y="40" width="48" height="51"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_k4RyYO12EfClguutbkJpOw" type="3007" element="_k4MS0e12EfClguutbkJpOw">
+                  <children xmi:type="notation:Node" xmi:id="_k4RyY-12EfClguutbkJpOw" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_k4RyZO12EfClguutbkJpOw" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_k4RyZe12EfClguutbkJpOw" type="3003" element="_k4MS0u12EfClguutbkJpOw">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_k4SZcO12EfClguutbkJpOw" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_k4SZce12EfClguutbkJpOw"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_k4RyYe12EfClguutbkJpOw" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_k4RyYu12EfClguutbkJpOw" x="91" y="-50" width="50" height="50"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="__49DAevMEfCi5JThhlXqsw"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="__49DAuvMEfCi5JThhlXqsw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="__48b8evMEfCi5JThhlXqsw" fontName="Ubuntu Sans" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__48b8uvMEfCi5JThhlXqsw" x="31" y="30" width="178" height="103"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="__49qEOvMEfCi5JThhlXqsw" type="3008" element="__4NcIuvMEfCi5JThhlXqsw">
+              <children xmi:type="notation:Node" xmi:id="__49qE-vMEfCi5JThhlXqsw" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="__4-RIOvMEfCi5JThhlXqsw" type="7002">
+                <styles xmi:type="notation:SortingStyle" xmi:id="__4-RIevMEfCi5JThhlXqsw"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="__4-RIuvMEfCi5JThhlXqsw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="__49qEevMEfCi5JThhlXqsw" fontName="Ubuntu Sans" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__49qEuvMEfCi5JThhlXqsw" x="246" y="42"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="__40gIevMEfCi5JThhlXqsw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="__40gIuvMEfCi5JThhlXqsw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="__4vAkevMEfCi5JThhlXqsw" fontName="Ubuntu Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="__4vAkuvMEfCi5JThhlXqsw" x="5" y="40"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="__46mwOvMEfCi5JThhlXqsw" type="2002" element="__4KY0OvMEfCi5JThhlXqsw">
+          <children xmi:type="notation:Node" xmi:id="__47N0OvMEfCi5JThhlXqsw" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="__47N0evMEfCi5JThhlXqsw" type="7001">
+            <children xmi:type="notation:Node" xmi:id="__5WEk-vMEfCi5JThhlXqsw" type="3008" element="__4VX8OvMEfCi5JThhlXqsw">
+              <children xmi:type="notation:Node" xmi:id="__5WEluvMEfCi5JThhlXqsw" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="__5WroOvMEfCi5JThhlXqsw" type="7002">
+                <children xmi:type="notation:Node" xmi:id="__5XSsOvMEfCi5JThhlXqsw" type="3007" element="__4WmEOvMEfCi5JThhlXqsw">
+                  <children xmi:type="notation:Node" xmi:id="__5XSs-vMEfCi5JThhlXqsw" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="__5XStOvMEfCi5JThhlXqsw" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="__5Yg1evMEfCi5JThhlXqsw" type="3003" element="__4WmEevMEfCi5JThhlXqsw">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="__5Yg1uvMEfCi5JThhlXqsw" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="__5Yg1-vMEfCi5JThhlXqsw"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="__5XSsevMEfCi5JThhlXqsw" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="__5XSsuvMEfCi5JThhlXqsw" x="11" y="25" width="46" height="41"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="__5X5wOvMEfCi5JThhlXqsw" type="3007" element="__4YbQOvMEfCi5JThhlXqsw">
+                  <children xmi:type="notation:Node" xmi:id="__5X5w-vMEfCi5JThhlXqsw" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="__5X5xOvMEfCi5JThhlXqsw" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="__5ZH4OvMEfCi5JThhlXqsw" type="3003" element="__4YbQevMEfCi5JThhlXqsw">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="__5ZH4evMEfCi5JThhlXqsw" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="__5ZH4uvMEfCi5JThhlXqsw"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="__5X5wevMEfCi5JThhlXqsw" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="__5X5wuvMEfCi5JThhlXqsw" x="76" y="22" width="50" height="50"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="__5Yg0OvMEfCi5JThhlXqsw" type="3007" element="__4ZCUOvMEfCi5JThhlXqsw">
+                  <children xmi:type="notation:Node" xmi:id="__5Yg0-vMEfCi5JThhlXqsw" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="__5Yg1OvMEfCi5JThhlXqsw" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="__5ZH4-vMEfCi5JThhlXqsw" type="3003" element="__4ZCUevMEfCi5JThhlXqsw">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="__5ZH5OvMEfCi5JThhlXqsw" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="__5ZH5evMEfCi5JThhlXqsw"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="__5Yg0evMEfCi5JThhlXqsw" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="__5Yg0uvMEfCi5JThhlXqsw" x="136" y="20" width="61" height="51"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="__5WroevMEfCi5JThhlXqsw"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="__5WrouvMEfCi5JThhlXqsw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="__5WElOvMEfCi5JThhlXqsw" fontName="Ubuntu Sans" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__5WElevMEfCi5JThhlXqsw" x="31" y="35"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_X2MTsOvXEfCj3aJJNBC9VA" type="3008" element="_X2J3cOvXEfCj3aJJNBC9VA">
+              <children xmi:type="notation:Node" xmi:id="_X2MTs-vXEfCj3aJJNBC9VA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_X2MTtOvXEfCj3aJJNBC9VA" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_MFALUOvcEfCwkuNCm1_ZeA" type="3007" element="_ME-WOOvcEfCwkuNCm1_ZeA">
+                  <children xmi:type="notation:Node" xmi:id="_MFALU-vcEfCwkuNCm1_ZeA" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_MFALVOvcEfCwkuNCm1_ZeA" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_MFALVevcEfCwkuNCm1_ZeA" type="3003" element="_ME-WOevcEfCwkuNCm1_ZeA">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_MFALVuvcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MFALV-vcEfCwkuNCm1_ZeA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_MFALUevcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MFALUuvcEfCwkuNCm1_ZeA" x="70" y="30" width="20" height="20"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_X2MTtevXEfCj3aJJNBC9VA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_X2MTtuvXEfCj3aJJNBC9VA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_X2MTsevXEfCj3aJJNBC9VA" fontName="Ubuntu Sans" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_X2MTsuvXEfCj3aJJNBC9VA" x="276" y="42"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Y0XMIOvXEfCj3aJJNBC9VA" type="3008" element="_Y0Uv4OvXEfCj3aJJNBC9VA">
+              <children xmi:type="notation:Node" xmi:id="_Y0XzMOvXEfCj3aJJNBC9VA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_Y0XzMevXEfCj3aJJNBC9VA" type="7002">
+                <styles xmi:type="notation:SortingStyle" xmi:id="_Y0XzMuvXEfCj3aJJNBC9VA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_Y0XzM-vXEfCj3aJJNBC9VA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_Y0XMIevXEfCj3aJJNBC9VA" fontName="Ubuntu Sans" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Y0XMIuvXEfCj3aJJNBC9VA" x="31" y="131"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="__47N0uvMEfCi5JThhlXqsw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="__47N0-vMEfCi5JThhlXqsw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="__46mwevMEfCi5JThhlXqsw" fontName="Ubuntu Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="__46mwuvMEfCi5JThhlXqsw" x="430" y="35" width="478" height="224"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_k4QkQO12EfClguutbkJpOw" type="2002" element="_k4JPg-12EfClguutbkJpOw">
+          <children xmi:type="notation:Node" xmi:id="_k4RLUO12EfClguutbkJpOw" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_k4RLUe12EfClguutbkJpOw" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_k4SZcu12EfClguutbkJpOw" type="3008" element="_k4J2ke12EfClguutbkJpOw">
+              <children xmi:type="notation:Node" xmi:id="_k4SZde12EfClguutbkJpOw" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_k4TAgO12EfClguutbkJpOw" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_k4TAg-12EfClguutbkJpOw" type="3007" element="_k4Kdoe12EfClguutbkJpOw">
+                  <children xmi:type="notation:Node" xmi:id="_k4TAhu12EfClguutbkJpOw" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_k4TAh-12EfClguutbkJpOw" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_k4TAiO12EfClguutbkJpOw" type="3003" element="_k4Kdou12EfClguutbkJpOw">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_k4TAie12EfClguutbkJpOw" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_k4TAiu12EfClguutbkJpOw"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_k4TAhO12EfClguutbkJpOw" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_k4TAhe12EfClguutbkJpOw" x="31" y="30" width="50" height="50"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_k4TAge12EfClguutbkJpOw"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_k4TAgu12EfClguutbkJpOw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_k4SZc-12EfClguutbkJpOw" fontName="Ubuntu Sans" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_k4SZdO12EfClguutbkJpOw" x="31" y="30"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_k4RLUu12EfClguutbkJpOw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_k4RLU-12EfClguutbkJpOw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_k4QkQe12EfClguutbkJpOw" fontName="Ubuntu Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_k4QkQu12EfClguutbkJpOw" x="-185" y="-70"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="__2lrguvMEfCi5JThhlXqsw"/>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="__4iMQOvMEfCi5JThhlXqsw" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="__4iMQevMEfCi5JThhlXqsw"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="__4CdAOvMEfCi5JThhlXqsw" name="Board">
+      <target xmi:type="layout:Board" href="My.layout#//@boards.0"/>
+      <semanticElements xmi:type="layout:Board" href="My.layout#//@boards.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="__4E5QOvMEfCi5JThhlXqsw" labelSize="12">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="__4Lm8OvMEfCi5JThhlXqsw" name="L1 : FACE_DESSUS">
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.0"/>
+        <semanticElements xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.0"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="__4NcIOvMEfCi5JThhlXqsw" labelSize="11" backgroundColor="209,209,209">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="__4RtkOvMEfCi5JThhlXqsw" name="C1 (0,0)" tooltipText="Composant: C1&#xA;Définition: C1&#xA;Position: (0,0)&#xA;Empreinte: RECTANGLE 3x3" width="2" height="2" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.0"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.0"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:Square" uid="__4S7sOvMEfCi5JThhlXqsw" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="__4UJ0OvMEfCi5JThhlXqsw" name="R1 (2,-1)" tooltipText="Composant: R1&#xA;Position: (2,-1)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.1"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.1"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:Square" uid="__4UJ0evMEfCi5JThhlXqsw" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_onzPsuvXEfCj3aJJNBC9VA" name="D1 (3,0)" tooltipText="Composant: D1&#xA;Définition: D1&#xA;Position: (3,0)&#xA;Empreinte: RECTANGLE 4x2" width="2" height="2" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.2"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.2"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_onzPs-vXEfCj3aJJNBC9VA" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_k4MS0e12EfClguutbkJpOw" name="R2_inst (4,-1.5)" tooltipText="Composant: R2_inst&#xA;Position: (4,-1.5)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.3"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.3"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_k4MS0u12EfClguutbkJpOw" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="__4NcIuvMEfCi5JThhlXqsw" name="L2 : FACE_DESSOUS">
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.1"/>
+        <semanticElements xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="__4ODMOvMEfCi5JThhlXqsw" labelSize="11" backgroundColor="209,209,209">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']"/>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="__4KY0OvMEfCi5JThhlXqsw" name="Board">
+      <target xmi:type="layout:Board" href="My.layout#//@boards.1"/>
+      <semanticElements xmi:type="layout:Board" href="My.layout#//@boards.1"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="__4KY0evMEfCi5JThhlXqsw" labelSize="12">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="__4VX8OvMEfCi5JThhlXqsw" name="L3 : FACE_DESSOUS">
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.1/@layers.0"/>
+        <semanticElements xmi:type="layout:Layer" href="My.layout#//@boards.1/@layers.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="__4V_AOvMEfCi5JThhlXqsw" labelSize="11" backgroundColor="209,209,209">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="__4WmEOvMEfCi5JThhlXqsw" name="R2 (0,0)" tooltipText="Composant: R2&#xA;Définition: R1&#xA;Position: (0,0)&#xA;Empreinte: RECTANGLE 5x2" width="3" height="3" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.0"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.0"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:Square" uid="__4WmEevMEfCi5JThhlXqsw" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="__4YbQOvMEfCi5JThhlXqsw" name="R1 (2,0)" tooltipText="Composant: R1&#xA;Position: (2,0)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.1"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.1"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:Square" uid="__4YbQevMEfCi5JThhlXqsw" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="__4ZCUOvMEfCi5JThhlXqsw" name="D1 (4.5,0)" tooltipText="Composant: D1&#xA;Définition: D1&#xA;Position: (4.5,0)&#xA;Empreinte: RECTANGLE 4x2" width="2" height="2" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.2"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.2"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:Square" uid="__4ZCUevMEfCi5JThhlXqsw" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_X2J3cOvXEfCj3aJJNBC9VA" name="L : FACE_DESSUS">
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.1/@layers.1"/>
+        <semanticElements xmi:type="layout:Layer" href="My.layout#//@boards.1/@layers.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_X2J3cevXEfCj3aJJNBC9VA" labelSize="11" backgroundColor="209,209,209">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_ME-WOOvcEfCwkuNCm1_ZeA" name="C2 (0,0)" tooltipText="Composant: C2&#xA;Définition: C1&#xA;Position: (0,0)&#xA;Empreinte: RECTANGLE 3x3" width="2" height="2" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.1/@composants.0"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.1/@composants.0"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_ME-WOevcEfCwkuNCm1_ZeA" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_Y0Uv4OvXEfCj3aJJNBC9VA" name="L : INTERNE">
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.1/@layers.2"/>
+        <semanticElements xmi:type="layout:Layer" href="My.layout#//@boards.1/@layers.2"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_Y0Uv4evXEfCj3aJJNBC9VA" labelSize="11" backgroundColor="209,209,209">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']"/>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_k4JPg-12EfClguutbkJpOw" name="Board">
+      <target xmi:type="layout:Board" href="My.layout#//@boards.2"/>
+      <semanticElements xmi:type="layout:Board" href="My.layout#//@boards.2"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_k4JPhO12EfClguutbkJpOw" labelSize="12">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_k4J2ke12EfClguutbkJpOw" name="L : FACE_DESSUS">
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.2/@layers.0"/>
+        <semanticElements xmi:type="layout:Layer" href="My.layout#//@boards.2/@layers.0"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_k4J2ku12EfClguutbkJpOw" labelSize="11" backgroundColor="209,209,209">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_k4Kdoe12EfClguutbkJpOw" name="R1_inst (0,0)" tooltipText="Composant: R1_inst&#xA;Position: (0,0)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.2/@layers.0/@composants.0"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.2/@layers.0/@composants.0"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_k4Kdou12EfClguutbkJpOw" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="__2IYgOvMEfCi5JThhlXqsw"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer"/>
+    <target xmi:type="layout:Layout" href="My.layout#/"/>
+  </diagram:DSemanticDiagram>
+  <diagram:DSemanticDiagram uid="_c6p3oOvNEfCi5JThhlXqsw">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_c6rFwOvNEfCi5JThhlXqsw" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_c6rFwevNEfCi5JThhlXqsw" type="Sirius" element="_c6p3oOvNEfCi5JThhlXqsw" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_c6tiAevNEfCi5JThhlXqsw" type="2001" element="_c6rFw-vNEfCi5JThhlXqsw">
+          <children xmi:type="notation:Node" xmi:id="_c6uJEOvNEfCi5JThhlXqsw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_c6uJEevNEfCi5JThhlXqsw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_c6uwJevNEfCi5JThhlXqsw" type="3003" element="_c6rs0OvNEfCi5JThhlXqsw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_c6uwJuvNEfCi5JThhlXqsw" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_c6uwJ-vNEfCi5JThhlXqsw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_c6tiAuvNEfCi5JThhlXqsw" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_c6tiA-vNEfCi5JThhlXqsw" x="70" y="100" width="50" height="50"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_c6uJEuvNEfCi5JThhlXqsw" type="2001" element="_c6rs0uvNEfCi5JThhlXqsw">
+          <children xmi:type="notation:Node" xmi:id="_c6uJFevNEfCi5JThhlXqsw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_c6uJFuvNEfCi5JThhlXqsw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_c6uwKOvNEfCi5JThhlXqsw" type="3003" element="_c6rs0-vNEfCi5JThhlXqsw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_c6uwKevNEfCi5JThhlXqsw" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_c6uwKuvNEfCi5JThhlXqsw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_c6uJE-vNEfCi5JThhlXqsw" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_c6uJFOvNEfCi5JThhlXqsw" x="245" y="100" width="71" height="60"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_c6uwIOvNEfCi5JThhlXqsw" type="2001" element="_c6sT4evNEfCi5JThhlXqsw">
+          <children xmi:type="notation:Node" xmi:id="_c6uwI-vNEfCi5JThhlXqsw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_c6uwJOvNEfCi5JThhlXqsw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_c6vXMOvNEfCi5JThhlXqsw" type="3003" element="_c6sT4uvNEfCi5JThhlXqsw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_c6vXMevNEfCi5JThhlXqsw" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_c6vXMuvNEfCi5JThhlXqsw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_c6uwIevNEfCi5JThhlXqsw" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_c6uwIuvNEfCi5JThhlXqsw" x="430" y="89" width="101" height="71"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_c6rFwuvNEfCi5JThhlXqsw"/>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_c6s68OvNEfCi5JThhlXqsw" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_c6tiAOvNEfCi5JThhlXqsw"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_c6rFw-vNEfCi5JThhlXqsw" name="R2 (0,0)" tooltipText="Composant: R2&#xA;Définition: R1&#xA;Position: (0,0)&#xA;Empreinte: RECTANGLE 10x3" width="5" height="5" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.0"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_c6rs0OvNEfCi5JThhlXqsw" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_c6rs0uvNEfCi5JThhlXqsw" name="R1 (0,0)" tooltipText="Composant: R1&#xA;Définition: R1&#xA;Position: (0,0)&#xA;Empreinte: RECTANGLE 10x3" width="5" height="5" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.1"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.1"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_c6rs0-vNEfCi5JThhlXqsw" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_c6sT4evNEfCi5JThhlXqsw" name="D1 (0,0)" tooltipText="Composant: D1&#xA;Définition: D1&#xA;Position: (0,0)&#xA;Empreinte: RECTANGLE 8x3" width="4" height="4" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.2"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.2"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_c6sT4uvNEfCi5JThhlXqsw" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_c6p3oevNEfCi5JThhlXqsw"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer"/>
+    <target xmi:type="layout:Layer" href="My.layout#//@boards.1/@layers.0"/>
+  </diagram:DSemanticDiagram>
+  <diagram:DSemanticDiagram uid="_kPIK0OvNEfCi5JThhlXqsw">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_kPIx4-vNEfCi5JThhlXqsw" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_kPIx5OvNEfCi5JThhlXqsw" type="Sirius" element="_kPIK0OvNEfCi5JThhlXqsw" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_kPKnEuvNEfCi5JThhlXqsw" type="2001" element="_kPJY8OvNEfCi5JThhlXqsw">
+          <children xmi:type="notation:Node" xmi:id="_kPLOIOvNEfCi5JThhlXqsw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_kPLOIevNEfCi5JThhlXqsw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_kPLOJ-vNEfCi5JThhlXqsw" type="3003" element="_kPJY8evNEfCi5JThhlXqsw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_kPLOKOvNEfCi5JThhlXqsw" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kPLOKevNEfCi5JThhlXqsw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_kPKnE-vNEfCi5JThhlXqsw" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kPKnFOvNEfCi5JThhlXqsw" x="160" y="135" width="91" height="71"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_kPLOIuvNEfCi5JThhlXqsw" type="2001" element="_kPKAAOvNEfCi5JThhlXqsw">
+          <children xmi:type="notation:Node" xmi:id="_kPLOJevNEfCi5JThhlXqsw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_kPLOJuvNEfCi5JThhlXqsw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_kPL1MOvNEfCi5JThhlXqsw" type="3003" element="_kPKAAevNEfCi5JThhlXqsw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_kPL1MevNEfCi5JThhlXqsw" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kPL1MuvNEfCi5JThhlXqsw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_kPLOI-vNEfCi5JThhlXqsw" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kPLOJOvNEfCi5JThhlXqsw" x="340" y="135" width="81" height="67"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_kPIx5evNEfCi5JThhlXqsw"/>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_kPKnEOvNEfCi5JThhlXqsw" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_kPKnEevNEfCi5JThhlXqsw"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_kPJY8OvNEfCi5JThhlXqsw" name="C1 (200,0)" tooltipText="Composant: C1&#xA;Définition: C1&#xA;Position: (200,0)&#xA;Empreinte: RECTANGLE 10x5" width="5" height="5" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.0"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_kPJY8evNEfCi5JThhlXqsw" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_kPKAAOvNEfCi5JThhlXqsw" name="R1 (0,0)" tooltipText="Composant: R1&#xA;Définition: R1&#xA;Position: (0,0)&#xA;Empreinte: RECTANGLE 10x3" width="5" height="5" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.1"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.1"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_kPKAAevNEfCi5JThhlXqsw" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_kPIx4OvNEfCi5JThhlXqsw"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer"/>
+    <target xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.0"/>
+  </diagram:DSemanticDiagram>
+  <diagram:DSemanticDiagram uid="_nKUlEOvXEfCj3aJJNBC9VA">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_nKVMIuvXEfCj3aJJNBC9VA" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_nKVMI-vXEfCj3aJJNBC9VA" type="Sirius" element="_nKUlEOvXEfCj3aJJNBC9VA" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_nKWaQuvXEfCj3aJJNBC9VA" type="2001" element="_nKVMJevXEfCj3aJJNBC9VA">
+          <children xmi:type="notation:Node" xmi:id="_nKWaRevXEfCj3aJJNBC9VA" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_nKWaRuvXEfCj3aJJNBC9VA" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_nKXBUOvXEfCj3aJJNBC9VA" type="3003" element="_nKVzMOvXEfCj3aJJNBC9VA">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_nKXBUevXEfCj3aJJNBC9VA" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nKXBUuvXEfCj3aJJNBC9VA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_nKWaQ-vXEfCj3aJJNBC9VA" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nKWaROvXEfCj3aJJNBC9VA" x="130" y="85" width="141" height="101"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_nKWaR-vXEfCj3aJJNBC9VA" type="2001" element="_nKVzMuvXEfCj3aJJNBC9VA">
+          <children xmi:type="notation:Node" xmi:id="_nKWaSuvXEfCj3aJJNBC9VA" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_nKWaS-vXEfCj3aJJNBC9VA" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_nKXBU-vXEfCj3aJJNBC9VA" type="3003" element="_nKVzM-vXEfCj3aJJNBC9VA">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_nKXBVOvXEfCj3aJJNBC9VA" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nKXBVevXEfCj3aJJNBC9VA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_nKWaSOvXEfCj3aJJNBC9VA" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nKWaSevXEfCj3aJJNBC9VA" x="500" y="80" width="141" height="121"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_on1E4OvXEfCj3aJJNBC9VA" type="2001" element="_onxagOvXEfCj3aJJNBC9VA">
+          <children xmi:type="notation:Node" xmi:id="_on1E4-vXEfCj3aJJNBC9VA" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_on1E5OvXEfCj3aJJNBC9VA" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_on1E5evXEfCj3aJJNBC9VA" type="3003" element="_onxagevXEfCj3aJJNBC9VA">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_on1E5uvXEfCj3aJJNBC9VA" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_on1E5-vXEfCj3aJJNBC9VA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_on1E4evXEfCj3aJJNBC9VA" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_on1E4uvXEfCj3aJJNBC9VA" x="330" y="260" width="96" height="76"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_nKVMJOvXEfCj3aJJNBC9VA"/>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_nKWaQOvXEfCj3aJJNBC9VA" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_nKWaQevXEfCj3aJJNBC9VA"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_nKVMJevXEfCj3aJJNBC9VA" name="C1 (200,0)" tooltipText="Composant: C1&#xA;Définition: C1&#xA;Position: (200,0)&#xA;Empreinte: RECTANGLE 3x3" width="2" height="2" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.0"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_nKVzMOvXEfCj3aJJNBC9VA" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_nKVzMuvXEfCj3aJJNBC9VA" name="R1 (0,0)" tooltipText="Composant: R1&#xA;Définition: R1&#xA;Position: (0,0)&#xA;Empreinte: RECTANGLE 5x2" width="3" height="3" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.1"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.1"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_nKVzM-vXEfCj3aJJNBC9VA" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_onxagOvXEfCj3aJJNBC9VA" name="D1 (0,0)" tooltipText="Composant: D1&#xA;Définition: D1&#xA;Position: (0,0)&#xA;Empreinte: RECTANGLE 4x2" width="2" height="2" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.2"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.2"/>
+      <ownedStyle xmi:type="diagram:Square" uid="_onxagevXEfCj3aJJNBC9VA" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_nKUlEevXEfCj3aJJNBC9VA"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer"/>
+    <target xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.0"/>
+  </diagram:DSemanticDiagram>
+  <diagram:DSemanticDiagram uid="_H_j_8OvcEfCwkuNCm1_ZeA">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_H_knAOvcEfCwkuNCm1_ZeA" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_H_knAevcEfCwkuNCm1_ZeA" type="Sirius" element="_H_j_8OvcEfCwkuNCm1_ZeA" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_H_l1J-vcEfCwkuNCm1_ZeA" type="2002" element="_H_knA-vcEfCwkuNCm1_ZeA">
+          <children xmi:type="notation:Node" xmi:id="_H_mcMOvcEfCwkuNCm1_ZeA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_H_mcMevcEfCwkuNCm1_ZeA" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_H_mcO-vcEfCwkuNCm1_ZeA" type="3008" element="_H_knCevcEfCwkuNCm1_ZeA">
+              <children xmi:type="notation:Node" xmi:id="_H_mcPuvcEfCwkuNCm1_ZeA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_H_nDQOvcEfCwkuNCm1_ZeA" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_H_nDSuvcEfCwkuNCm1_ZeA" type="3007" element="_H_lOEOvcEfCwkuNCm1_ZeA">
+                  <children xmi:type="notation:Node" xmi:id="_H_nDTevcEfCwkuNCm1_ZeA" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_H_nDTuvcEfCwkuNCm1_ZeA" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_H_nqUuvcEfCwkuNCm1_ZeA" type="3003" element="_H_lOEevcEfCwkuNCm1_ZeA">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_H_nqU-vcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_nqVOvcEfCwkuNCm1_ZeA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_H_nDS-vcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_nDTOvcEfCwkuNCm1_ZeA" x="16" y="28" width="66" height="42"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_H_nDT-vcEfCwkuNCm1_ZeA" type="3007" element="_H_lOE-vcEfCwkuNCm1_ZeA">
+                  <children xmi:type="notation:Node" xmi:id="_H_nDUuvcEfCwkuNCm1_ZeA" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_H_nDU-vcEfCwkuNCm1_ZeA" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_H_nqVevcEfCwkuNCm1_ZeA" type="3003" element="_H_lOFOvcEfCwkuNCm1_ZeA">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_H_nqVuvcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_nqV-vcEfCwkuNCm1_ZeA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_H_nDUOvcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_nDUevcEfCwkuNCm1_ZeA" x="96" y="55" width="72" height="50"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_H_nDVOvcEfCwkuNCm1_ZeA" type="3007" element="_H_lOFuvcEfCwkuNCm1_ZeA">
+                  <children xmi:type="notation:Node" xmi:id="_H_nqUOvcEfCwkuNCm1_ZeA" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_H_nqUevcEfCwkuNCm1_ZeA" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_H_nqWOvcEfCwkuNCm1_ZeA" type="3003" element="_H_lOF-vcEfCwkuNCm1_ZeA">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_H_nqWevcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_nqWuvcEfCwkuNCm1_ZeA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_H_nDVevcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_nDVuvcEfCwkuNCm1_ZeA" x="181" y="25" width="51" height="40"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_WjUb0O1yEfClguutbkJpOw" type="3007" element="_WjBg4e1yEfClguutbkJpOw">
+                  <children xmi:type="notation:Node" xmi:id="_WjVC4O1yEfClguutbkJpOw" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_WjVC4e1yEfClguutbkJpOw" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_WjVp8O1yEfClguutbkJpOw" type="3003" element="_WjBg4u1yEfClguutbkJpOw">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_WjVp8e1yEfClguutbkJpOw" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WjVp8u1yEfClguutbkJpOw"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_WjUb0e1yEfClguutbkJpOw" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WjUb0u1yEfClguutbkJpOw" x="241" y="69" width="66" height="50"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_H_nDQevcEfCwkuNCm1_ZeA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_H_nDQuvcEfCwkuNCm1_ZeA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_H_mcPOvcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_mcPevcEfCwkuNCm1_ZeA" x="16" y="25" width="328" height="133"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_H_nDQ-vcEfCwkuNCm1_ZeA" type="3008" element="_H_knDOvcEfCwkuNCm1_ZeA">
+              <children xmi:type="notation:Node" xmi:id="_H_nDRuvcEfCwkuNCm1_ZeA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_H_nDR-vcEfCwkuNCm1_ZeA" type="7002">
+                <styles xmi:type="notation:SortingStyle" xmi:id="_H_nDSOvcEfCwkuNCm1_ZeA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_H_nDSevcEfCwkuNCm1_ZeA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_H_nDROvcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_nDRevcEfCwkuNCm1_ZeA" x="346" y="31" width="217" height="117"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_H_mcMuvcEfCwkuNCm1_ZeA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_H_mcM-vcEfCwkuNCm1_ZeA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_H_l1KOvcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_l1KevcEfCwkuNCm1_ZeA" x="60" y="25" width="588" height="193"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_H_mcNOvcEfCwkuNCm1_ZeA" type="2002" element="_H_knBuvcEfCwkuNCm1_ZeA">
+          <children xmi:type="notation:Node" xmi:id="_H_mcN-vcEfCwkuNCm1_ZeA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_H_mcOOvcEfCwkuNCm1_ZeA" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_H_nqW-vcEfCwkuNCm1_ZeA" type="3008" element="_H_lOGevcEfCwkuNCm1_ZeA">
+              <children xmi:type="notation:Node" xmi:id="_H_nqXuvcEfCwkuNCm1_ZeA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_H_nqX-vcEfCwkuNCm1_ZeA" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_H_nqcOvcEfCwkuNCm1_ZeA" type="3007" element="_H_lOIuvcEfCwkuNCm1_ZeA">
+                  <children xmi:type="notation:Node" xmi:id="_H_nqc-vcEfCwkuNCm1_ZeA" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_H_nqdOvcEfCwkuNCm1_ZeA" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_H_oRauvcEfCwkuNCm1_ZeA" type="3003" element="_H_lOI-vcEfCwkuNCm1_ZeA">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_H_oRa-vcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_oRbOvcEfCwkuNCm1_ZeA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_H_nqcevcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_nqcuvcEfCwkuNCm1_ZeA" x="26" y="30" width="51" height="50"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_H_oRYOvcEfCwkuNCm1_ZeA" type="3007" element="_H_lOJevcEfCwkuNCm1_ZeA">
+                  <children xmi:type="notation:Node" xmi:id="_H_oRY-vcEfCwkuNCm1_ZeA" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_H_oRZOvcEfCwkuNCm1_ZeA" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_H_oRbevcEfCwkuNCm1_ZeA" type="3003" element="_H_l1IOvcEfCwkuNCm1_ZeA">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_H_oRbuvcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_oRb-vcEfCwkuNCm1_ZeA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_H_oRYevcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_oRYuvcEfCwkuNCm1_ZeA" x="111" y="31" width="50" height="50"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_H_oRZevcEfCwkuNCm1_ZeA" type="3007" element="_H_l1IuvcEfCwkuNCm1_ZeA">
+                  <children xmi:type="notation:Node" xmi:id="_H_oRaOvcEfCwkuNCm1_ZeA" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_H_oRaevcEfCwkuNCm1_ZeA" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_H_oRcOvcEfCwkuNCm1_ZeA" type="3003" element="_H_l1I-vcEfCwkuNCm1_ZeA">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_H_oRcevcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_oRcuvcEfCwkuNCm1_ZeA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_H_oRZuvcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_oRZ-vcEfCwkuNCm1_ZeA" x="191" y="34" width="76" height="41"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_H_nqYOvcEfCwkuNCm1_ZeA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_H_nqYevcEfCwkuNCm1_ZeA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_H_nqXOvcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_nqXevcEfCwkuNCm1_ZeA" x="26" y="30" width="288"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_H_nqYuvcEfCwkuNCm1_ZeA" type="3008" element="_H_lOHOvcEfCwkuNCm1_ZeA">
+              <children xmi:type="notation:Node" xmi:id="_H_nqZevcEfCwkuNCm1_ZeA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_H_nqZuvcEfCwkuNCm1_ZeA" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_ME_kQOvcEfCwkuNCm1_ZeA" type="3007" element="_ME9IAOvcEfCwkuNCm1_ZeA">
+                  <children xmi:type="notation:Node" xmi:id="_ME_kQ-vcEfCwkuNCm1_ZeA" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_ME_kROvcEfCwkuNCm1_ZeA" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_ME_kRevcEfCwkuNCm1_ZeA" type="3003" element="_ME9vEOvcEfCwkuNCm1_ZeA">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_ME_kRuvcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ME_kR-vcEfCwkuNCm1_ZeA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_ME_kQevcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ME_kQuvcEfCwkuNCm1_ZeA" x="31" y="25" width="65" height="30"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_H_nqZ-vcEfCwkuNCm1_ZeA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_H_nqaOvcEfCwkuNCm1_ZeA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_H_nqY-vcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_nqZOvcEfCwkuNCm1_ZeA" x="336" y="30"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_H_nqaevcEfCwkuNCm1_ZeA" type="3008" element="_H_lOH-vcEfCwkuNCm1_ZeA">
+              <children xmi:type="notation:Node" xmi:id="_H_nqbOvcEfCwkuNCm1_ZeA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_H_nqbevcEfCwkuNCm1_ZeA" type="7002">
+                <styles xmi:type="notation:SortingStyle" xmi:id="_H_nqbuvcEfCwkuNCm1_ZeA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_H_nqb-vcEfCwkuNCm1_ZeA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_H_nqauvcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_nqa-vcEfCwkuNCm1_ZeA" x="541" y="35"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_H_mcOevcEfCwkuNCm1_ZeA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_H_mcOuvcEfCwkuNCm1_ZeA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_H_mcNevcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_mcNuvcEfCwkuNCm1_ZeA" x="85" y="245" width="725"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_MPiXgO11EfClguutbkJpOw" type="2002" element="_MPVjMO11EfClguutbkJpOw">
+          <children xmi:type="notation:Node" xmi:id="_MPjloO11EfClguutbkJpOw" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_MPjloe11EfClguutbkJpOw" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_OuhicO11EfClguutbkJpOw" type="3008" element="_OuPOkO11EfClguutbkJpOw">
+              <children xmi:type="notation:Node" xmi:id="_OuiJgO11EfClguutbkJpOw" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_OuiwkO11EfClguutbkJpOw" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_QI8SAO11EfClguutbkJpOw" type="3007" element="_QIrMQO11EfClguutbkJpOw">
+                  <children xmi:type="notation:Node" xmi:id="_QI85EO11EfClguutbkJpOw" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_QI85Ee11EfClguutbkJpOw" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_QI-HMO11EfClguutbkJpOw" type="3003" element="_QIrzUO11EfClguutbkJpOw">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_QI-HMe11EfClguutbkJpOw" fontName="Ubuntu Sans"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QI-HMu11EfClguutbkJpOw"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_QI8SAe11EfClguutbkJpOw" fontName="Ubuntu Sans" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QI8SAu11EfClguutbkJpOw" x="11" y="30" width="96" height="50"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_Ouiwke11EfClguutbkJpOw"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_Ouiwku11EfClguutbkJpOw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_Ouhice11EfClguutbkJpOw" fontName="Ubuntu Sans" fontHeight="11"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Ouhicu11EfClguutbkJpOw" x="16" y="35"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_MPjlou11EfClguutbkJpOw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_MPjlo-11EfClguutbkJpOw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_MPiXge11EfClguutbkJpOw" fontName="Ubuntu Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MPiXgu11EfClguutbkJpOw" x="700" y="57"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_H_knAuvcEfCwkuNCm1_ZeA"/>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_H_l1JevcEfCwkuNCm1_ZeA" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_H_l1JuvcEfCwkuNCm1_ZeA"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_H_knA-vcEfCwkuNCm1_ZeA" name="Board">
+      <target xmi:type="layout:Board" href="My.layout#//@boards.0"/>
+      <semanticElements xmi:type="layout:Board" href="My.layout#//@boards.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_H_knBOvcEfCwkuNCm1_ZeA" labelSize="12">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_H_knCevcEfCwkuNCm1_ZeA" name="L1 : FACE_DESSUS">
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.0"/>
+        <semanticElements xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_H_knCuvcEfCwkuNCm1_ZeA" labelSize="11" backgroundColor="209,209,209">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_H_lOEOvcEfCwkuNCm1_ZeA" name="C1 (0,0)" tooltipText="Composant: C1&#xA;Définition: C1&#xA;Position: (0,0)&#xA;Empreinte: RECTANGLE 3x3" width="2" height="2" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.0"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.0"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:Square" uid="_H_lOEevcEfCwkuNCm1_ZeA" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_H_lOE-vcEfCwkuNCm1_ZeA" name="R1 (2,-1)" tooltipText="Composant: R1&#xA;Position: (2,-1)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.1"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.1"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:Square" uid="_H_lOFOvcEfCwkuNCm1_ZeA" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_H_lOFuvcEfCwkuNCm1_ZeA" name="D1 (3,0)" tooltipText="Composant: D1&#xA;Définition: D1&#xA;Position: (3,0)&#xA;Empreinte: RECTANGLE 4x2" width="2" height="2" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.2"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.2"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:Square" uid="_H_lOF-vcEfCwkuNCm1_ZeA" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_WjBg4e1yEfClguutbkJpOw" name="R2_inst (4,-1.5)" tooltipText="Composant: R2_inst&#xA;Position: (4,-1.5)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.3"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.3"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:Square" uid="_WjBg4u1yEfClguutbkJpOw" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_H_knDOvcEfCwkuNCm1_ZeA" name="L2 : FACE_DESSOUS">
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.1"/>
+        <semanticElements xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_H_knDevcEfCwkuNCm1_ZeA" labelSize="11" backgroundColor="209,209,209">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']"/>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_H_knBuvcEfCwkuNCm1_ZeA" name="Board">
+      <target xmi:type="layout:Board" href="My.layout#//@boards.1"/>
+      <semanticElements xmi:type="layout:Board" href="My.layout#//@boards.1"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_H_knB-vcEfCwkuNCm1_ZeA" labelSize="12">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_H_lOGevcEfCwkuNCm1_ZeA" name="L3 : FACE_DESSOUS">
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.1/@layers.0"/>
+        <semanticElements xmi:type="layout:Layer" href="My.layout#//@boards.1/@layers.0"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_H_lOGuvcEfCwkuNCm1_ZeA" labelSize="11" backgroundColor="209,209,209">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_H_lOIuvcEfCwkuNCm1_ZeA" name="R2 (0,0)" tooltipText="Composant: R2&#xA;Définition: R1&#xA;Position: (0,0)&#xA;Empreinte: RECTANGLE 5x2" width="3" height="3" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.0"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.0"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:Square" uid="_H_lOI-vcEfCwkuNCm1_ZeA" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_H_lOJevcEfCwkuNCm1_ZeA" name="R1 (2,0)" tooltipText="Composant: R1&#xA;Position: (2,0)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.1"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.1"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:Square" uid="_H_l1IOvcEfCwkuNCm1_ZeA" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_H_l1IuvcEfCwkuNCm1_ZeA" name="D1 (4.5,0)" tooltipText="Composant: D1&#xA;Définition: D1&#xA;Position: (4.5,0)&#xA;Empreinte: RECTANGLE 4x2" width="2" height="2" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.2"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.0/@composants.2"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:Square" uid="_H_l1I-vcEfCwkuNCm1_ZeA" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_H_lOHOvcEfCwkuNCm1_ZeA" name="L : FACE_DESSUS">
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.1/@layers.1"/>
+        <semanticElements xmi:type="layout:Layer" href="My.layout#//@boards.1/@layers.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_H_lOHevcEfCwkuNCm1_ZeA" labelSize="11" backgroundColor="209,209,209">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_ME9IAOvcEfCwkuNCm1_ZeA" name="C2 (0,0)" tooltipText="Composant: C2&#xA;Définition: C1&#xA;Position: (0,0)&#xA;Empreinte: RECTANGLE 3x3" width="2" height="2" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.1/@composants.0"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.1/@layers.1/@composants.0"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:Square" uid="_ME9vEOvcEfCwkuNCm1_ZeA" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_H_lOH-vcEfCwkuNCm1_ZeA" name="L : INTERNE">
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.1/@layers.2"/>
+        <semanticElements xmi:type="layout:Layer" href="My.layout#//@boards.1/@layers.2"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_H_lOIOvcEfCwkuNCm1_ZeA" labelSize="11" backgroundColor="209,209,209">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']"/>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_MPVjMO11EfClguutbkJpOw" name="Board">
+      <target xmi:type="layout:Board" href="My.layout#//@boards.2"/>
+      <semanticElements xmi:type="layout:Board" href="My.layout#//@boards.2"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_MPVjMe11EfClguutbkJpOw" labelSize="12">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_OuPOkO11EfClguutbkJpOw" name="L : FACE_DESSUS">
+        <target xmi:type="layout:Layer" href="My.layout#//@boards.2/@layers.0"/>
+        <semanticElements xmi:type="layout:Layer" href="My.layout#//@boards.2/@layers.0"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_OuPOke11EfClguutbkJpOw" labelSize="11" backgroundColor="209,209,209">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_QIrMQO11EfClguutbkJpOw" name="R1_inst (0,0)" tooltipText="Composant: R1_inst&#xA;Position: (0,0)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+          <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.2/@layers.0/@composants.0"/>
+          <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.2/@layers.0/@composants.0"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:Square" uid="_QIrzUO11EfClguutbkJpOw" labelSize="10" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='LayerContainer']/@subNodeMappings[name='ComposantPositionNode']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_H_j_8evcEfCwkuNCm1_ZeA"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayoutDiagram']/@defaultLayer"/>
+    <target xmi:type="layout:Layout" href="My.layout#/"/>
+  </diagram:DSemanticDiagram>
+  <diagram:DSemanticDiagram uid="_QT7p4OvcEfCwkuNCm1_ZeA">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_QT84AOvcEfCwkuNCm1_ZeA" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_QT84AevcEfCwkuNCm1_ZeA" type="Sirius" element="_QT7p4OvcEfCwkuNCm1_ZeA" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_QT9fFOvcEfCwkuNCm1_ZeA" type="2001" element="_QT84A-vcEfCwkuNCm1_ZeA">
+          <children xmi:type="notation:Node" xmi:id="_QT-GIOvcEfCwkuNCm1_ZeA" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_QT-GIevcEfCwkuNCm1_ZeA" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_QT-GLOvcEfCwkuNCm1_ZeA" type="3003" element="_QT84BOvcEfCwkuNCm1_ZeA">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_QT-GLevcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QT-GLuvcEfCwkuNCm1_ZeA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_QT9fFevcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QT9fFuvcEfCwkuNCm1_ZeA" x="55" y="170" width="61" height="66"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_QT-GIuvcEfCwkuNCm1_ZeA" type="2001" element="_QT84BuvcEfCwkuNCm1_ZeA">
+          <children xmi:type="notation:Node" xmi:id="_QT-GJevcEfCwkuNCm1_ZeA" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_QT-GJuvcEfCwkuNCm1_ZeA" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_QT-GL-vcEfCwkuNCm1_ZeA" type="3003" element="_QT84B-vcEfCwkuNCm1_ZeA">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_QT-GMOvcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QT-GMevcEfCwkuNCm1_ZeA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_QT-GI-vcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QT-GJOvcEfCwkuNCm1_ZeA" x="265" y="210" width="66" height="71"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_QT-GJ-vcEfCwkuNCm1_ZeA" type="2001" element="_QT84CevcEfCwkuNCm1_ZeA">
+          <children xmi:type="notation:Node" xmi:id="_QT-GKuvcEfCwkuNCm1_ZeA" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_QT-GK-vcEfCwkuNCm1_ZeA" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_QT-GMuvcEfCwkuNCm1_ZeA" type="3003" element="_QT9fEOvcEfCwkuNCm1_ZeA">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_QT-GM-vcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QT-GNOvcEfCwkuNCm1_ZeA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_QT-GKOvcEfCwkuNCm1_ZeA" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QT-GKevcEfCwkuNCm1_ZeA" x="580" y="117" width="151" height="171"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_QT84AuvcEfCwkuNCm1_ZeA"/>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_QT9fEuvcEfCwkuNCm1_ZeA" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_QT9fE-vcEfCwkuNCm1_ZeA"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_QT84A-vcEfCwkuNCm1_ZeA" name="C1 (200,0)" tooltipText="Composant: C1&#xA;Définition: C1&#xA;Position: (200,0)&#xA;Empreinte: RECTANGLE 3x3" width="2" height="2" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.0"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_QT84BOvcEfCwkuNCm1_ZeA" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_QT84BuvcEfCwkuNCm1_ZeA" name="R1 (0,0)" tooltipText="Composant: R1&#xA;Position: (0,0)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.1"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.1"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_QT84B-vcEfCwkuNCm1_ZeA" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_QT84CevcEfCwkuNCm1_ZeA" name="D1 (0,0)" tooltipText="Composant: D1&#xA;Définition: D1&#xA;Position: (0,0)&#xA;Empreinte: RECTANGLE 4x2" width="2" height="2" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.2"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.2"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_QT9fEOvcEfCwkuNCm1_ZeA" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_QT8Q8OvcEfCwkuNCm1_ZeA"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer"/>
+    <target xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.0"/>
+  </diagram:DSemanticDiagram>
+  <diagram:DSemanticDiagram uid="_oLGAQO1xEfClguutbkJpOw">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_oLawYO1xEfClguutbkJpOw" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_oLawYe1xEfClguutbkJpOw" type="Sirius" element="_oLGAQO1xEfClguutbkJpOw" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_oLtrUO1xEfClguutbkJpOw" type="2001" element="_oLb-gO1xEfClguutbkJpOw">
+          <children xmi:type="notation:Node" xmi:id="_oLx8wO1xEfClguutbkJpOw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_oLx8we1xEfClguutbkJpOw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_oL21QO1xEfClguutbkJpOw" type="3003" element="_oLdMoO1xEfClguutbkJpOw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_oL21Qe1xEfClguutbkJpOw" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oL21Qu1xEfClguutbkJpOw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_oLtrUe1xEfClguutbkJpOw" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oLtrUu1xEfClguutbkJpOw" x="680" y="149" width="111" height="72"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_oL0ZAO1xEfClguutbkJpOw" type="2001" element="_oLfo4e1xEfClguutbkJpOw">
+          <children xmi:type="notation:Node" xmi:id="_oL0ZA-1xEfClguutbkJpOw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_oL0ZBO1xEfClguutbkJpOw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_oL3cUO1xEfClguutbkJpOw" type="3003" element="_oLgP8O1xEfClguutbkJpOw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_oL3cUe1xEfClguutbkJpOw" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oL3cUu1xEfClguutbkJpOw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_oL0ZAe1xEfClguutbkJpOw" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oL0ZAu1xEfClguutbkJpOw" x="200" y="154" width="106" height="61"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_oL1AEO1xEfClguutbkJpOw" type="2001" element="_oLgP8u1xEfClguutbkJpOw">
+          <children xmi:type="notation:Node" xmi:id="_oL1AE-1xEfClguutbkJpOw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_oL1AFO1xEfClguutbkJpOw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_oL3cU-1xEfClguutbkJpOw" type="3003" element="_oLgP8-1xEfClguutbkJpOw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_oL3cVO1xEfClguutbkJpOw" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oL3cVe1xEfClguutbkJpOw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_oL1AEe1xEfClguutbkJpOw" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oL1AEu1xEfClguutbkJpOw" x="435" y="162" width="126" height="53"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_WjO8QO1yEfClguutbkJpOw" type="2001" element="_Wi3I0O1yEfClguutbkJpOw">
+          <children xmi:type="notation:Node" xmi:id="_WjQKYO1yEfClguutbkJpOw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_WjQKYe1yEfClguutbkJpOw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_WjRYgO1yEfClguutbkJpOw" type="3003" element="_Wi3v4O1yEfClguutbkJpOw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_WjRYge1yEfClguutbkJpOw" fontName="Ubuntu Sans"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WjRYgu1yEfClguutbkJpOw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_WjO8Qe1yEfClguutbkJpOw" fontName="Ubuntu Sans" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WjO8Qu1yEfClguutbkJpOw" x="445" y="305" width="196" height="76"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_oLawYu1xEfClguutbkJpOw"/>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_oLiFIO1xEfClguutbkJpOw" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_oLiFIe1xEfClguutbkJpOw"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_oLb-gO1xEfClguutbkJpOw" name="C1 (0,0)" tooltipText="Composant: C1&#xA;Définition: C1&#xA;Position: (0,0)&#xA;Empreinte: RECTANGLE 3x3" width="2" height="2" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.0"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_oLdMoO1xEfClguutbkJpOw" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_oLfo4e1xEfClguutbkJpOw" name="R1 (2,-1)" tooltipText="Composant: R1&#xA;Position: (2,-1)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.1"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.1"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_oLgP8O1xEfClguutbkJpOw" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_oLgP8u1xEfClguutbkJpOw" name="D1 (3,0)" tooltipText="Composant: D1&#xA;Définition: D1&#xA;Position: (3,0)&#xA;Empreinte: RECTANGLE 4x2" width="2" height="2" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.2"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.2"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_oLgP8-1xEfClguutbkJpOw" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_Wi3I0O1yEfClguutbkJpOw" name="R2_inst (4,-1.5)" tooltipText="Composant: R2_inst&#xA;Position: (4,-1.5)&#xA;Empreinte: (empreinte inconnue)" width="5" height="5" resizeKind="NSEW">
+      <target xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.3"/>
+      <semanticElements xmi:type="layout:ComposantPosition" href="My.layout#//@boards.0/@layers.0/@composants.3"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_Wi3v4O1yEfClguutbkJpOw" labelSize="10" labelPosition="node">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer/@nodeMappings[name='ComposantPositionNode']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_oLGnUO1xEfClguutbkJpOw"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/Layout.design/description/Layout.odesign#//@ownedViewpoints[name='layoutViewpoint']/@ownedRepresentations[name='LayerDiagram']/@defaultLayer"/>
+    <target xmi:type="layout:Layer" href="My.layout#//@boards.0/@layers.0"/>
+  </diagram:DSemanticDiagram>
+</xmi:XMI>

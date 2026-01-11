@@ -1,0 +1,20 @@
+.metadata/
+bin/
+**/bin/
+.externalToolBuilders/
+.settings
+*.class
+.classpath
+.loadpath
+tmp/
+*.tmp
+.settings/
+*.swp
+*.bak
+*.jar
+local.properties
+.factorypath
+src-gen/
+
+# Eclipse/EMF generated outputs sometimes appear as bin1/
+**/bin1/
